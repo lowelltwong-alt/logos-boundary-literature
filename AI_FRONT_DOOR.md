@@ -6,6 +6,15 @@ It is a governed scaffold for noncanonical, boundary, heterodox, disputed, forge
 reception-history, commentary, patristic, theologian-writing, and supporting literature related to
 Scripture and Christian theological interpretation.
 
+## Owner Decisions Of 2026-12-09 (Read Before Any Work)
+
+Read `docs/decisions/OWNER_DECISIONS_2026-12-09.md` first. It records the owner's
+2026-12-09 decisions across all six Logos-family repos: solo mode, handoff and commit
+conventions (`.ai/handoffs/<task_id>/handoff.md`, `<agent>/<task_id>-<slug>` branches,
+`Agent:` and `Task:` commit trailers), source-intake rules (AI drafts; only a human
+decides rights, contamination, allowed uses and sign-off), and the theological
+anthropology baseline (Scripture first, Nicene core, no default tradition).
+
 ## What This Repo Is
 
 - A planning and metadata home for boundary literature.
