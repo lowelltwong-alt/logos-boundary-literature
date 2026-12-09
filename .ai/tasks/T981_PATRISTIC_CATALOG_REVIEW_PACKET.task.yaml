@@ -4,7 +4,7 @@ mode: review_packet
 status: proposed
 owner: claude
 authority:
-  human_authorization: "Ama asked on 2026-12-09 to collect the key church fathers' writings and letters; storage choice and first source are pending owner decisions."
+  human_authorization: "Ama asked on 2026-12-09 to collect the key church fathers' writings and letters; on 2026-12-09 the owner chose to also store public-domain texts in the repo and confirmed Irenaeus ANF vol. 1 (1885) as public domain."
   owner_repo: logos-boundary-literature
 scope:
   allowed_paths:
@@ -12,10 +12,22 @@ scope:
     - docs/review-packets/T981_patristic_catalog/candidates.yaml
     - .ai/tasks/T981_PATRISTIC_CATALOG_REVIEW_PACKET.task.yaml
     - .ai/handoffs/T981/handoff.md
+    - docs/review-packets/T981_patristic_catalog/candidates_theologians.yaml
+    - governance/SOURCE_INTAKE_POLICY.md
+    - governance/SOURCE_INTAKE_REVIEW_WORKFLOW.md
+    - LICENSE_POLICY.md
+    - .ai/control/PROJECT_STATUS.md
+    - scripts/validate_source_text_gate.py
+    - tests/test_source_text_gate.py
+    - tests/test_three_repo_routing_guardrails.py
+    - tests/test_boundary_governance_stop_rules.py
+    - tests/test_contributor_review_policy.py
+    - .github/workflows/validate.yml
+    - data/source_statuses/boundary.patristic.irenaeus.adversus_haereses.anf01.yaml
+    - data/source_statuses/boundary.patristic.irenaeus.adversus_haereses.anf01.json
   forbidden_actions:
-    - import_source_texts
-    - download_sources
-    - add_records_under_data
+    - import_source_texts_before_owner_signoff
+    - store_non_public_domain_text
     - approve_any_source
     - mint_trust_levels_or_acquisition_statuses
     - create_canonical_scripture_records

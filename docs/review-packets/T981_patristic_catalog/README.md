@@ -17,6 +17,20 @@ in governance PR #132.
   The relation names are a vocabulary proposal for `logos-governance-architecture`;
   they are not approved verbs and must not be used as doctrine-genealogy edges yet.
 
+- `candidates_theologians.yaml`: 45 major theologians and confessions from Gregory the
+  Great to the 20th century (Eastern Orthodox, Roman Catholic, Lutheran, Reformed,
+  Anglican, Arminian and Methodist, side by side with no default), each tagged for what it
+  says about theological anthropology, plus eight proposed "line of teaching" maps from
+  the fathers to today. 20th-century works are copyrighted and reference only.
+
+## Owner decisions of 2026-12-09 recorded here
+
+- Storage: also store public-domain texts in this repo, one signed-off source at a time.
+  `governance/SOURCE_INTAKE_POLICY.md` now carries that rule.
+- First source: Irenaeus, Against Heresies, ANF vol. 1 (1885). The owner confirmed the
+  translation is public domain. Its draft record is in `data/source_statuses/`; contamination,
+  use and sign-off still wait on the owner, so no text is stored yet.
+
 ## Rights research (not a rights decision)
 
 - Schaff ANF/NPNF translations (1885-1900), Lightfoot (1891), Migne PG/PL, Mansi and
@@ -32,6 +46,6 @@ in governance PR #132.
 
 ## Non-authorization
 
-This packet does not authorize source text import, downloads, source rows under
+This packet itself does not authorize source text import, downloads, source rows under
 `data/`, doctrine-lineage records, new relationship verbs, or any change to canonical
 Scripture. Patristic material stays below Scripture as reception and background.
