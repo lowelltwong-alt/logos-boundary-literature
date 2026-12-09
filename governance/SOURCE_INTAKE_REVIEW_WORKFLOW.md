@@ -70,11 +70,11 @@ A reviewer grants each use on its own. Granting one never implies the next.
 1. Metadata and catalog pointers (as in `registries/biblical_codex_pointers/`).
 2. Citation by locator (`citation_allowed: true`).
 3. Short scoped quotation. This stays blocked repo-wide until
-   `SOURCE_INTAKE_POLICY.md` is changed by an explicit owner decision. That
-   policy currently says "No Text Import Yet".
-4. Text ingestion (`ingestion_allowed: true`). This stays blocked repo-wide
-   until that same owner decision, and never applies to `restricted_do_not_ingest`
-   or `citation_only` sources.
+   `SOURCE_INTAKE_POLICY.md` is changed by a further explicit owner decision.
+4. Text ingestion (`ingestion_allowed: true`). Since the owner decision of
+   2026-12-09, a human may grant this only for a `public_domain` edition and
+   translation, under the conditions in `SOURCE_INTAKE_POLICY.md` ("Public-Domain
+   Text Storage"). It never applies to any other acquisition status.
 
 Pointer rows already in `registries/biblical_codex_pointers/` are level 1
 metadata. They are not intake approvals and do not count as completed reviews.
@@ -82,9 +82,10 @@ metadata. They are not intake approvals and do not count as completed reviews.
 ## Review Record
 
 Use `governance/source_intake_review_record.template.yaml`. A completed record
-would live under `data/source_statuses/`. That folder must stay empty until the
-owner explicitly authorizes the first reviewed record. This workflow does not
-give that authorization.
+lives under `data/source_statuses/<source_id>.yaml`, with a matching
+`<source_id>.json` that conforms to `schemas/source_status.schema.json`. A record
+counts only after a human fills SIR-3, SIR-6, SIR-7 and SIR-8. This workflow
+does not give that sign-off.
 
 ## Re-review Triggers
 

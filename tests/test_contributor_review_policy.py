@@ -121,10 +121,9 @@ def test_prohibited_public_language_is_absent() -> None:
 
 
 def test_no_text_corpus_or_claim_records_were_added() -> None:
-    files = [
-        path
-        for dirname in ["data", "eval"]
-        for path in (ROOT / dirname).rglob("*")
-        if path.is_file() and path.name != ".gitkeep"
-    ]
-    assert files == []
+    # Owner decision 2026-12-09 (T981): only review records and signed-off public-domain texts.
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("gate", ROOT / "scripts" / "validate_source_text_gate.py")
+    gate = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(gate)
+    assert gate.validate(ROOT) == []

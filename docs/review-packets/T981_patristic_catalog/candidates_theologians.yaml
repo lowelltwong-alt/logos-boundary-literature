@@ -1,0 +1,720 @@
+object_type: source_intake_review_packet
+task_id: T981
+part: post_patristic_theologians
+lifecycle_status: proposed
+provenance_note: Drafted 2026-12-09 by Claude (claude-opus-5-5) from web research, after Ama widened the scope to
+  major theologians from the fathers to today.
+tradition_labels_note: No default tradition. Labels are descriptive and side by side; assessments rest on Scripture
+  and the Nicene Creed only.
+is_review_packet: true
+authorizes_ingestion: false
+approves_any_source: false
+canonical_claim: false
+can_override_scripture: false
+candidates:
+- candidate_id: boundary:theologian:gregory_great.moralia
+  author: Gregory the Great
+  tradition_label_proposed: shared_western
+  work_title: Morals on Job
+  original_title: Moralia in Iob
+  date_or_range: 578-595
+  period: medieval_west
+  anthropology_tags_proposed:
+  - fall
+  - restoration
+  pd_english_candidate: Library of the Fathers (Bliss et al., 1844-50)
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:damascene.expositio_fidei
+  author: John of Damascus
+  tradition_label_proposed: shared_eastern
+  work_title: Exact Exposition of the Orthodox Faith II.12-30
+  original_title: Ekdosis akribes
+  date_or_range: c. 743
+  period: medieval_east
+  anthropology_tags_proposed:
+  - image_likeness
+  - free_will
+  - body_soul
+  pd_english_candidate: NPNF2 9 (Salmond, 1899)
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:maximus.ambigua
+  author: Maximus the Confessor
+  tradition_label_proposed: shared_eastern
+  work_title: Ambigua; Ad Thalassium
+  original_title: Ambigua
+  date_or_range: 7th c.
+  period: medieval_east
+  anthropology_tags_proposed:
+  - deification
+  - free_will
+  - christ_true_image
+  pd_english_candidate: 'none found: reference only'
+  note: Constas (2014) reference only
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:symeon.catecheses
+  author: Symeon the New Theologian
+  tradition_label_proposed: eastern_orthodox
+  work_title: Catecheses
+  original_title: Katecheseis
+  date_or_range: c. 1000
+  period: medieval_east
+  anthropology_tags_proposed:
+  - deification
+  pd_english_candidate: 'none found: reference only'
+  note: deCatanzaro (1980) reference only
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:anselm.cur_deus_homo
+  author: Anselm of Canterbury
+  tradition_label_proposed: shared_western
+  work_title: Why God Became Man
+  original_title: Cur Deus Homo
+  date_or_range: '1098'
+  period: medieval_west
+  anthropology_tags_proposed:
+  - christ_true_image
+  - original_sin
+  pd_english_candidate: S.N. Deane (Open Court, 1903)
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:anselm.de_conceptu_virginali
+  author: Anselm of Canterbury
+  tradition_label_proposed: shared_western
+  work_title: On the Virgin Conception and Original Sin
+  original_title: De conceptu virginali
+  date_or_range: c. 1100
+  period: medieval_west
+  anthropology_tags_proposed:
+  - original_sin
+  pd_english_candidate: 'none found: reference only'
+  note: Hopkins/Richardson reference only
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:bernard.de_gratia
+  author: Bernard of Clairvaux
+  tradition_label_proposed: shared_western
+  work_title: On Grace and Free Choice
+  original_title: De gratia et libero arbitrio
+  date_or_range: c. 1128
+  period: medieval_west
+  anthropology_tags_proposed:
+  - grace
+  - free_will
+  - image_likeness
+  pd_english_candidate: Watkin W. Williams (1920)
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:hugh_st_victor.de_sacramentis
+  author: Hugh of St Victor
+  tradition_label_proposed: roman_catholic
+  work_title: On the Sacraments
+  original_title: De sacramentis
+  date_or_range: c. 1134
+  period: medieval_west
+  anthropology_tags_proposed:
+  - fall
+  - restoration
+  pd_english_candidate: 'none found: reference only'
+  note: Deferrari (1951) reference only; Latin PL 176
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:lombard.sentences_ii
+  author: Peter Lombard
+  tradition_label_proposed: roman_catholic
+  work_title: Sentences, book II dist. 16-44
+  original_title: Sententiae
+  date_or_range: c. 1155
+  period: medieval_west
+  anthropology_tags_proposed:
+  - image_likeness
+  - original_sin
+  - grace
+  pd_english_candidate: 'none found: reference only'
+  note: Silano (2008) reference only
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:bonaventure.breviloquium
+  author: Bonaventure
+  tradition_label_proposed: roman_catholic
+  work_title: Breviloquium II-V; Soul's Journey into God
+  original_title: Breviloquium; Itinerarium mentis in Deum
+  date_or_range: 1257-59
+  period: medieval_west
+  anthropology_tags_proposed:
+  - image_likeness
+  pd_english_candidate: 'none found: reference only'
+  note: Latin Quaracchi edition PD
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:aquinas.summa_theologiae
+  author: Thomas Aquinas
+  tradition_label_proposed: roman_catholic
+  work_title: Summa Theologiae I qq.75-102; I-II qq.81-89, 109-114
+  original_title: Summa Theologiae
+  date_or_range: 1265-74
+  period: medieval_west
+  anthropology_tags_proposed:
+  - body_soul
+  - image_likeness
+  - original_sin
+  - grace
+  pd_english_candidate: English Dominican Province (1911-25)
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:aquinas.summa_contra_gentiles
+  author: Thomas Aquinas
+  tradition_label_proposed: roman_catholic
+  work_title: Summa contra Gentiles II.56-90, III
+  original_title: Summa contra Gentiles
+  date_or_range: 1259-65
+  period: medieval_west
+  anthropology_tags_proposed:
+  - body_soul
+  - human_end
+  pd_english_candidate: English Dominican Fathers (1923-29) (unverified)
+  note: Pegis et al. (1955-57) is copyrighted
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:palamas.triads
+  author: Gregory Palamas
+  tradition_label_proposed: eastern_orthodox
+  work_title: Triads; 150 Chapters
+  original_title: Hyper ton hieros hesychazonton; Kephalaia
+  date_or_range: 1338-50
+  period: medieval_east
+  anthropology_tags_proposed:
+  - deification
+  - body_soul
+  - image_likeness
+  pd_english_candidate: 'none found: reference only'
+  note: Gendle (1983), Sinkewicz (1988) reference only; Greek PG 150-151
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:cabasilas.life_in_christ
+  author: Nicholas Cabasilas
+  tradition_label_proposed: eastern_orthodox
+  work_title: The Life in Christ
+  original_title: Peri tes en Christo zoes
+  date_or_range: 1350s
+  period: medieval_east
+  anthropology_tags_proposed:
+  - deification
+  - christ_true_image
+  pd_english_candidate: 'none found: reference only'
+  note: deCatanzaro (1974) reference only
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:luther.heidelberg_disputation
+  author: Martin Luther
+  tradition_label_proposed: lutheran
+  work_title: Heidelberg Disputation
+  original_title: Disputatio Heidelbergae habita
+  date_or_range: '1518'
+  period: reformation
+  anthropology_tags_proposed:
+  - free_will
+  pd_english_candidate: 'none found: reference only'
+  note: Luther's Works 31 reference only
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:luther.freedom_of_a_christian
+  author: Martin Luther
+  tradition_label_proposed: lutheran
+  work_title: The Freedom of a Christian
+  original_title: Von der Freiheit eines Christenmenschen
+  date_or_range: '1520'
+  period: reformation
+  anthropology_tags_proposed:
+  - inner_outer_person
+  - grace
+  pd_english_candidate: Wace and Buchheim (1883) (unverified)
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:luther.bondage_of_the_will
+  author: Martin Luther
+  tradition_label_proposed: lutheran
+  work_title: On the Bondage of the Will
+  original_title: De servo arbitrio
+  date_or_range: '1525'
+  period: reformation
+  anthropology_tags_proposed:
+  - free_will
+  - grace
+  pd_english_candidate: Henry Cole (1823)
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:luther.genesis_lectures
+  author: Martin Luther
+  tradition_label_proposed: lutheran
+  work_title: Lectures on Genesis 1-3
+  original_title: Enarrationes in Genesin
+  date_or_range: 1535-36
+  period: reformation
+  anthropology_tags_proposed:
+  - image_likeness
+  - fall
+  pd_english_candidate: J.N. Lenker, Luther on the Creation (1904)
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:luther.disputatio_de_homine
+  author: Martin Luther
+  tradition_label_proposed: lutheran
+  work_title: Disputation concerning Man
+  original_title: Disputatio de homine
+  date_or_range: '1536'
+  period: reformation
+  anthropology_tags_proposed:
+  - human_definition
+  pd_english_candidate: 'none found: reference only'
+  note: Luther's Works 34 reference only
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:calvin.institutes
+  author: John Calvin
+  tradition_label_proposed: reformed
+  work_title: Institutes 1.15; 2.1-5
+  original_title: Institutio christianae religionis
+  date_or_range: '1559'
+  period: reformation
+  anthropology_tags_proposed:
+  - image_likeness
+  - original_sin
+  - free_will
+  pd_english_candidate: Henry Beveridge (1845)
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:trent.sessions_5_6
+  author: Council of Trent
+  tradition_label_proposed: roman_catholic
+  work_title: Decrees on Original Sin and on Justification
+  original_title: Decretum de peccato originali; de iustificatione
+  date_or_range: 1546-47
+  period: reformation
+  anthropology_tags_proposed:
+  - original_sin
+  - grace
+  - free_will
+  pd_english_candidate: J. Waterworth (1848)
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:concord.articles_1_2
+  author: Formula of Concord
+  tradition_label_proposed: lutheran
+  work_title: Articles I (Original Sin) and II (Free Will)
+  original_title: Formula Concordiae
+  date_or_range: '1577'
+  period: reformation
+  anthropology_tags_proposed:
+  - original_sin
+  - free_will
+  pd_english_candidate: Concordia Triglotta (Bente and Dau, 1921)
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:hooker.laws_i
+  author: Richard Hooker
+  tradition_label_proposed: anglican
+  work_title: Laws of Ecclesiastical Polity I; Discourse of Justification
+  original_title: (English original)
+  date_or_range: 1586-94
+  period: reformation
+  anthropology_tags_proposed:
+  - natural_law
+  - grace
+  pd_english_candidate: English original (Keble ed. 1836)
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:arminius.declaration
+  author: Jacobus Arminius
+  tradition_label_proposed: arminian
+  work_title: Declaration of Sentiments
+  original_title: Verklaring
+  date_or_range: '1608'
+  period: reformation
+  anthropology_tags_proposed:
+  - grace
+  - free_will
+  pd_english_candidate: James Nichols, Works vol. 1 (1825)
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:dort.canons
+  author: Synod of Dort
+  tradition_label_proposed: reformed
+  work_title: Canons of Dort, heads III/IV
+  original_title: Canones Synodi Dordrechtanae
+  date_or_range: '1619'
+  period: reformation
+  anthropology_tags_proposed:
+  - original_sin
+  - grace
+  pd_english_candidate: Schaff, Creeds of Christendom vol. 3 (1877)
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:westminster.confession
+  author: Westminster Assembly
+  tradition_label_proposed: reformed
+  work_title: Westminster Confession ch. 4, 6, 9
+  original_title: (English original)
+  date_or_range: '1646'
+  period: early_modern
+  anthropology_tags_proposed:
+  - creation
+  - original_sin
+  - free_will
+  pd_english_candidate: English original; Schaff vol. 3 (1877)
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:dositheus.confession
+  author: Synod of Jerusalem (Dositheus)
+  tradition_label_proposed: eastern_orthodox
+  work_title: Confession of Dositheus
+  original_title: Homologia
+  date_or_range: '1672'
+  period: early_modern
+  anthropology_tags_proposed:
+  - fall
+  - free_will
+  pd_english_candidate: J.N.W.B. Robertson (1899) (unverified)
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:pascal.pensees
+  author: Blaise Pascal
+  tradition_label_proposed: roman_catholic
+  work_title: Pensees
+  original_title: Pensees
+  date_or_range: '1670'
+  period: early_modern
+  anthropology_tags_proposed:
+  - grandeur_misery
+  - fall
+  pd_english_candidate: W.F. Trotter (1910)
+  note: Gutenberg file may include a later copyrighted introduction
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:boston.fourfold_state
+  author: Thomas Boston
+  tradition_label_proposed: reformed
+  work_title: Human Nature in its Fourfold State
+  original_title: (English original)
+  date_or_range: '1720'
+  period: early_modern
+  anthropology_tags_proposed:
+  - fourfold_state
+  pd_english_candidate: English original
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:edwards.freedom_of_the_will
+  author: Jonathan Edwards
+  tradition_label_proposed: reformed
+  work_title: Freedom of the Will; Original Sin
+  original_title: (English originals)
+  date_or_range: 1754-58
+  period: early_modern
+  anthropology_tags_proposed:
+  - free_will
+  - original_sin
+  pd_english_candidate: English originals
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:wesley.sermons
+  author: John Wesley
+  tradition_label_proposed: methodist
+  work_title: Sermons 141 (The Image of God), 44 (Original Sin), 85; Doctrine of Original Sin
+  original_title: (English originals)
+  date_or_range: 1730-59
+  period: early_modern
+  anthropology_tags_proposed:
+  - image_likeness
+  - original_sin
+  - grace
+  - sanctification
+  pd_english_candidate: English originals (Jackson ed. 1872)
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:kierkegaard.sickness_unto_death
+  author: Soren Kierkegaard
+  tradition_label_proposed: lutheran
+  work_title: The Concept of Anxiety; The Sickness unto Death
+  original_title: Begrebet Angest; Sygdommen til Doden
+  date_or_range: 1844-49
+  period: nineteenth_century
+  anthropology_tags_proposed:
+  - self_before_god
+  - fall
+  pd_english_candidate: 'none found: reference only'
+  note: Danish originals PD; Lowrie and Hong translations reference only
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:newman.justification
+  author: John Henry Newman
+  tradition_label_proposed: anglican_then_roman_catholic
+  work_title: Lectures on Justification; Grammar of Assent
+  original_title: (English originals)
+  date_or_range: 1838-70
+  period: nineteenth_century
+  anthropology_tags_proposed:
+  - grace
+  - conscience
+  pd_english_candidate: English originals
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:hodge.systematic_theology_2
+  author: Charles Hodge
+  tradition_label_proposed: reformed
+  work_title: Systematic Theology vol. 2
+  original_title: (English original)
+  date_or_range: '1872'
+  period: nineteenth_century
+  anthropology_tags_proposed:
+  - image_likeness
+  - original_sin
+  pd_english_candidate: English original
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:kuyper.work_of_holy_spirit
+  author: Abraham Kuyper
+  tradition_label_proposed: reformed
+  work_title: The Work of the Holy Spirit; Lectures on Calvinism
+  original_title: Het werk van den Heiligen Geest
+  date_or_range: 1888-98
+  period: nineteenth_century
+  anthropology_tags_proposed:
+  - image_likeness
+  - common_grace
+  pd_english_candidate: H. De Vries (1900)
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:bavinck.reformed_dogmatics
+  author: Herman Bavinck
+  tradition_label_proposed: reformed
+  work_title: Reformed Dogmatics vols. 2-3
+  original_title: Gereformeerde Dogmatiek
+  date_or_range: 1895-1911
+  period: nineteenth_century
+  anthropology_tags_proposed:
+  - image_likeness
+  - original_sin
+  pd_english_candidate: 'none found: reference only'
+  note: Dutch PD; English (2003-08) reference only
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:orr.gods_image_in_man
+  author: James Orr
+  tradition_label_proposed: reformed
+  work_title: God's Image in Man
+  original_title: (English original)
+  date_or_range: '1905'
+  period: twentieth_century
+  anthropology_tags_proposed:
+  - image_likeness
+  - body_soul
+  pd_english_candidate: English original
+  note: ''
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:barth.cd_iii
+  author: Karl Barth
+  tradition_label_proposed: reformed
+  work_title: Church Dogmatics III/1-2
+  original_title: Kirchliche Dogmatik
+  date_or_range: 1945-48
+  period: twentieth_century
+  anthropology_tags_proposed:
+  - image_relational
+  - christ_true_image
+  pd_english_candidate: 'none found: reference only'
+  note: 'copyrighted: reference only'
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:bonhoeffer.creation_and_fall
+  author: Dietrich Bonhoeffer
+  tradition_label_proposed: lutheran
+  work_title: Creation and Fall
+  original_title: Schopfung und Fall
+  date_or_range: '1933'
+  period: twentieth_century
+  anthropology_tags_proposed:
+  - image_relational
+  pd_english_candidate: 'none found: reference only'
+  note: 'copyrighted: reference only'
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:lossky.mystical_theology
+  author: Vladimir Lossky
+  tradition_label_proposed: eastern_orthodox
+  work_title: Mystical Theology of the Eastern Church; In the Image and Likeness of God
+  original_title: (French originals)
+  date_or_range: 1944-67
+  period: twentieth_century
+  anthropology_tags_proposed:
+  - deification
+  - person_nature
+  pd_english_candidate: 'none found: reference only'
+  note: 'copyrighted: reference only'
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:staniloae.experience_of_god
+  author: Dumitru Staniloae
+  tradition_label_proposed: eastern_orthodox
+  work_title: The Experience of God
+  original_title: Teologia dogmatica ortodoxa
+  date_or_range: '1978'
+  period: twentieth_century
+  anthropology_tags_proposed:
+  - person_communion
+  pd_english_candidate: 'none found: reference only'
+  note: 'copyrighted: reference only'
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:schmemann.life_of_the_world
+  author: Alexander Schmemann
+  tradition_label_proposed: eastern_orthodox
+  work_title: For the Life of the World
+  original_title: (English original)
+  date_or_range: '1963'
+  period: twentieth_century
+  anthropology_tags_proposed:
+  - homo_adorans
+  pd_english_candidate: 'none found: reference only'
+  note: 'copyrighted: reference only'
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:lewis.abolition_of_man
+  author: C.S. Lewis
+  tradition_label_proposed: anglican
+  work_title: The Abolition of Man
+  original_title: (English original)
+  date_or_range: '1943'
+  period: twentieth_century
+  anthropology_tags_proposed:
+  - natural_law
+  pd_english_candidate: 'none found: reference only'
+  note: 'copyrighted in the US: reference only'
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:vatican_ii.gaudium_et_spes
+  author: Second Vatican Council
+  tradition_label_proposed: roman_catholic
+  work_title: Gaudium et spes 12-22
+  original_title: Gaudium et spes
+  date_or_range: '1965'
+  period: twentieth_century
+  anthropology_tags_proposed:
+  - image_likeness
+  - christ_true_image
+  pd_english_candidate: 'none found: reference only'
+  note: 'Holy See copyright: cite and link only'
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+- candidate_id: boundary:theologian:john_paul_ii.theology_of_body
+  author: John Paul II
+  tradition_label_proposed: roman_catholic
+  work_title: Man and Woman He Created Them (Theology of the Body)
+  original_title: Uomo e donna lo creo
+  date_or_range: 1979-84
+  period: twentieth_century
+  anthropology_tags_proposed:
+  - body_soul
+  - person_communion
+  pd_english_candidate: 'none found: reference only'
+  note: 'copyrighted: reference only'
+  acquisition_status: requires_human_source_review
+  trust_level: quarantine_unreviewed
+  evidence_label: Proposed
+line_of_teaching_proposed:
+- theme: original_sin
+  line: 'Augustine -> Gregory the Great -> Anselm -> Lombard, Aquinas -> Luther, Calvin, Formula of Concord vs Trent
+    session 5; East: John of Damascus -> Dositheus -> Edwards vs Wesley -> Hodge, Bavinck'
+  status: proposed_not_reviewed
+- theme: grace_and_free_will
+  line: Augustine vs Pelagius -> Bernard -> Aquinas I-II 109-114 -> Luther vs Erasmus -> Trent session 6 -> Dort
+    vs Arminius -> Edwards vs Wesley
+  status: proposed_not_reviewed
+- theme: deification
+  line: Irenaeus, Athanasius -> Maximus -> John of Damascus -> Symeon -> Palamas -> Cabasilas -> Lossky, Staniloae,
+    Schmemann; Western parallels in Aquinas (participation) and Wesley (sanctification)
+  status: proposed_not_reviewed
+- theme: image_as_mind
+  line: Augustine De Trinitate -> Anselm -> Bonaventure, Aquinas I q.93 -> Calvin Inst. 1.15 -> Wesley -> Kuyper,
+    Bavinck (whole person)
+  status: proposed_not_reviewed
+- theme: image_as_relation
+  line: Kierkegaard -> Bonhoeffer -> Barth CD III/2 -> John Paul II
+  status: proposed_not_reviewed
+- theme: image_as_royal_calling
+  line: Gen 1:26-28 -> Antiochene fathers -> Palamas -> Calvin, Kuyper (vocation)
+  status: proposed_not_reviewed
+- theme: christ_the_true_image
+  line: Col 1:15 -> Irenaeus -> Maximus -> Anselm -> Luther, Calvin (Col 3:10) -> Barth -> Gaudium et spes 22
+  status: proposed_not_reviewed
+- theme: body_and_soul
+  line: Tertullian, Nyssa -> John of Damascus -> Aquinas I q.75-76 -> Palamas -> Orr -> John Paul II
+  status: proposed_not_reviewed
