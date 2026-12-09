@@ -104,13 +104,12 @@ def test_higher_authority_targets_are_protected() -> None:
 
 
 def test_boundary_governance_policy_does_not_authorize_text_or_claims() -> None:
-    files = [
-        path
-        for dirname in ["data", "eval"]
-        for path in (ROOT / dirname).rglob("*")
-        if path.is_file() and path.name != ".gitkeep"
-    ]
-    assert files == []
+    # Owner decision 2026-12-09 (T981): only review records and signed-off public-domain texts.
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("gate", ROOT / "scripts" / "validate_source_text_gate.py")
+    gate = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(gate)
+    assert gate.validate(ROOT) == []
     combined = "\n".join(read(path) for path in [DOC, FRONT_DOOR, README, CONTROLS])
     assert "does not authorize source ingestion" in combined
     assert "does not authorize source-text ingestion" in combined

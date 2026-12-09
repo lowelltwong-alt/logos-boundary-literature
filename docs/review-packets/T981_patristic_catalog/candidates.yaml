@@ -1,0 +1,1196 @@
+object_type: source_intake_review_packet
+task_id: T981
+lifecycle_status: proposed
+provenance_note: Drafted 2026-12-09 by Claude (claude-opus-5-5) from web research for Ama's church-fathers collection
+  request.
+is_review_packet: true
+authorizes_ingestion: false
+authorizes_source_rows: false
+approves_any_source: false
+source_review_required: true
+canonical_claim: false
+can_override_scripture: false
+candidates:
+- candidate_id: boundary:patristic:irenaeus.adversus_haereses
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Irenaeus of Lyons
+    work_title: Against Heresies
+    original_title: Adversus haereses
+    date_or_range: c. 180
+    original_language: Greek (mainly extant in Latin)
+    pd_english_candidate: ANF 1 (Roberts & Rambaut, 1885)
+    pd_original_candidate: PG 7; Harvey 1857
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - anthropology
+  - debate
+  note: Image vs likeness; recapitulation (3.18, 3.22-23, 4.38-39, 5.6-16).
+- candidate_id: boundary:patristic:irenaeus.demonstration
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Irenaeus of Lyons
+    work_title: Demonstration of the Apostolic Preaching
+    original_title: Epideixis
+    date_or_range: c. 190
+    original_language: Greek (extant in Armenian)
+    pd_english_candidate: J. Armitage Robinson (1920)
+    pd_original_candidate: Ter-Mekerttschian, TU 31.1 (1907)
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - anthropology
+  note: Adam as a child; the Son as the Image.
+- candidate_id: boundary:patristic:tertullian.de_anima
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Tertullian
+    work_title: On the Soul
+    original_title: De anima
+    date_or_range: c. 210
+    original_language: Latin
+    pd_english_candidate: ANF 3 (Holmes, 1885)
+    pd_original_candidate: PL 2; CSEL 20 (1890)
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - anthropology
+  note: Traducianism; vitium originis.
+- candidate_id: boundary:patristic:tertullian.de_carne_christi
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Tertullian
+    work_title: On the Flesh of Christ
+    original_title: De carne Christi
+    date_or_range: c. 206
+    original_language: Latin
+    pd_english_candidate: ANF 3 (Holmes, 1885)
+    pd_original_candidate: PL 2
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - anthropology
+  note: Real flesh of Christ.
+- candidate_id: boundary:patristic:tertullian.de_resurrectione_carnis
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Tertullian
+    work_title: On the Resurrection of the Flesh
+    original_title: De resurrectione carnis
+    date_or_range: c. 210
+    original_language: Latin
+    pd_english_candidate: ANF 3 (Holmes, 1885)
+    pd_original_candidate: PL 2; CSEL 47 (1906)
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - anthropology
+  note: The body is saved.
+- candidate_id: boundary:patristic:origen.de_principiis
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Origen
+    work_title: On First Principles
+    original_title: Peri archon / De principiis
+    date_or_range: c. 220-230
+    original_language: Greek (mainly Rufinus' Latin)
+    pd_english_candidate: ANF 4 (Crombie, 1885)
+    pd_original_candidate: PG 11; GCS Origenes Werke 5 (Koetschau 1913)
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - anthropology
+  note: Free will; image to likeness. Rufinus' translation alters the Greek.
+- candidate_id: boundary:patristic:athanasius.contra_gentes
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Athanasius of Alexandria
+    work_title: Against the Heathen
+    original_title: Contra Gentes
+    date_or_range: c. 335
+    original_language: Greek
+    pd_english_candidate: NPNF2 4 (Robertson, 1892)
+    pd_original_candidate: PG 25
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - anthropology
+  note: Humanity made kat' eikona.
+- candidate_id: boundary:patristic:athanasius.de_incarnatione
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Athanasius of Alexandria
+    work_title: On the Incarnation
+    original_title: De Incarnatione
+    date_or_range: c. 335
+    original_language: Greek
+    pd_english_candidate: NPNF2 4 (Robertson, 1892)
+    pd_original_candidate: PG 25
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - anthropology
+  note: The Word restores the image (Inc. 54).
+- candidate_id: boundary:patristic:nyssa.de_hominis_opificio
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Gregory of Nyssa
+    work_title: On the Making of Man
+    original_title: De hominis opificio
+    date_or_range: '379'
+    original_language: Greek
+    pd_english_candidate: NPNF2 5 (Moore & Wilson, 1893)
+    pd_original_candidate: PG 44
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - anthropology
+  note: Fullest patristic reading of Gen 1:26-27.
+- candidate_id: boundary:patristic:nyssa.de_anima_et_resurrectione
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Gregory of Nyssa
+    work_title: On the Soul and the Resurrection
+    original_title: De anima et resurrectione
+    date_or_range: c. 380
+    original_language: Greek
+    pd_english_candidate: NPNF2 5 (Moore, 1893)
+    pd_original_candidate: PG 46
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - anthropology
+  note: Soul, passions, resurrection body.
+- candidate_id: boundary:patristic:nyssa.oratio_catechetica
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Gregory of Nyssa
+    work_title: Catechetical Oration
+    original_title: Oratio catechetica
+    date_or_range: c. 385
+    original_language: Greek
+    pd_english_candidate: NPNF2 5 (1893); Srawley (1917)
+    pd_original_candidate: PG 45; Srawley (1903)
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - anthropology
+  note: Freedom as part of the image.
+- candidate_id: boundary:patristic:nazianzen.ep_101_cledonius
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Gregory of Nazianzus
+    work_title: Letter 101 to Cledonius
+    original_title: Epistula 101
+    date_or_range: '382'
+    original_language: Greek
+    pd_english_candidate: NPNF2 7 (Browne & Swallow, 1894)
+    pd_original_candidate: PG 37
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - anthropology
+  - letters
+  note: '''What is not assumed is not healed.'''
+- candidate_id: boundary:patristic:augustine.de_genesi_ad_litteram
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Augustine of Hippo
+    work_title: On the Literal Meaning of Genesis
+    original_title: De Genesi ad litteram
+    date_or_range: 401-415
+    original_language: Latin
+    pd_english_candidate: none found (modern translations reference only)
+    pd_original_candidate: PL 34; CSEL 28.1 (Zycha 1894)
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - anthropology
+  note: No PD English; Taylor (ACW 41-42) and Hill (WSA I/13) reference only.
+- candidate_id: boundary:patristic:augustine.de_trinitate
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Augustine of Hippo
+    work_title: On the Trinity (books 12-14)
+    original_title: De Trinitate
+    date_or_range: 399-c. 420
+    original_language: Latin
+    pd_english_candidate: NPNF1 3 (Haddan, 1887)
+    pd_original_candidate: PL 42
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - anthropology
+  note: Image as memory, understanding, will.
+- candidate_id: boundary:patristic:augustine.de_civitate_dei
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Augustine of Hippo
+    work_title: City of God (books 12-14)
+    original_title: De civitate Dei
+    date_or_range: 413-426
+    original_language: Latin
+    pd_english_candidate: NPNF1 2 (Dods, 1887)
+    pd_original_candidate: PL 41; CSEL 40 (1899-1900)
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - anthropology
+  note: Fall as pride; disordered will.
+- candidate_id: boundary:patristic:augustine.anti_pelagian
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Augustine of Hippo
+    work_title: Anti-Pelagian writings (collection)
+    original_title: De peccatorum meritis; De spiritu et littera; De natura et gratia; et al.
+    date_or_range: 412-429
+    original_language: Latin
+    pd_english_candidate: NPNF1 5 (Holmes, Wallis, Warfield, 1887)
+    pd_original_candidate: PL 44-45; CSEL 42 (1902), 60 (1913)
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - anthropology
+  - debate
+  note: Core texts on original sin and grace.
+- candidate_id: boundary:patristic:pelagius.ad_demetriadem
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Pelagius
+    work_title: Letter to Demetrias
+    original_title: Epistula ad Demetriadem
+    date_or_range: '413'
+    original_language: Latin
+    pd_english_candidate: none found (modern translations reference only)
+    pd_original_candidate: PL 30 (among Jerome's spurious letters)
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: traditional_attribution
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - anthropology
+  - letters
+  - debate
+  note: No PD English; Rees (1991) reference only. Long transmitted under Jerome's name.
+- candidate_id: boundary:patristic:council.carthage_418
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Council of Carthage (418)
+    work_title: Anti-Pelagian canons
+    original_title: Canones
+    date_or_range: '418'
+    original_language: Latin
+    pd_english_candidate: NPNF2 14 (Percival, 1900), African Code 109-116
+    pd_original_candidate: Mansi 3-4
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: anonymous
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - anthropology
+  - councils
+  note: Canon numbering to be checked.
+- candidate_id: boundary:patristic:council.orange_529
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Second Council of Orange
+    work_title: Canons 1-25
+    original_title: Canones
+    date_or_range: '529'
+    original_language: Latin
+    pd_english_candidate: none found (modern translations reference only)
+    pd_original_candidate: Mansi 8
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: anonymous
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - anthropology
+  - councils
+  note: 'Online English translator unstated: rights unclear; Hefele vol. 4 (1895) is a PD candidate.'
+- candidate_id: boundary:patristic:maximus.ambigua
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Maximus the Confessor
+    work_title: Ambigua
+    original_title: Ambiguorum liber
+    date_or_range: c. 628-634
+    original_language: Greek
+    pd_english_candidate: none found (modern translations reference only)
+    pd_original_candidate: PG 91
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - anthropology
+  note: No PD English; Constas (DOML 28-29) reference only.
+- candidate_id: boundary:patristic:damascene.expositio_fidei
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: John of Damascus
+    work_title: Exact Exposition of the Orthodox Faith
+    original_title: Expositio fidei
+    date_or_range: c. 743
+    original_language: Greek
+    pd_english_candidate: NPNF2 9 (Salmond, 1899)
+    pd_original_candidate: PG 94
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - anthropology
+  note: 2.12 on image and likeness.
+- candidate_id: boundary:patristic:clement_rome.1_clement
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Clement of Rome (Church of Rome)
+    work_title: First Letter to the Corinthians
+    original_title: 1 Clement
+    date_or_range: c. 96
+    original_language: Greek
+    pd_english_candidate: ANF 1 (1885); Lightfoot (1891)
+    pd_original_candidate: PG 1; Lightfoot (1890)
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: traditional_attribution
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - letters
+  note: Letter sent in the name of the Roman church.
+- candidate_id: boundary:patristic:ignatius.letters
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Ignatius of Antioch
+    work_title: Seven letters (middle recension)
+    original_title: Epistulae
+    date_or_range: c. 107-115
+    original_language: Greek
+    pd_english_candidate: ANF 1 (1885); Lightfoot (1891)
+    pd_original_candidate: PG 5; Lightfoot (1885)
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - letters
+  note: 'Long and short recensions include spurious letters: use middle recension.'
+- candidate_id: boundary:patristic:polycarp.philippians
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Polycarp of Smyrna
+    work_title: Letter to the Philippians
+    original_title: Epistula ad Philippenses
+    date_or_range: c. 110-135
+    original_language: Greek
+    pd_english_candidate: ANF 1 (1885); Lightfoot (1891)
+    pd_original_candidate: PG 5
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - letters
+  note: ''
+- candidate_id: boundary:patristic:cyprian.letters
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Cyprian of Carthage
+    work_title: Letters (incl. rebaptism dispute)
+    original_title: Epistulae
+    date_or_range: c. 250-258
+    original_language: Latin
+    pd_english_candidate: ANF 5 (1886)
+    pd_original_candidate: PL 3-4; CSEL 3 (Hartel 1868-71)
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - letters
+  - debate
+  note: Includes Firmilian's letter to Cyprian.
+- candidate_id: boundary:patristic:arius.letters
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Arius
+    work_title: Letters to Eusebius of Nicomedia and to Alexander
+    original_title: Epistulae
+    date_or_range: c. 318-321
+    original_language: Greek
+    pd_english_candidate: NPNF2 3 (Theodoret HE 1.4); NPNF2 4 (De synodis 16)
+    pd_original_candidate: PG 82; PG 26
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - letters
+  - debate
+  note: Preserved only inside opponents' works.
+- candidate_id: boundary:patristic:athanasius.ad_serapionem
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Athanasius of Alexandria
+    work_title: Letters to Serapion on the Holy Spirit
+    original_title: Epistulae ad Serapionem
+    date_or_range: c. 359-361
+    original_language: Greek
+    pd_english_candidate: none found (modern translations reference only)
+    pd_original_candidate: PG 26
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - letters
+  - debate
+  note: No PD English; Shapland (1951) reference only.
+- candidate_id: boundary:patristic:athanasius.tomus_ad_antiochenos
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Athanasius of Alexandria
+    work_title: Tome to the Antiochenes
+    original_title: Tomus ad Antiochenos
+    date_or_range: '362'
+    original_language: Greek
+    pd_english_candidate: NPNF2 4 (1892)
+    pd_original_candidate: PG 26
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - letters
+  - councils
+  note: ''
+- candidate_id: boundary:patristic:basil.letters
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Basil of Caesarea
+    work_title: Letters
+    original_title: Epistulae
+    date_or_range: c. 357-378
+    original_language: Greek
+    pd_english_candidate: NPNF2 8 (Jackson, 1895)
+    pd_original_candidate: PG 32
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: disputed_attribution
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - letters
+  note: Ep. 38 now usually given to Gregory of Nyssa.
+- candidate_id: boundary:patristic:augustine_jerome.correspondence
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Augustine of Hippo and Jerome
+    work_title: Correspondence on Galatians 2
+    original_title: Epistulae 28, 40, 67, 68, 71-75, 81, 82
+    date_or_range: 394-405
+    original_language: Latin
+    pd_english_candidate: NPNF1 1 (1886); NPNF2 6 (1893)
+    pd_original_candidate: PL 33; PL 22
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - letters
+  - debate
+  note: ''
+- candidate_id: boundary:patristic:cyril_nestorius.letters
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Cyril of Alexandria and Nestorius
+    work_title: Second and third letters of Cyril to Nestorius; Nestorius' reply
+    original_title: Epistulae 4, 5, 17
+    date_or_range: '430'
+    original_language: Greek
+    pd_english_candidate: NPNF2 14 (Cyril only)
+    pd_original_candidate: PG 77
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - letters
+  - debate
+  - councils
+  note: Nestorius' reply has no PD English.
+- candidate_id: boundary:patristic:cyril_john.formula_of_reunion
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Cyril of Alexandria and John of Antioch
+    work_title: Formula of Reunion (Laetentur caeli)
+    original_title: Epistula 39
+    date_or_range: '433'
+    original_language: Greek
+    pd_english_candidate: NPNF2 14 (1900)
+    pd_original_candidate: PG 77
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - letters
+  - councils
+  note: ''
+- candidate_id: boundary:patristic:leo.tome_to_flavian
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Leo I of Rome
+    work_title: Tome to Flavian
+    original_title: Epistula 28
+    date_or_range: '449'
+    original_language: Latin
+    pd_english_candidate: NPNF2 12 (1895); NPNF2 14 (1900)
+    pd_original_candidate: PL 54
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: claimed_author_known
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - letters
+  - councils
+  note: ''
+- candidate_id: boundary:patristic:council.chalcedon_definition
+  SIR-1_triage:
+    in_scope: Proposed
+    scope_reason: patristic reception / theologian writing
+  SIR-2_identification:
+    author: Council of Chalcedon
+    work_title: Definition of faith
+    original_title: Horos
+    date_or_range: '451'
+    original_language: Greek
+    pd_english_candidate: NPNF2 14 (1900)
+    pd_original_candidate: Mansi 7
+    evidence_label: Proposed
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    human_reviewer: ''
+  SIR-4_trust_and_scope:
+    proposed_trust_level: patristic_reception
+    trust_level: quarantine_unreviewed
+    evidence_label: Proposed
+  SIR-5_attribution:
+    proposed_attribution_status: anonymous
+    attribution_status: unknown_unreviewed
+    evidence_label: Proposed
+  SIR-7_use_decision:
+    citation_allowed: false
+    ingestion_allowed: false
+  SIR-8_signoff:
+    review_status: requires_human_review
+  topics:
+  - councils
+  note: 'Full acts: Price & Gaddis (2005) reference only.'
+proposed_links:
+- source: boundary:patristic:clement_rome.1_clement
+  proposed_relation: writes_to
+  target: Church of Corinth
+  date: c. 96
+  doctrine_at_stake: Church order
+  status: proposed_vocabulary_not_approved
+- source: boundary:patristic:polycarp.philippians
+  proposed_relation: forwards
+  target: boundary:patristic:ignatius.letters
+  date: c. 110-135
+  doctrine_at_stake: Collects Ignatius' letters
+  status: proposed_vocabulary_not_approved
+- source: boundary:patristic:cyprian.letters
+  proposed_relation: argues_against
+  target: Stephen of Rome
+  date: 254-256
+  doctrine_at_stake: Rebaptism
+  status: proposed_vocabulary_not_approved
+- source: boundary:patristic:arius.letters
+  proposed_relation: writes_to
+  target: Eusebius of Nicomedia
+  date: c. 318
+  doctrine_at_stake: Status of the Son
+  status: proposed_vocabulary_not_approved
+- source: boundary:patristic:athanasius.ad_serapionem
+  proposed_relation: refutes
+  target: Tropici (Pneumatomachi)
+  date: c. 359-361
+  doctrine_at_stake: Deity of the Spirit
+  status: proposed_vocabulary_not_approved
+- source: boundary:patristic:nazianzen.ep_101_cledonius
+  proposed_relation: refutes
+  target: Apollinarius
+  date: '382'
+  doctrine_at_stake: Christ's full humanity
+  status: proposed_vocabulary_not_approved
+- source: boundary:patristic:augustine_jerome.correspondence
+  proposed_relation: replies_to
+  target: boundary:patristic:augustine_jerome.correspondence
+  date: 394-405
+  doctrine_at_stake: Galatians 2:11-14; truthfulness of Scripture
+  status: proposed_vocabulary_not_approved
+- source: boundary:patristic:augustine.anti_pelagian
+  proposed_relation: refutes
+  target: boundary:patristic:pelagius.ad_demetriadem
+  date: 412-429
+  doctrine_at_stake: Grace, original sin
+  status: proposed_vocabulary_not_approved
+- source: boundary:patristic:council.carthage_418
+  proposed_relation: condemns
+  target: Pelagius and Caelestius
+  date: '418'
+  doctrine_at_stake: Original sin, grace
+  status: proposed_vocabulary_not_approved
+- source: boundary:patristic:cyril_nestorius.letters
+  proposed_relation: replies_to
+  target: boundary:patristic:cyril_nestorius.letters
+  date: '430'
+  doctrine_at_stake: Theotokos; hypostatic union
+  status: proposed_vocabulary_not_approved
+- source: boundary:patristic:cyril_john.formula_of_reunion
+  proposed_relation: reconciles_with
+  target: John of Antioch
+  date: '433'
+  doctrine_at_stake: Union of two natures
+  status: proposed_vocabulary_not_approved
+- source: boundary:patristic:council.chalcedon_definition
+  proposed_relation: affirms
+  target: boundary:patristic:leo.tome_to_flavian
+  date: '451'
+  doctrine_at_stake: Two natures, one person
+  status: proposed_vocabulary_not_approved
+- source: boundary:patristic:council.orange_529
+  proposed_relation: affirms
+  target: boundary:patristic:augustine.anti_pelagian
+  date: '529'
+  doctrine_at_stake: Beginning of faith is grace (moderated)
+  status: proposed_vocabulary_not_approved

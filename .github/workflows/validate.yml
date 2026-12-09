@@ -35,6 +35,8 @@ jobs:
 
       - name: Validate source-intake review workflow
         run: python scripts/validate_source_intake_review_workflow.py
+      - name: Validate source-text gate
+        run: python scripts/validate_source_text_gate.py
 
       - name: Run tests
         run: python -m pytest -q

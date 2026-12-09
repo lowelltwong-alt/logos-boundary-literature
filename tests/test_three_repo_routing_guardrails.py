@@ -75,9 +75,9 @@ def test_unified_evidence_namespace_controls_are_boundary_scoped() -> None:
 
 
 def test_no_text_corpus_was_imported() -> None:
-    files = [
-        path
-        for path in DATA_DIR.rglob("*")
-        if path.is_file() and path.name != ".gitkeep"
-    ]
-    assert files == []
+    # Owner decision 2026-12-09 (T981): only review records and signed-off public-domain texts.
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("gate", ROOT / "scripts" / "validate_source_text_gate.py")
+    gate = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(gate)
+    assert gate.validate(ROOT) == []

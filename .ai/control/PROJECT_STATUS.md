@@ -10,7 +10,8 @@ literature scaffold. It is not canonical Scripture and contains no source text c
 - Governance docs created.
 - JSON Schema scaffolds created.
 - Empty data directories created with `.gitkeep` only.
-- No source ingestion.
+- No source ingestion, except signed-off public-domain texts under the 2026-12-09 owner rule
+  (T981, `governance/SOURCE_INTAKE_POLICY.md`).
 - No runtime pipelines.
 - No canonical Scripture records.
 - Three-repo routing guardrails added:
