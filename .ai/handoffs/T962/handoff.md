@@ -16,4 +16,4 @@
 
 ## Next agent instruction
 
-Update the status row when the first source passes the intake workflow.
+Keep the status row in step with the sources that have passed intake (first: Irenaeus, T981).
