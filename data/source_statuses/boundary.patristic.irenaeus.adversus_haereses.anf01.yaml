@@ -1,6 +1,6 @@
 object_type: source_intake_review_record
 task_id: T981
-provenance_note: "Drafted 2026-12-09 by Claude (claude-opus-5-5). SIR-3 records the owner's own decision on a decision card; SIR-6 to SIR-8 await the owner."
+provenance_note: "Drafted 2026-12-09 by Claude (claude-opus-5-5). SIR-3 records the owner's own decision on a decision card; The owner signed off SIR-6 to SIR-8 'as drafted' on a decision card on 2026-12-09."
 is_template: false
 source_id: boundary.patristic.irenaeus.adversus_haereses.anf01
 stages:
@@ -25,31 +25,34 @@ stages:
     trust_level: patristic_reception
     tradition_scope: [multiple_traditions]
     profile_scope: [tradition_scoped_comparison]
-    crosswalk_note: "Patristic reception; below canonical Scripture. Proposed by Claude, needs owner confirmation at SIR-8."
+    crosswalk_note: "Patristic reception; below canonical Scripture. Proposed by Claude, confirmed by owner sign-off at SIR-8."
   SIR-5_attribution:
     attribution_status: claimed_author_known
-    evidence_label: Proposed
+    evidence_label: Confirmed
   SIR-6_contamination:
     proposed_findings:
       - "Quotes and paraphrases Scripture from a 2nd-century Greek/Latin text form; quotations must never be read as Scripture text."
       - "Survives mainly in an ancient Latin translation; some Greek fragments; the English follows the Latin."
     proposed_required_warnings:
       - "Patristic reception, not Scripture. Never enters logos-scripture-graph or Scripture retrieval."
-    findings: []
-    required_warnings: []
-    human_reviewer: ""
+    findings:
+      - "Quotes and paraphrases Scripture from a 2nd-century Greek/Latin text form; quotations must never be read as Scripture text."
+      - "Survives mainly in an ancient Latin translation; some Greek fragments; the English follows the Latin."
+    required_warnings:
+      - "Patristic reception, not Scripture. Never enters logos-scripture-graph or Scripture retrieval."
+    human_reviewer: "Ama (owner), decision card 2026-12-09"
   SIR-7_use_decision:
     proposed_allowed_uses: [metadata, citation_by_locator, text_storage_under_data_texts, reception_background]
     proposed_forbidden_uses: [scripture_text_source, canonical_claim, doctrine_authority_without_review]
-    allowed_uses: []
-    forbidden_uses: []
-    citation_allowed: false
-    ingestion_allowed: false
-    human_reviewer: ""
+    allowed_uses: [metadata, citation_by_locator, text_storage_under_data_texts, reception_background]
+    forbidden_uses: [scripture_text_source, canonical_claim, doctrine_authority_without_review]
+    citation_allowed: true
+    ingestion_allowed: true
+    human_reviewer: "Ama (owner), decision card 2026-12-09"
   SIR-8_signoff:
-    review_status: requires_human_review
-    human_reviewer: ""
-    reviewed_on: null
+    review_status: reviewed
+    human_reviewer: "Ama (owner), decision card 2026-12-09"
+    reviewed_on: "2026-12-09"
     re_review_triggers: [edition_or_translation_change, wikisource_page_history_dispute, governance_trust_rule_change]
 source_review_required: true
 canonical_claim: false

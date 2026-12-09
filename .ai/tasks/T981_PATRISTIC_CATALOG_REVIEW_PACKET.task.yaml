@@ -18,6 +18,7 @@ scope:
     - LICENSE_POLICY.md
     - .ai/control/PROJECT_STATUS.md
     - scripts/validate_source_text_gate.py
+    - data/texts/boundary.patristic.irenaeus.adversus_haereses.anf01/
     - tests/test_source_text_gate.py
     - tests/test_three_repo_routing_guardrails.py
     - tests/test_boundary_governance_stop_rules.py
