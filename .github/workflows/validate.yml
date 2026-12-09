@@ -33,5 +33,8 @@ jobs:
       - name: Validate Boundary W2-8 LLOS adapter
         run: python scripts/validate_llos_boundary_adapter.py
 
+      - name: Validate source-intake review workflow
+        run: python scripts/validate_source_intake_review_workflow.py
+
       - name: Run tests
         run: python -m pytest -q

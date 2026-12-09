@@ -65,3 +65,21 @@ records. All rows keep rights at `not_reviewed_pointer_only` and deny download
 authority. The focused registry validator and boundary schema validator pass;
 the full test suite passes 58/58; an independent cross-repository checker returned
 PASS after verifying all companion links and byte-identical schema snapshots.
+
+## T006 Source-intake review workflow (2026-12-09, proposed)
+
+The owner chose "source-intake rules first" on 2026-12-09 for this repo and
+`logos-doctrine-genealogy` (doctrine DR-OPTION-B). T006 adds
+`governance/SOURCE_INTAKE_REVIEW_WORKFLOW.md` (ordered SIR-1 to SIR-8 stages,
+human-only rights/contamination/use/sign-off gates, rights rules per
+acquisition status, and separately granted use levels), a fail-closed review
+record template, and `scripts/validate_source_intake_review_workflow.py`.
+
+Nothing is approved or imported. `data/` stays empty. The first real review
+record needs a separate, explicit owner authorization naming the source.
+
+### Next Recommended Task
+
+Owner picks one low-risk candidate (for example, one public-domain patristic
+work in a public-domain translation) for a dry-run review drafted against the
+template, kept outside `data/` until the owner signs off.

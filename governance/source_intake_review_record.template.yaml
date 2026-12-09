@@ -1,0 +1,53 @@
+object_type: source_intake_review_record_template
+trust_zone: active_scaffold
+lifecycle_status: proposed
+provenance_note: "Drafted 2026-12-09 by Claude with governance/SOURCE_INTAKE_REVIEW_WORKFLOW.md."
+reason_for_inclusion: "Give every future source-intake review the same shape, with fail-closed defaults. This is a template, not a record."
+is_template: true
+authorizes_ingestion: false
+authorizes_source_rows: false
+
+# Copy this block for one source. Leave the defaults until the stage that owns the field is complete.
+source_id: ""
+stages:
+  SIR-1_triage:
+    in_scope: null
+    completed_by: ""
+  SIR-2_identification:
+    work_title: ""
+    attribution: ""
+    edition: ""
+    translation: ""
+    date_or_range: ""
+    catalog_locator: ""
+    evidence_label: Unknown  # Confirmed | Inferred | Proposed | Unknown
+  SIR-3_rights:
+    acquisition_status: requires_human_source_review
+    license_notes: null
+    human_reviewer: ""
+  SIR-4_trust_and_scope:
+    trust_level: quarantine_unreviewed
+    tradition_scope: []
+    profile_scope: []
+    crosswalk_note: ""
+  SIR-5_attribution:
+    attribution_status: unknown_unreviewed
+    evidence_label: Unknown
+  SIR-6_contamination:
+    findings: []
+    required_warnings: []
+    human_reviewer: ""
+  SIR-7_use_decision:
+    allowed_uses: []
+    forbidden_uses: []
+    citation_allowed: false
+    ingestion_allowed: false
+    human_reviewer: ""
+  SIR-8_signoff:
+    review_status: requires_human_review  # draft | requires_human_review | reviewed | quarantine_unreviewed
+    human_reviewer: ""
+    reviewed_on: null
+    re_review_triggers: []
+source_review_required: true
+canonical_claim: false
+can_override_scripture: false

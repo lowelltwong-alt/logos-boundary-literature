@@ -186,7 +186,8 @@ Machine-readable contributor review policy:
 3. Add lightweight validation for schema files and empty data directories.
 4. Add dummy records only after review, using invented placeholder data rather than real source
    text.
-5. Design source-intake review workflow before any real corpus or source metadata import.
+5. Source-intake review workflow drafted in `governance/SOURCE_INTAKE_REVIEW_WORKFLOW.md` (T006, proposed). It
+   still blocks every real corpus or source metadata import until a human reviewer signs off per source.
 
 ## AI Behavior Here
 

@@ -33,6 +33,9 @@ local_enforcement:
   llos_lesson_index: governance/LLOS_LESSON_INDEX.yaml
   llos_validator: scripts/validate_llos_boundary_adapter.py
   llos_test: tests/test_llos_boundary_adapter.py
+  source_intake_review_workflow: governance/SOURCE_INTAKE_REVIEW_WORKFLOW.md
+  source_intake_review_validator: scripts/validate_source_intake_review_workflow.py
+  source_intake_review_test: tests/test_source_intake_review_workflow.py
   ci_workflow: .github/workflows/validate.yml
   front_door: AI_FRONT_DOOR.md
   table_of_contents: AI_TABLE_OF_CONTENTS.md
@@ -51,16 +54,20 @@ watched_local_governance_surfaces:
   - governance/AUTHORITY_LADDER_CROSSWALK.md
   - governance/LLOS_STANDARD_MIRROR.yaml
   - governance/LLOS_LESSON_INDEX.yaml
+  - governance/SOURCE_INTAKE_REVIEW_WORKFLOW.md
+  - governance/source_intake_review_record.template.yaml
   - .ai/control/boundary_material_routing.yaml
   - .ai/control/governance_dependency_map_mirror.yaml
   - scripts/validate_governance_dependency_map_mirror.py
   - scripts/validate_mirror_freshness.py
   - scripts/validate_boundary_schema_controls.py
   - scripts/validate_llos_boundary_adapter.py
+  - scripts/validate_source_intake_review_workflow.py
   - tests/test_governance_dependency_map_mirror.py
   - tests/test_mirror_freshness.py
   - tests/test_boundary_schema_controls.py
   - tests/test_llos_boundary_adapter.py
+  - tests/test_source_intake_review_workflow.py
 required_behavior:
   - check_upstream_governance_dependency_map_when_governance_files_change
   - update_local_mirror_surfaces_when_upstream_governance_affects_boundary

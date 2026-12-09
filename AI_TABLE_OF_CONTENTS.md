@@ -24,6 +24,9 @@ This file is the navigation map for agents and maintainers entering
 - `governance/TRUST_HIERARCHY.md` - trust levels for boundary material.
 - `governance/AUTHORITY_LADDER_CROSSWALK.md` - trust-tier to S0-S7 authority-ladder crosswalk; keeps retrieval/contamination utility separate from doctrine authority.
 - `governance/SOURCE_INTAKE_POLICY.md` - source-intake controls before any real corpus work.
+- `governance/SOURCE_INTAKE_REVIEW_WORKFLOW.md` - tags: `source-intake`, `review-workflow`, `human-gated`, `non-authorizing`; ordered SIR-1 to SIR-8 review stages, rights rules, and use levels. Read before proposing any source record.
+- `governance/source_intake_review_record.template.yaml` - fail-closed review record template (template only, not a record).
+- `scripts/validate_source_intake_review_workflow.py` - tags: `source-intake`, `fail-closed`; checks the workflow stages, human-only gates, and template defaults.
 - `governance/ATTRIBUTION_AND_FORGERY_POLICY.md` - attribution, disputed status, and forgery controls.
 - `governance/CANON_AND_AUTHORITY_POLICY.md` - canon and authority distinctions.
 - `governance/BOUNDARY_GOVERNANCE_CONSTRAINTS.md` - P0 stop rules for boundary-originated pressure on higher-authority repos.

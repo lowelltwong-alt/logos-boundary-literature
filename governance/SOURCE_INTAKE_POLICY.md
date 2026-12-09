@@ -38,6 +38,11 @@ maintainer review before merge under `BOUNDARY-CONTRIB-001 — External Contribu
 This contributor-review policy does not authorize source-text import, real corpus records,
 canonical Scripture records, or boundary claims as canonical truth.
 
+## Review Workflow
+
+The ordered review stages, who may complete each one, and the review record template are in
+`governance/SOURCE_INTAKE_REVIEW_WORKFLOW.md`. The workflow does not change the defaults above.
+
 ## No Text Import Yet
 
 Do not paste, download, normalize, or stage source texts. This applies to copyrighted texts,
