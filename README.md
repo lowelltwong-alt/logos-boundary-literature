@@ -6,6 +6,28 @@ supporting literature related to Scripture and Christian theological interpretat
 
 Presence in this repo does not imply authority.
 
+## At a glance
+
+| | |
+|---|---|
+| **Role** | Support plane of the [Logos project family](https://github.com/lowelltwong-alt/logos-governance-architecture): source and reception metadata for material outside the 66-book canon. |
+| **Status** | Scaffold. Governance, trust tiers, schemas and validators exist; no source text has been imported. |
+| **What is built** | A nine-tier trust hierarchy, four JSON Schemas, a source-intake review workflow, a pointer registry for biblical codex witnesses, and validators that run in CI on every change. |
+| **Design idea** | Model disputed, heterodox and forged material accurately so a system can recognise and scope it, while making it structurally impossible for that material to be retrieved as Scripture. |
+| **Upstream** | [`logos-governance-architecture`](https://github.com/lowelltwong-alt/logos-governance-architecture) owns policy; [`logos-scripture-graph`](https://github.com/lowelltwong-alt/logos-scripture-graph) owns canonical Scripture data. |
+
+Run the checks locally:
+
+```bash
+python -m pip install jsonschema pyyaml pytest
+python scripts/validate_governance_dependency_map_mirror.py
+python scripts/validate_mirror_freshness.py
+python scripts/validate_boundary_schema_controls.py
+python scripts/validate_llos_boundary_adapter.py
+python scripts/validate_source_intake_review_workflow.py
+python -m pytest -q
+```
+
 ## Purpose
 
 Canonical Scripture remains in `logos-scripture-graph`. Boundary, noncanonical, heterodox,
