@@ -1,0 +1,29 @@
+id: T981
+title: "Early church fathers catalog review packet (anthropology first)"
+mode: review_packet
+status: proposed
+owner: claude
+authority:
+  human_authorization: "Ama asked on 2026-12-09 to collect the key church fathers' writings and letters; storage choice and first source are pending owner decisions."
+  owner_repo: logos-boundary-literature
+scope:
+  allowed_paths:
+    - docs/review-packets/T981_patristic_catalog/README.md
+    - docs/review-packets/T981_patristic_catalog/candidates.yaml
+    - .ai/tasks/T981_PATRISTIC_CATALOG_REVIEW_PACKET.task.yaml
+    - .ai/handoffs/T981/handoff.md
+  forbidden_actions:
+    - import_source_texts
+    - download_sources
+    - add_records_under_data
+    - approve_any_source
+    - mint_trust_levels_or_acquisition_statuses
+    - create_canonical_scripture_records
+acceptance_criteria:
+  - "Every candidate keeps fail-closed SIR-3, SIR-6, SIR-7 and SIR-8 values."
+  - "AI-drafted values are labeled Proposed."
+  - "Validators and tests pass."
+validation:
+  - "python scripts/validate_source_intake_review_workflow.py"
+  - "python scripts/validate_boundary_schema_controls.py"
+  - "python -m pytest -q"
