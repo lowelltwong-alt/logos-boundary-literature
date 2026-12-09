@@ -1,0 +1,40 @@
+id: T006
+title: "Source-intake review workflow (paired with doctrine-genealogy DR-OPTION-B)"
+mode: governance_scaffold
+status: proposed
+owner: claude
+authority:
+  human_authorization: "Owner chose 'Source-intake rules first' for logos-doctrine-genealogy and logos-boundary-literature on 2026-12-09."
+  owner_repo: logos-boundary-literature
+  paired_repo: logos-doctrine-genealogy
+scope:
+  allowed_paths:
+    - governance/SOURCE_INTAKE_REVIEW_WORKFLOW.md
+    - governance/source_intake_review_record.template.yaml
+    - governance/SOURCE_INTAKE_POLICY.md
+    - scripts/validate_source_intake_review_workflow.py
+    - tests/test_source_intake_review_workflow.py
+    - .github/workflows/validate.yml
+    - .ai/control/governance_dependency_map_mirror.yaml
+    - .ai/control/PROJECT_STATUS.md
+    - .ai/tasks/T006_SOURCE_INTAKE_REVIEW_WORKFLOW.task.yaml
+    - .ai/handoffs/T006_SOURCE_INTAKE_REVIEW_WORKFLOW.md
+    - AI_FRONT_DOOR.md
+    - AI_TABLE_OF_CONTENTS.md
+    - ROADMAP.md
+  forbidden_actions:
+    - import_source_texts
+    - download_sources
+    - add_records_under_data
+    - approve_any_source
+    - mint_trust_levels_or_acquisition_statuses
+    - create_canonical_scripture_records
+acceptance_criteria:
+  - "Workflow orders the nine SOURCE_INTAKE_POLICY requirements into stages with a named decider."
+  - "Rights, contamination, use decision, and sign-off are human-only."
+  - "Template defaults are fail-closed and use only existing vocabulary."
+  - "Validator and full test suite pass."
+validation:
+  - "python scripts/validate_source_intake_review_workflow.py"
+  - "python scripts/validate_boundary_schema_controls.py"
+  - "python -m pytest -q"

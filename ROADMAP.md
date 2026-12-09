@@ -14,7 +14,8 @@ scaffold.
   remain separate from S0-S7 doctrine authority rungs.
 - Run `scripts/validate_boundary_schema_controls.py` when schema, trust-tier,
   data, or contamination-control surfaces change.
-- Keep data folders empty until source-intake review permits scoped records.
+- Keep data folders empty until source-intake review permits scoped records. The review path is
+  `governance/SOURCE_INTAKE_REVIEW_WORKFLOW.md`.
 
 ## Phase 2: Source Metadata Before Text
 
