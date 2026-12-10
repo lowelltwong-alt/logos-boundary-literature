@@ -2692,16 +2692,15 @@
    "approx_size": "~2 MB",
    "size_bytes_estimate": 2000000,
    "landing_url": "https://www.gutenberg.org/ebooks/14551",
-   "download_url": "https://www.gutenberg.org/files/14552/14552.txt",
+   "download_url": "https://www.gutenberg.org/ebooks/14551",
    "download_method": "wget mirror",
    "format": "TXT, HTML, EPUB",
    "overlap": "none",
-   "notes": "Gutenberg ebooks 14551 (No.1), 14552 (No.2), 14553 (No.3), 14554 (Kinkead's Explanation). Also available as JSON in mattwong97/baltimore-catechism-no-2 (MIT).",
+   "notes": "Gutenberg ebooks 14551 (No.1), 14552 (No.2), 14553 (No.3), 14554 (Kinkead's Explanation). Also available as JSON in mattwong97/baltimore-catechism-no-2 (MIT). Manifest fix 2026-12-10: file 14552 404s; the book is ebook 14551, fetch by hand from a Gutenberg mirror.",
    "area": "creeds",
    "nas_path": "10_open/creeds_councils_confessions/baltimore-catechism",
    "fetch": {
-    "kind": "http",
-    "url": "https://www.gutenberg.org/files/14552/14552.txt"
+    "kind": "manual"
    },
    "needs_owner_ok": [],
    "tier": "P2-open"
@@ -4784,7 +4783,7 @@
    "download_method": "git clone",
    "format": "ATF, CSV",
    "overlap": "partial overlap with oracc",
-   "notes": "Mostly administrative texts; low direct value except as identifiers.",
+   "notes": "Mostly administrative texts; low direct value except as identifiers. Uses Git LFS; plain shallow clone to an SMB path failed. Clone locally with git lfs, then copy.",
    "area": "jewish_classical",
    "nas_path": "10_open/jewish_and_classical/cdli",
    "fetch": {
