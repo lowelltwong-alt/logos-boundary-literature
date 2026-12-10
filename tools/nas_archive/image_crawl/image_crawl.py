@@ -1,0 +1,512 @@
+#!/usr/bin/env python3
+"""Slow, resumable crawler for the Logos manuscript and historic-scan photo archive (T816).
+
+Reads catalog.json (next to this script) and downloads the items whose rights class
+allows a personal-use copy into the owner's NAS. It remembers what is incomplete in a
+tracking file on the NAS and, on every run, finishes partial items first, retries failed
+ones with a back-off, and only then starts new ones. Nothing is ever deleted.
+
+Rights classes in catalog.json:
+  open              public domain / CC BY / CC BY-SA        -> <dest>/10_open/...
+  personal_use      non-commercial or personal-use terms     -> <dest>/20_restricted/...
+  permission_needed  never downloaded; listed in STATUS.md as awaiting permission
+  link_only         never downloaded
+An item with "fetch": {"kind": "lookup"} is a target still being researched.
+
+Fetch kinds: ia (archive.org identifiers), ia_search (archive.org query, resolved once a
+month), iiif (IIIF v2/v3 manifest URLs), http (direct file URLs).
+
+Usage (Windows, NAS mapped as Z:):
+  python image_crawl.py --dest "Z:\\01-Projects\\Logos\\staging\\logos-archive" --dry-run
+  python image_crawl.py --dest "Z:\\..." --max-hours 6 --max-gb 40 --rate-mbps 3
+  python image_crawl.py --dest "Z:\\..." --status-only
+Needs Python 3.9+ only (standard library).
+"""
+import argparse, datetime, hashlib, json, os, re, sys, time, urllib.parse, urllib.request
+import urllib.error
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+UA = "logos-personal-archive-crawler/1.0 (personal non-commercial study; slow, one request at a time)"
+DOWNLOAD_CLASSES = {"open": "10_open", "personal_use": "20_restricted"}
+IA_KEEP_FORMATS = {
+    "Single Page Processed JP2 ZIP", "Single Page Original JP2 ZIP", "Single Page Original JP2 Tar",
+    "Single Page Processed TIFF ZIP", "Single Page Original TIFF ZIP", "Text PDF", "Image Container PDF",
+    "Additional Text PDF", "JPEG", "PNG", "TIFF", "JPEG 2000", "Portable Document Format",
+}
+SEARCH_REFRESH_DAYS = 30
+MAX_BACKOFF_DAYS = 14
+
+
+def now():
+    return datetime.datetime.now(datetime.timezone.utc)
+
+
+def iso(t=None):
+    return (t or now()).isoformat(timespec="seconds")
+
+
+def parse_iso(s):
+    return datetime.datetime.fromisoformat(s) if s else None
+
+
+class Budget:
+    def __init__(self, max_hours, max_gb, rate_mbps, dry):
+        self.start = time.monotonic()
+        self.deadline = self.start + max_hours * 3600
+        self.max_bytes = int(max_gb * 1e9)
+        self.rate = rate_mbps * 1e6 / 8 if rate_mbps else 0  # bytes per second
+        self.bytes = 0
+        self.dry = dry
+
+    def exhausted(self):
+        return time.monotonic() > self.deadline or self.bytes >= self.max_bytes
+
+    def throttle(self, n):
+        self.bytes += n
+        if self.rate:
+            expected = self.bytes / self.rate
+            elapsed = time.monotonic() - self.start
+            if expected > elapsed:
+                time.sleep(min(expected - elapsed, 5))
+
+
+class HostPacer:
+    def __init__(self, delay):
+        self.delay = delay
+        self.last = {}
+
+    def wait(self, url):
+        host = urllib.parse.urlparse(url).netloc
+        gap = time.monotonic() - self.last.get(host, 0)
+        if gap < self.delay:
+            time.sleep(self.delay - gap)
+        self.last[host] = time.monotonic()
+
+
+PACER = HostPacer(1.5)
+
+
+def http_get(url, timeout=120):
+    PACER.wait(url)
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    return urllib.request.urlopen(req, timeout=timeout)
+
+
+def get_json(url):
+    for attempt in range(3):
+        try:
+            with http_get(url, timeout=90) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 503) and attempt < 2:
+                time.sleep(60 * (attempt + 1))
+                continue
+            raise
+
+
+def download(url, out, budget, expected_size=None):
+    """Download url to out via a .part file. Returns (bytes, sha256)."""
+    out.parent.mkdir(parents=True, exist_ok=True)
+    tmp = out.with_name(out.name + ".part")
+    h = hashlib.sha256()
+    n = 0
+    for attempt in range(3):
+        try:
+            with http_get(url, timeout=300) as r, open(tmp, "wb") as f:
+                while True:
+                    chunk = r.read(1 << 18)
+                    if not chunk:
+                        break
+                    f.write(chunk)
+                    h.update(chunk)
+                    n += len(chunk)
+                    budget.throttle(len(chunk))
+            break
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 503) and attempt < 2:
+                h, n = hashlib.sha256(), 0
+                time.sleep(120 * (attempt + 1))
+                continue
+            raise
+    if n == 0:
+        tmp.unlink(missing_ok=True)
+        raise IOError(f"empty response for {url}")
+    if expected_size and int(expected_size) != n:
+        tmp.unlink(missing_ok=True)
+        raise IOError(f"size mismatch for {url}: got {n}, expected {expected_size}")
+    os.replace(tmp, out)
+    return n, h.hexdigest()
+
+
+def safe_name(s, limit=120):
+    s = re.sub(r"[<>:\"/\\|?*\x00-\x1f]", "_", s).strip(" .")
+    return s[:limit] or "file"
+
+
+# ---------------------------------------------------------------- planning ----------
+
+def plan_ia_identifier(ident):
+    meta = get_json(f"https://archive.org/metadata/{urllib.parse.quote(ident)}")
+    if not meta or "files" not in meta:
+        raise IOError(f"archive.org item not found: {ident}")
+    if meta.get("metadata", {}).get("access-restricted-item") in (True, "true"):
+        raise IOError(f"archive.org item {ident} is lending-library only (borrow, not download); skipped")
+    files = []
+    for f in meta["files"]:
+        fmt = f.get("format", "")
+        if fmt not in IA_KEEP_FORMATS:
+            continue
+        if fmt == "Text PDF" and any(x.get("format") in ("Image Container PDF", "Portable Document Format")
+                                     and x.get("source") == "original" for x in meta["files"]):
+            continue  # prefer the original PDF over the derived one
+        name = f["name"]
+        files.append({
+            "rel": f"{safe_name(ident)}/{name.replace('/', os.sep)}",
+            "url": f"https://archive.org/download/{urllib.parse.quote(ident)}/{urllib.parse.quote(name)}",
+            "size": f.get("size"),
+            "sha1": f.get("sha1"),
+        })
+    info = {k: meta.get("metadata", {}).get(k) for k in ("title", "date", "creator", "rights", "licenseurl", "possible-copyright-status", "contributor")}
+    return files, {ident: info}
+
+
+def resolve_ia_search(fetch, item_state):
+    last = parse_iso(item_state.get("search_resolved_at"))
+    if last and (now() - last).days < SEARCH_REFRESH_DAYS and item_state.get("search_ids"):
+        return item_state["search_ids"]
+    q = urllib.parse.quote(fetch["query"])
+    rows = int(fetch.get("max_items", 50))
+    url = (f"https://archive.org/advancedsearch.php?q={q}&fl[]=identifier&fl[]=date&rows={rows}"
+           f"&sort[]={urllib.parse.quote(fetch.get('sort', 'identifier asc'))}&output=json")
+    docs = get_json(url)["response"]["docs"]
+    ids = [d["identifier"] for d in docs if d["identifier"] not in set(fetch.get("exclude", []))]
+    item_state["search_ids"] = ids
+    item_state["search_resolved_at"] = iso()
+    return ids
+
+
+def plan_iiif(manifest_url, idx):
+    man = get_json(manifest_url)
+    files = []
+    label = f"m{idx:02d}"
+    canvases = []
+    if "sequences" in man:  # IIIF v2
+        for seq in man.get("sequences", [])[:1]:
+            canvases = seq.get("canvases", [])
+        for i, c in enumerate(canvases, 1):
+            for img in c.get("images", [])[:1]:
+                res = img.get("resource", {})
+                svc = res.get("service", {})
+                svc = svc[0] if isinstance(svc, list) and svc else svc
+                if isinstance(svc, dict) and svc.get("@id"):
+                    url = svc["@id"].rstrip("/") + "/full/full/0/default.jpg"
+                else:
+                    url = res.get("@id")
+                if url:
+                    files.append({"rel": f"{label}/{i:04d}.jpg", "url": url})
+    else:  # IIIF v3
+        for i, c in enumerate(man.get("items", []), 1):
+            try:
+                body = c["items"][0]["items"][0]["body"]
+            except (KeyError, IndexError):
+                continue
+            body = body[0] if isinstance(body, list) else body
+            svc = body.get("service", [])
+            svc = svc[0] if isinstance(svc, list) and svc else svc
+            sid = isinstance(svc, dict) and (svc.get("id") or svc.get("@id"))
+            if sid:
+                level = str(svc.get("type", "")) + str(svc.get("profile", ""))
+                size = "max" if ("ImageService3" in level or "level" in level and "/2/" not in level) else "full"
+                url = sid.rstrip("/") + f"/full/{size}/0/default.jpg"
+            else:
+                url = body.get("id")
+            if url:
+                files.append({"rel": f"{label}/{i:04d}.jpg", "url": url})
+    return files, man
+
+
+def build_plan(item, item_state, dest_dir):
+    fetch = item["fetch"]
+    kind = fetch["kind"]
+    files, extra = [], {}
+    if kind == "ia":
+        for ident in fetch["identifiers"]:
+            f, info = plan_ia_identifier(ident)
+            files += f
+            extra.update(info)
+    elif kind == "ia_search":
+        for ident in resolve_ia_search(fetch, item_state):
+            try:
+                f, info = plan_ia_identifier(ident)
+            except Exception as e:  # one bad item should not block the series
+                item_state.setdefault("plan_errors", {})[ident] = str(e)[:300]
+                continue
+            files += f
+            extra.update(info)
+    elif kind == "iiif":
+        for i, m in enumerate(fetch["manifests"], 1):
+            f, man = plan_iiif(m, i)
+            files += f
+            dest_dir.mkdir(parents=True, exist_ok=True)
+            (dest_dir / f"m{i:02d}_manifest.json").write_text(json.dumps(man, ensure_ascii=False, indent=1), encoding="utf-8")
+    elif kind == "http_index":
+        # plain directory listing (e.g. OPenn); take links matching the pattern
+        with http_get(fetch["index_url"]) as r:
+            html = r.read().decode("utf-8", "replace")
+        pat = re.compile(fetch.get("pattern", r"\.(jpe?g|tiff?|xml)$"), re.I)
+        for href in sorted(set(re.findall(r'href="([^"?#]+)"', html))):
+            if pat.search(href):
+                files.append({"rel": safe_name(urllib.parse.unquote(href.split("/")[-1])),
+                              "url": urllib.parse.urljoin(fetch["index_url"], href)})
+    elif kind == "url_template":
+        # numbered images with no manifest: probe from start until `stop_after` misses in a row
+        tpl, n, misses = fetch["template"], int(fetch.get("start", 1)), 0
+        known = item_state.get("template_count")
+        end = known or int(fetch.get("max", 2000))
+        while n <= end and misses < int(fetch.get("stop_after", 3)):
+            u = tpl.format(n=n)
+            if known:
+                files.append({"rel": f"{n:04d}.jpg", "url": u})
+            else:
+                try:
+                    PACER.wait(u)
+                    urllib.request.urlopen(urllib.request.Request(u, method="HEAD", headers={"User-Agent": UA}), timeout=60).close()
+                    files.append({"rel": f"{n:04d}.jpg", "url": u})
+                    misses = 0
+                except urllib.error.HTTPError:
+                    misses += 1
+            n += 1
+        if files and not known:
+            item_state["template_count"] = int(files[-1]["rel"].split(".")[0])
+    elif kind == "http":
+        for u in fetch["urls"]:
+            files.append({"rel": safe_name(urllib.parse.unquote(u.rstrip("/").split("/")[-1].split("?")[0])), "url": u})
+    else:
+        raise ValueError(f"unsupported fetch kind {kind}")
+    return files, extra
+
+
+# ---------------------------------------------------------------- state -------------
+
+def load_json(path, default):
+    try:
+        return json.loads(Path(path).read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return default
+
+
+def save_json(path, data):
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    os.replace(tmp, path)
+
+
+def item_dir(dest, item):
+    cls = DOWNLOAD_CLASSES[item["rights_class"]]
+    return dest / cls / item["nas_subdir"] / item["id"]
+
+
+def due_for_retry(st):
+    if st.get("status") != "failed":
+        return True
+    last = parse_iso(st.get("last_attempt"))
+    wait_days = min(2 ** max(st.get("attempts", 1) - 1, 0), MAX_BACKOFF_DAYS)
+    return not last or now() - last >= datetime.timedelta(days=wait_days)
+
+
+def order_items(catalog, state):
+    rank = {"partial": 0, "failed": 1, "pending": 2, "complete": 3}
+    work = []
+    for it in catalog["items"]:
+        if it["rights_class"] not in DOWNLOAD_CLASSES or it["fetch"]["kind"] == "lookup":
+            continue
+        st = state["items"].setdefault(it["id"], {"status": "pending"})
+        if st["status"] == "complete" and it["fetch"]["kind"] != "ia_search":
+            continue
+        if st["status"] == "complete":  # series: recheck monthly for new volumes
+            last = parse_iso(st.get("search_resolved_at"))
+            if last and (now() - last).days < SEARCH_REFRESH_DAYS:
+                continue
+        if not due_for_retry(st):
+            continue
+        work.append((rank.get(st["status"], 2), it.get("priority", 9), it["id"], it))
+    return [w[-1] for w in sorted(work, key=lambda w: w[:3])]
+
+
+def process_item(item, st, dest, budget, log, dry):
+    d = item_dir(dest, item)
+    done_path = d / "_crawl_done.json"
+    done = load_json(done_path, {})
+    st["attempts"] = st.get("attempts", 0) + 1
+    st["last_attempt"] = iso()
+    print(f"\n== {item['id']} [{item['rights_class']}] -> {d}")
+    if dry:
+        print(f"   would plan {item['fetch']['kind']}")
+        return
+    files, extra = build_plan(item, st, d)
+    d.mkdir(parents=True, exist_ok=True)
+    src = {k: item.get(k) for k in ("id", "title", "holder", "rights_class", "terms_url", "terms_note", "why", "group")}
+    src.update({"fetch": item["fetch"], "archive_org_metadata": extra or None, "planned_files": len(files),
+                "updated_at": iso(), "use": "Personal, non-commercial study only. Do not redistribute."})
+    save_json(d / "_source.json", src)
+    st["files_total"] = len(files)
+    errors = 0
+    for f in files:
+        if f["rel"] in done:
+            continue
+        if budget.exhausted():
+            break
+        out = d / f["rel"]
+        try:
+            if out.exists() and f.get("size") and out.stat().st_size == int(f["size"]):
+                n, sha = out.stat().st_size, None
+            else:
+                n, sha = download(f["url"], out, budget, f.get("size"))
+            done[f["rel"]] = {"bytes": n, "sha256": sha, "url": f["url"], "at": iso()}
+            st["bytes"] = st.get("bytes", 0) + n
+            log({"event": "file", "item": item["id"], "file": f["rel"], "bytes": n})
+            if len(done) % 25 == 0:
+                save_json(done_path, done)
+        except Exception as e:
+            errors += 1
+            st["last_error"] = f"{f['url']}: {e}"[:400]
+            log({"event": "file_error", "item": item["id"], "file": f["rel"], "error": str(e)[:300]})
+            if errors >= 10:
+                break
+    save_json(done_path, done)
+    st["files_done"] = sum(1 for f in files if f["rel"] in done)
+    if files and st["files_done"] == len(files):
+        st["status"] = "complete"
+        st["attempts"] = 0
+        st.pop("last_error", None)
+    elif not files:
+        st["status"] = "failed"
+        st["last_error"] = st.get("last_error") or "nothing to download (empty plan)"
+    elif errors and budget.exhausted() is False:
+        st["status"] = "failed" if st["files_done"] == 0 else "partial"
+    else:
+        st["status"] = "partial"
+    print(f"   {st['status']}: {st['files_done']}/{len(files)} files")
+
+
+# ---------------------------------------------------------------- report ------------
+
+def write_status(catalog, state, dest, copy_to):
+    rows = []
+    counts = {}
+    for it in catalog["items"]:
+        st = state["items"].get(it["id"], {})
+        if it["rights_class"] == "permission_needed":
+            status = "awaiting_permission"
+        elif it["rights_class"] == "link_only":
+            status = "link_only"
+        elif it["fetch"]["kind"] == "lookup":
+            status = "needs_lookup"
+        else:
+            status = st.get("status", "pending")
+        counts[status] = counts.get(status, 0) + 1
+        rows.append({"id": it["id"], "title": it["title"], "priority": it.get("priority"), "rights_class": it["rights_class"],
+                     "status": status, "files_done": st.get("files_done"), "files_total": st.get("files_total"),
+                     "gb": round(st.get("bytes", 0) / 1e9, 2), "attempts": st.get("attempts", 0),
+                     "last_attempt": st.get("last_attempt"), "last_error": st.get("last_error")})
+    report = {"generated_at": iso(), "counts": counts, "items": rows, "last_run": state.get("last_run")}
+    out = dest / "_manifest" / "image_crawl"
+    save_json(out / "status.json", report)
+    lines = [f"# Manuscript and historic-scan archive status", "", f"Updated {report['generated_at']} UTC", "",
+             "| status | items |", "|---|---|"] + [f"| {k} | {v} |" for k, v in sorted(counts.items())]
+    for title, keys in (("Incomplete (retried automatically)", ("partial", "failed", "pending")),
+                        ("Awaiting permission", ("awaiting_permission",)), ("Still being researched", ("needs_lookup",)),
+                        ("Complete", ("complete",))):
+        sel = [r for r in rows if r["status"] in keys]
+        if sel:
+            lines += ["", f"## {title}", ""]
+            for r in sorted(sel, key=lambda r: (r["priority"] or 9, r["id"])):
+                prog = f" {r['files_done']}/{r['files_total']} files, {r['gb']} GB" if r["files_total"] else ""
+                err = f" (last error: {r['last_error'][:120]})" if r["last_error"] and r["status"] != "complete" else ""
+                lines.append(f"- P{r['priority']} **{r['title']}** [{r['status']}]{prog}{err}")
+    (out / "STATUS.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    if copy_to:
+        try:
+            save_json(Path(copy_to) / "status.json", report)
+            (Path(copy_to) / "STATUS.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+        except OSError as e:
+            print(f"could not copy status to {copy_to}: {e}")
+    return counts
+
+
+# ---------------------------------------------------------------- main --------------
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--dest", required=True, help="archive root, e.g. Z:\\01-Projects\\Logos\\staging\\logos-archive")
+    ap.add_argument("--catalog", default=str(HERE / "catalog.json"))
+    ap.add_argument("--max-hours", type=float, default=6)
+    ap.add_argument("--max-gb", type=float, default=60)
+    ap.add_argument("--rate-mbps", type=float, default=0, help="bandwidth cap in megabits/s (0 = none)")
+    ap.add_argument("--only", help="comma-separated item ids")
+    ap.add_argument("--max-priority", type=int, default=9)
+    ap.add_argument("--status-copy", help="also write STATUS.md/status.json to this folder")
+    ap.add_argument("--status-only", action="store_true")
+    ap.add_argument("--dry-run", action="store_true")
+    a = ap.parse_args()
+
+    dest = Path(a.dest)
+    if not dest.exists():
+        sys.exit(f"destination not reachable: {dest} (is the NAS mapped and the laptop on the home network?)")
+    catalog = json.loads(Path(a.catalog).read_text(encoding="utf-8"))
+    mdir = dest / "_manifest" / "image_crawl"
+    mdir.mkdir(parents=True, exist_ok=True)
+    state_path = mdir / "state.json"
+    state = load_json(state_path, {"items": {}})
+    lock = mdir / "crawl.lock"
+    if a.status_only:
+        print(write_status(catalog, state, dest, a.status_copy))
+        return
+    if lock.exists() and time.time() - lock.stat().st_mtime < 12 * 3600:
+        sys.exit("another crawl run is active (crawl.lock is less than 12 hours old)")
+    lock.write_text(iso())
+    logf = open(mdir / "crawl_log.jsonl", "a", encoding="utf-8")
+
+    def log(ev):
+        ev["at"] = iso()
+        logf.write(json.dumps(ev, ensure_ascii=False) + "\n")
+        logf.flush()
+
+    budget = Budget(a.max_hours, a.max_gb, a.rate_mbps, a.dry_run)
+    only = set(a.only.split(",")) if a.only else None
+    log({"event": "run_start", "args": vars(a)})
+    try:
+        for item in order_items(catalog, state):
+            if only and item["id"] not in only:
+                continue
+            if item.get("priority", 9) > a.max_priority:
+                continue
+            if budget.exhausted():
+                break
+            st = state["items"][item["id"]]
+            try:
+                process_item(item, st, dest, budget, log, a.dry_run)
+            except Exception as e:
+                st["status"] = "partial" if st.get("files_done") else "failed"
+                st["last_error"] = str(e)[:400]
+                log({"event": "item_error", "item": item["id"], "error": str(e)[:300]})
+                print(f"   error: {e}")
+            if not a.dry_run:
+                save_json(state_path, state)
+                lock.write_text(iso())
+    finally:
+        state["last_run"] = {"finished_at": iso(), "gb": round(budget.bytes / 1e9, 3)}
+        if not a.dry_run:
+            save_json(state_path, state)
+        counts = write_status(catalog, state, dest, a.status_copy)
+        log({"event": "run_end", "gb": round(budget.bytes / 1e9, 3), "counts": counts})
+        logf.close()
+        lock.unlink(missing_ok=True)
+        print("\nstatus:", counts)
+
+
+if __name__ == "__main__":
+    main()
