@@ -44,8 +44,9 @@ def fetch_git(spec, target, dry):
     if (target / ".git").exists():
         rc, _ = run(["git", "-C", str(target), "pull", "--ff-only", "--depth", "1"], dry)
     else:
-        target.parent.mkdir(parents=True, exist_ok=True)
-        rc, _ = run(["git", "clone", "--depth", "1", spec["repo"], str(target)], dry)
+        if not dry:
+            target.parent.mkdir(parents=True, exist_ok=True)
+        rc, _ = run(["git", "-c", "core.longpaths=true", "clone", "--depth", "1", spec["repo"], str(target)], dry)
     commit = None
     if not dry and rc == 0:
         commit = run(["git", "-C", str(target), "rev-parse", "HEAD"], False)[1]
@@ -71,6 +72,8 @@ def fetch_ia(spec, target, dry):
         print("  skipped: install the Internet Archive CLI (pip install internetarchive)")
         return 2, {}
     rc_all = 0
+    if not dry:
+        target.mkdir(parents=True, exist_ok=True)  # ia --destdir must already exist
     for ident in spec["identifiers"]:
         rc, _ = run(["ia", "download", ident, f"--glob={spec.get('glob', '*')}", "--destdir", str(target)], dry)
         rc_all = rc_all or rc
