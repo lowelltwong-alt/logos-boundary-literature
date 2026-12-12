@@ -1,0 +1,1418 @@
+{
+ "schema": "logos_image_crawl_catalog.v1",
+ "task_id": "T816",
+ "updated": "2026-12-10",
+ "note": "Rights classes are AI drafts from each holder's published terms, for the owner's personal, non-commercial study only. Only the owner decides rights for any other use.",
+ "items": [
+  {
+   "id": "sinaiticus_lake_nt_1911",
+   "title": "Codex Sinaiticus, New Testament: Lake photographic facsimile (1911)",
+   "group": "greek_bible",
+   "priority": 1,
+   "rights_class": "open",
+   "holder": "Oxford (Clarendon), photos of St Petersburg leaves; now British Library Add MS 43725",
+   "why": "The oldest complete New Testament (4th c.). Full-page photographs.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake"
+    ]
+   }
+  },
+  {
+   "id": "sinaiticus_lake_ot_1922",
+   "title": "Codex Sinaiticus, Old Testament: Lake photographic facsimile (1922)",
+   "group": "greek_bible",
+   "priority": 1,
+   "rights_class": "open",
+   "holder": "Oxford (Clarendon)",
+   "why": "Sinaiticus' Septuagint leaves in St Petersburg.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "per_the-ancient-biblical-manuscripts_codex-sinaiticus-the-ol_helen-and-kirsopp-lake"
+    ]
+   }
+  },
+  {
+   "id": "sinaiticus_bl_iiif",
+   "title": "Codex Sinaiticus, British Library leaves (Add MS 43725): colour IIIF images",
+   "group": "greek_bible",
+   "priority": 1,
+   "rights_class": "open",
+   "holder": "British Library",
+   "why": "Modern colour photos of the 347 London leaves (most of the codex), back online after the 2023 cyber-attack.",
+   "terms_url": "https://bl.digirati.io/iiif/ark:/81055/man_10000055.0x000001",
+   "terms_note": "BL manifest: 'Usage terms: Public Domain in most countries other than the UK.' NT manifest verified by the NAS thread.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "iiif",
+    "manifests": [
+     "https://bl.digirati.io/iiif/ark:/81055/man_10000052.0x000001",
+     "https://bl.digirati.io/iiif/ark:/81055/man_10000055.0x000001"
+    ]
+   }
+  },
+  {
+   "id": "sinaiticus_tischendorf_1862",
+   "title": "Codex Sinaiticus Petropolitanus: Tischendorf facsimile edition (1862)",
+   "group": "greek_bible",
+   "priority": 2,
+   "rights_class": "open",
+   "holder": "Tischendorf, St Petersburg",
+   "why": "The first edition, made by the codex's discoverer.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "lookup",
+    "note": "archive.org india.history.resource.100453/100455 are metadata-only; find a scanned copy (HathiTrust, Google Books, BSB)"
+   }
+  },
+  {
+   "id": "sinaiticus_online",
+   "title": "Codex Sinaiticus Project: full colour images of all four holders",
+   "group": "greek_bible",
+   "priority": 2,
+   "rights_class": "permission_needed",
+   "holder": "British Library, Leipzig University Library, St Catherine's Monastery, National Library of Russia",
+   "why": "Best modern colour images of every surviving leaf.",
+   "terms_url": "https://codexsinaiticus.org/en/copyright.aspx",
+   "terms_note": "Terms allow non-commercial personal and educational use, but the site offers no download; bulk scraping would go beyond viewing. Ask first.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "lookup",
+    "note": "codexsinaiticus.org serves tiles only; ask the British Library for a personal copy"
+   }
+  },
+  {
+   "id": "alexandrinus_bm_1909",
+   "title": "Codex Alexandrinus: British Museum reduced photographic facsimile (1909-1957)",
+   "group": "greek_bible",
+   "priority": 1,
+   "rights_class": "open",
+   "holder": "British Library, Royal MS 1 D V-VIII",
+   "why": "5th-c. Greek Bible; key Septuagint and Revelation witness.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "1909 parts are public domain. Check later parts' dates before any use beyond personal study.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "codexalexandrinu01unse",
+     "codexalexandrin02unknuoft"
+    ]
+   }
+  },
+  {
+   "id": "alexandrinus_thompson_1879",
+   "title": "Codex Alexandrinus: Thompson full-size photographic facsimile (1879-1883)",
+   "group": "greek_bible",
+   "priority": 2,
+   "rights_class": "open",
+   "holder": "British Museum",
+   "why": "Full-size photographs.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "codex-alexandrinus"
+    ]
+   }
+  },
+  {
+   "id": "vaticanus_phototypic",
+   "title": "Codex Vaticanus (Vat. gr. 1209): phototypic facsimile editions (1889-1907)",
+   "group": "greek_bible",
+   "priority": 1,
+   "rights_class": "open",
+   "holder": "Biblioteca Apostolica Vaticana",
+   "why": "4th-c. Greek Bible; with Sinaiticus the backbone of the critical text.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "lookup",
+    "note": "Not on archive.org. Look on HathiTrust (full view) or Google Books for the 1889-90 and 1904-07 phototypic editions"
+   }
+  },
+  {
+   "id": "vaticanus_digivatlib",
+   "title": "Codex Vaticanus: DigiVatLib colour images",
+   "group": "greek_bible",
+   "priority": 1,
+   "rights_class": "permission_needed",
+   "holder": "Biblioteca Apostolica Vaticana",
+   "why": "Modern colour images of Vaticanus.",
+   "terms_url": "https://www.vatlib.it/en/information-for-readers/photographic-reproductions.html",
+   "terms_note": "Library terms forbid copying or duplicating its images. Ask for a personal-study copy.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "lookup",
+    "manifest": "https://digi.vatlib.it/iiif/MSS_Vat.gr.1209/manifest.json"
+   }
+  },
+  {
+   "id": "p75_hanna_vatican",
+   "title": "Papyrus 75 (Hanna Papyrus 1, Luke and John, c. 200)",
+   "group": "greek_bible",
+   "priority": 1,
+   "rights_class": "permission_needed",
+   "holder": "Biblioteca Apostolica Vaticana",
+   "why": "Earliest Luke; very close to Vaticanus.",
+   "terms_url": "https://www.vatlib.it/en/information-for-readers/photographic-reproductions.html",
+   "terms_note": "Same Vatican terms.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "lookup",
+    "note": "DigiVatLib Pap.Hanna.1(Mater.Verbi)"
+   }
+  },
+  {
+   "id": "bezae_1899",
+   "title": "Codex Bezae: Cambridge photographic facsimile (1899)",
+   "group": "greek_bible",
+   "priority": 1,
+   "rights_class": "open",
+   "holder": "Cambridge University Library, MS Nn.2.41",
+   "why": "5th-c. Greek-Latin Gospels and Acts; chief 'Western' witness.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "codexbezaecantab01univ",
+     "codexbezaecantab02univ"
+    ]
+   }
+  },
+  {
+   "id": "bezae_cudl",
+   "title": "Codex Bezae: Cambridge Digital Library colour images",
+   "group": "greek_bible",
+   "priority": 2,
+   "rights_class": "personal_use",
+   "holder": "Cambridge University Library",
+   "why": "Modern colour images.",
+   "terms_url": "https://cudl.lib.cam.ac.uk/terms",
+   "terms_note": "CC BY-NC 3.0 per Cambridge Digital Library.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "iiif",
+    "manifests": [
+     "https://cudl.lib.cam.ac.uk/iiif/MS-NN-00002-00041"
+    ]
+   }
+  },
+  {
+   "id": "washington_facsimiles",
+   "title": "Freer (Washington) manuscripts: photographic facsimiles (1910-1927)",
+   "group": "greek_bible",
+   "priority": 1,
+   "rights_class": "open",
+   "holder": "Freer Gallery, Smithsonian",
+   "why": "Codex W (Gospels, with the Freer logion), Deuteronomy-Joshua, Psalms, Minor Prophets.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "facsimileofwashi01sand",
+     "facsimileofwashi02sand",
+     "FacsimileWashin00Free",
+     "facsimileofwashi0000unse",
+     "PhotographsWash00Swai"
+    ]
+   }
+  },
+  {
+   "id": "washington_smithsonian",
+   "title": "Codex Washingtonianus: Smithsonian colour images (373)",
+   "group": "greek_bible",
+   "priority": 2,
+   "rights_class": "personal_use",
+   "holder": "National Museum of Asian Art, Smithsonian",
+   "why": "Modern colour images of W.",
+   "terms_url": "https://www.si.edu/termsofuse",
+   "terms_note": "Smithsonian marks 'usage conditions apply' (personal, educational, non-commercial use). One IIIF manifest per image (FS-7127_01...FS-7164_xx); the 1912 facsimile above already gives a full copy.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "lookup",
+    "note": "si.edu object fsg_F1906.274; image service ids.si.edu, needs an image list"
+   }
+  },
+  {
+   "id": "bm_biblical_facsimiles_1900",
+   "title": "Kenyon, Facsimiles of Biblical Manuscripts in the British Museum (1900)",
+   "group": "greek_bible",
+   "priority": 2,
+   "rights_class": "open",
+   "holder": "British Museum",
+   "why": "Plates of key Greek, Latin, Hebrew, Syriac and English Bible manuscripts.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "FacsimilesOfBiblicalManuscripts"
+    ]
+   }
+  },
+  {
+   "id": "bnf_greek_facsimiles_omont",
+   "title": "Omont, facsimiles of the oldest Greek manuscripts in the Bibliotheque nationale",
+   "group": "greek_bible",
+   "priority": 2,
+   "rights_class": "open",
+   "holder": "BnF",
+   "why": "Plates incl. Codex Ephraemi and Claromontanus.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "facsimilsdema00bibl"
+    ]
+   }
+  },
+  {
+   "id": "chester_beatty_papyri_cbl",
+   "title": "Chester Beatty biblical papyri (P45, P46, P47, Septuagint papyri): Chester Beatty viewer",
+   "group": "greek_bible",
+   "priority": 1,
+   "rights_class": "personal_use",
+   "holder": "Chester Beatty, Dublin",
+   "why": "The earliest Gospels-Acts (P45), Pauline letters (P46) and Revelation (P47) codices, c. 200-250.",
+   "terms_url": "https://chesterbeatty.ie/",
+   "terms_note": "Free non-commercial download of high-resolution images (CBL statement); some records marked 'Out of Copyright'. But viewer.cbl.ie's robots.txt disallows automated access, so this stays manual: save per-image downloads by hand, or ask CBL for a bulk copy.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "lookup",
+    "note": "robots.txt disallows crawling; candidate manifests:",
+    "manifests": [
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_I_f_27/manifest/",
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_I_ff_3-4/manifest/",
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_I_f_23/manifest/",
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_I_f_7/manifest/",
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_I_f_6/manifest/",
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_II_f_15/manifest/",
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_II_f_20/manifest/",
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_II_f_30/manifest/",
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_II_f_50/manifest/",
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_II_f_80/manifest/",
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_II_f_90/manifest/",
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_III/manifest/",
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_IV/manifest/",
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_V/manifest/",
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_VI/manifest/",
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_VII_ff_25_88/manifest/",
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_VII_f_66/manifest/",
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_VIII/manifest/",
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_IX/manifest/",
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_X/manifest/",
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_XI_f_1/manifest/",
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_XII/manifest/",
+     "https://viewer.cbl.ie/viewer/api/v1/records/BP_XIV/manifest/"
+    ]
+   }
+  },
+  {
+   "id": "chester_beatty_kenyon_1933",
+   "title": "Kenyon, The Chester Beatty Biblical Papyri, plates volumes (1933-1958)",
+   "group": "greek_bible",
+   "priority": 2,
+   "rights_class": "personal_use",
+   "holder": "Emery Walker / Chester Beatty",
+   "why": "Photographic plates of the whole Chester Beatty collection.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published 1933-58; may still be in copyright. Personal study only.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "title:(\"chester beatty biblical papyri\") AND date:[1933 TO 1958]",
+    "max_items": 20,
+    "exclude": []
+   }
+  },
+  {
+   "id": "michigan_p46",
+   "title": "Papyrus 46, Michigan leaves (Pauline letters)",
+   "group": "greek_bible",
+   "priority": 1,
+   "rights_class": "personal_use",
+   "holder": "University of Michigan Library",
+   "why": "30 leaves of the oldest Pauline corpus.",
+   "terms_url": "https://www.lib.umich.edu/collections/collecting-areas/special-collections-and-archives/papyrology-collection",
+   "terms_note": "Rights recorded by the papyrus thread; site blocked automated download. Needs a manifest lookup.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "lookup",
+    "note": "University of Michigan Papyrology Collection / APIS inv. 6238"
+   }
+  },
+  {
+   "id": "ephraemi_gallica",
+   "title": "Codex Ephraemi Rescriptus (BnF Grec 9): Gallica images",
+   "group": "greek_bible",
+   "priority": 1,
+   "rights_class": "personal_use",
+   "holder": "Bibliotheque nationale de France",
+   "why": "5th-c. palimpsest Greek Bible.",
+   "terms_url": "https://gallica.bnf.fr/edit/und/conditions-dutilisation-des-contenus-de-gallica",
+   "terms_note": "Gallica: non-commercial reuse is free.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "iiif",
+    "manifests": [
+     "https://gallica.bnf.fr/iiif/ark:/12148/btv1b8470433r/manifest.json"
+    ]
+   }
+  },
+  {
+   "id": "claromontanus_gallica",
+   "title": "Codex Claromontanus (BnF Grec 107): Gallica images",
+   "group": "greek_bible",
+   "priority": 2,
+   "rights_class": "personal_use",
+   "holder": "Bibliotheque nationale de France",
+   "why": "6th-c. Greek-Latin Pauline letters.",
+   "terms_url": "https://gallica.bnf.fr/edit/und/conditions-dutilisation-des-contenus-de-gallica",
+   "terms_note": "Gallica: non-commercial reuse is free.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "lookup",
+    "note": "find Gallica ark for Grec 107"
+   }
+  },
+  {
+   "id": "sangallensis_delta",
+   "title": "Codex Sangallensis 48 (Delta 037): e-codices",
+   "group": "greek_bible",
+   "priority": 3,
+   "rights_class": "personal_use",
+   "holder": "Stiftsbibliothek St. Gallen",
+   "why": "9th-c. Greek-Latin Gospels.",
+   "terms_url": "https://e-codices.ch/en/info/terms",
+   "terms_note": "e-codices: CC BY-NC (non-commercial use free).",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "iiif",
+    "manifests": [
+     "https://www.e-codices.unifr.ch/metadata/iiif/csg-0048/manifest.json"
+    ]
+   }
+  },
+  {
+   "id": "bodmer_p66",
+   "title": "Papyrus Bodmer II (P66, John, c. 200): Bodmer Lab images",
+   "group": "greek_bible",
+   "priority": 1,
+   "rights_class": "personal_use",
+   "holder": "Fondation Martin Bodmer (Bodmer Lab, University of Geneva)",
+   "why": "Among the earliest near-complete New Testament books.",
+   "terms_url": "https://bodmerlab.unige.ch/constellations/papyri/barcode/1072205287",
+   "terms_note": "Bodmer Lab: contents under CC BY-NC 4.0 unless stated otherwise. Image file numbering is inferred; the crawler probes it.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "url_template",
+    "template": "https://iiif.hedera.unige.ch/iiif/2/bodmerlab/1072205287/1072205287_{n:03d}.jpg/full/full/0/default.jpg",
+    "start": 1,
+    "max": 600,
+    "stop_after": 4
+   }
+  },
+  {
+   "id": "bodmer_p72_jude",
+   "title": "Bodmer composite codex incl. P.Bodmer VII (P72, Jude): Bodmer Lab images",
+   "group": "greek_bible",
+   "priority": 1,
+   "rights_class": "personal_use",
+   "holder": "Fondation Martin Bodmer (Bodmer Lab, University of Geneva)",
+   "why": "Among the earliest near-complete New Testament books.",
+   "terms_url": "https://bodmerlab.unige.ch/constellations/papyri/barcode/1072205366",
+   "terms_note": "Bodmer Lab: contents under CC BY-NC 4.0 unless stated otherwise. Image file numbering is inferred; the crawler probes it.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "url_template",
+    "template": "https://iiif.hedera.unige.ch/iiif/2/bodmerlab/1072205366/1072205366_{n:03d}.jpg/full/full/0/default.jpg",
+    "start": 1,
+    "max": 600,
+    "stop_after": 4
+   }
+  },
+  {
+   "id": "bodmer_other",
+   "title": "Other Bodmer biblical papyri (P74 Acts, Psalms, Septuagint)",
+   "group": "greek_bible",
+   "priority": 2,
+   "rights_class": "personal_use",
+   "holder": "Fondation Martin Bodmer",
+   "why": "",
+   "terms_url": "https://bodmerlab.unige.ch/constellations/papyri",
+   "terms_note": "CC BY-NC 4.0.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "lookup",
+    "note": "Bodmer Lab barcodes for P.Bodmer XVII and others"
+   }
+  },
+  {
+   "id": "p52_rylands",
+   "title": "P52, St John fragment (John 18)",
+   "group": "greek_bible",
+   "priority": 2,
+   "rights_class": "personal_use",
+   "holder": "University of Manchester, John Rylands Library",
+   "why": "Often called the oldest New Testament fragment.",
+   "terms_url": "https://www.digitalcollections.manchester.ac.uk/view/MS-GREEK-P-00457",
+   "terms_note": "Manchester Digital Collections: typically CC BY-NC 4.0.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "iiif",
+    "manifests": [
+     "https://www.digitalcollections.manchester.ac.uk/iiif/MS-GREEK-P-00457"
+    ]
+   }
+  },
+  {
+   "id": "marchalianus_vatican",
+   "title": "Codex Marchalianus (Vat. gr. 2125, Septuagint Prophets with Hexaplaric notes)",
+   "group": "greek_bible",
+   "priority": 3,
+   "rights_class": "permission_needed",
+   "holder": "Biblioteca Apostolica Vaticana",
+   "why": "Key witness to Origen's Hexapla.",
+   "terms_url": "https://www.vatlib.it/en/information-for-readers/photographic-reproductions.html",
+   "terms_note": "Vatican terms: no copying without permission.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "lookup",
+    "manifest": "https://digi.vatlib.it/iiif/MSS_Vat.gr.2125/manifest.json"
+   }
+  },
+  {
+   "id": "csntm_collection",
+   "title": "CSNTM digital images of hundreds of New Testament manuscripts",
+   "group": "greek_bible",
+   "priority": 2,
+   "rights_class": "permission_needed",
+   "holder": "Center for the Study of New Testament Manuscripts",
+   "why": "The largest single set of NT manuscript photos (majuscules and minuscules).",
+   "terms_url": "https://new.csntm.org/terms-of-use-copyright/",
+   "terms_note": "Viewing for research is allowed; other use needs permission from CSNTM (manuscripts@csntm.org) and the owning library.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "lookup",
+    "note": "manuscripts.csntm.org"
+   }
+  },
+  {
+   "id": "ntvmr_munster",
+   "title": "INTF NT.VMR images (Munster)",
+   "group": "greek_bible",
+   "priority": 3,
+   "rights_class": "permission_needed",
+   "holder": "INTF Munster",
+   "why": "Images and transcriptions for most Greek NT manuscripts.",
+   "terms_url": "https://ntvmr.uni-muenster.de/",
+   "terms_note": "No bulk-download licence found; ask.",
+   "nas_subdir": "manuscript_images/greek_bible",
+   "fetch": {
+    "kind": "lookup",
+    "note": "ntvmr.uni-muenster.de"
+   }
+  },
+  {
+   "id": "leningrad_codex",
+   "title": "Leningrad Codex (B19a), the oldest complete Hebrew Bible",
+   "group": "hebrew_bible",
+   "priority": 1,
+   "rights_class": "permission_needed",
+   "holder": "National Library of Russia, St Petersburg",
+   "why": "Basis of BHS/BHQ and most modern Hebrew Bibles.",
+   "terms_url": "",
+   "terms_note": "Only the 1998 Eerdmans facsimile and copyrighted photo sets exist. Ask the library; otherwise buy the facsimile.",
+   "nas_subdir": "manuscript_images/hebrew_bible",
+   "fetch": {
+    "kind": "lookup",
+    "note": "no openly licensed full image set"
+   }
+  },
+  {
+   "id": "leningrad_codex_wsrp",
+   "title": "Leningrad Codex: full colour photographs (Zuckerman / West Semitic Research, 1990) on archive.org",
+   "group": "hebrew_bible",
+   "priority": 1,
+   "rights_class": "personal_use",
+   "holder": "National Library of Russia (photos: West Semitic Research Project)",
+   "why": "Every page of the oldest complete Hebrew Bible.",
+   "terms_url": "https://archive.org/details/Leningrad_Codex_Color_Images",
+   "terms_note": "The uploader marks it public domain (PD-Art reasoning). The photographer's own terms are not published, so this is kept as personal study only in 20_restricted.",
+   "nas_subdir": "manuscript_images/hebrew_bible",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "Leningrad_Codex_Color_Images"
+    ]
+   }
+  },
+  {
+   "id": "aleppo_codex",
+   "title": "Aleppo Codex",
+   "group": "hebrew_bible",
+   "priority": 1,
+   "rights_class": "permission_needed",
+   "holder": "Ben-Zvi Institute / Israel Museum",
+   "why": "The Masoretic model codex of Aharon ben Asher (10th c.).",
+   "terms_url": "http://www.aleppocodex.org/",
+   "terms_note": "Images copyright Ben-Zvi Institute; ask.",
+   "nas_subdir": "manuscript_images/hebrew_bible",
+   "fetch": {
+    "kind": "lookup",
+    "note": "aleppocodex.org"
+   }
+  },
+  {
+   "id": "london_codex_or4445",
+   "title": "London Codex of the Pentateuch (BL Or 4445, c. 925-950): OPenn master images",
+   "group": "hebrew_bible",
+   "priority": 1,
+   "rights_class": "open",
+   "holder": "British Library (mirror: OPenn, University of Pennsylvania)",
+   "why": "One of the oldest Masoretic Pentateuch codices, with full Masorah.",
+   "terms_url": "https://openn.library.upenn.edu/Data/0047/html/or_4445.html",
+   "terms_note": "OPenn: 'free of known copyright restrictions and in the public domain' (Public Domain Mark).",
+   "nas_subdir": "manuscript_images/hebrew_bible",
+   "fetch": {
+    "kind": "http_index",
+    "index_url": "https://openn.library.upenn.edu/Data/0047/or_4445/data/master/",
+    "pattern": "\\.(jpe?g|tiff?)$"
+   }
+  },
+  {
+   "id": "openn_bl_hebrew",
+   "title": "Other British Library Hebrew Bible manuscripts on OPenn (collection 0047)",
+   "group": "hebrew_bible",
+   "priority": 3,
+   "rights_class": "open",
+   "holder": "British Library via OPenn",
+   "why": "Hundreds of Hebrew manuscripts, public domain.",
+   "terms_url": "https://openn.library.upenn.edu/html/collections.html",
+   "terms_note": "Public Domain Mark.",
+   "nas_subdir": "manuscript_images/hebrew_bible",
+   "fetch": {
+    "kind": "lookup",
+    "note": "list OPenn collection 0047 Bible codices and add http_index entries"
+   }
+  },
+  {
+   "id": "cairo_codex_prophets",
+   "title": "Cairo Codex of the Prophets (Moshe ben Asher)",
+   "group": "hebrew_bible",
+   "priority": 2,
+   "rights_class": "permission_needed",
+   "holder": "Karaite community, Cairo; photos CSIC Madrid",
+   "why": "Masoretic Prophets codex, colophon 895/6.",
+   "terms_url": "https://biblioteca.cchs.csic.es/Codice-Profetas-Cairo/en/",
+   "terms_note": "Photographs (c) CSIC; viewing allowed, bulk copy needs CSIC permission.",
+   "nas_subdir": "manuscript_images/hebrew_bible",
+   "fetch": {
+    "kind": "lookup",
+    "note": "CSIC simurg.csic.es photo archive"
+   }
+  },
+  {
+   "id": "dss_leon_levy",
+   "title": "Dead Sea Scrolls: Leon Levy Digital Library",
+   "group": "hebrew_bible",
+   "priority": 1,
+   "rights_class": "permission_needed",
+   "holder": "Israel Antiquities Authority",
+   "why": "Biblical scrolls 1,000 years older than the medieval codices.",
+   "terms_url": "https://www.deadseascrolls.org.il/terms",
+   "terms_note": "All rights reserved; single copies for private use only. Request already drafted in 'Plan a local Logos archive for the NAS'.",
+   "nas_subdir": "manuscript_images/hebrew_bible",
+   "fetch": {
+    "kind": "lookup",
+    "note": "deadseascrolls.org.il"
+   }
+  },
+  {
+   "id": "dss_israel_museum",
+   "title": "Dead Sea Scrolls: Israel Museum (Great Isaiah Scroll and others)",
+   "group": "hebrew_bible",
+   "priority": 1,
+   "rights_class": "permission_needed",
+   "holder": "The Israel Museum, Jerusalem",
+   "why": "The complete Great Isaiah Scroll (1QIsa-a).",
+   "terms_url": "http://dss.collections.imj.org.il/",
+   "terms_note": "Reuse restricted; ask.",
+   "nas_subdir": "manuscript_images/hebrew_bible",
+   "fetch": {
+    "kind": "lookup",
+    "note": "dss.collections.imj.org.il"
+   }
+  },
+  {
+   "id": "cairo_genizah_biblical",
+   "title": "Cairo Genizah biblical fragments (Taylor-Schechter): Cambridge Digital Library",
+   "group": "hebrew_bible",
+   "priority": 3,
+   "rights_class": "personal_use",
+   "holder": "Cambridge University Library",
+   "why": "Pre-Masoretic and Masoretic fragments, Palestinian/Babylonian vocalisation.",
+   "terms_url": "https://cudl.lib.cam.ac.uk/terms",
+   "terms_note": "CC BY-NC 3.0.",
+   "nas_subdir": "manuscript_images/hebrew_bible",
+   "fetch": {
+    "kind": "lookup",
+    "note": "CUDL collection 'genizah' filtered to biblical fragments; build manifest list"
+   }
+  },
+  {
+   "id": "nash_papyrus_cudl",
+   "title": "Nash Papyrus (Decalogue and Shema, 2nd c. BC)",
+   "group": "hebrew_bible",
+   "priority": 2,
+   "rights_class": "personal_use",
+   "holder": "Cambridge University Library, Or. 233",
+   "why": "Oldest Hebrew biblical text known before Qumran.",
+   "terms_url": "https://cudl.lib.cam.ac.uk/terms",
+   "terms_note": "CC BY-NC 3.0.",
+   "nas_subdir": "manuscript_images/hebrew_bible",
+   "fetch": {
+    "kind": "iiif",
+    "manifests": [
+     "https://cudl.lib.cam.ac.uk/iiif/MS-OR-00233"
+    ]
+   }
+  },
+  {
+   "id": "biblia_rabbinica_1524",
+   "title": "Second Rabbinic Bible (Bomberg, Venice 1524-25)",
+   "group": "hebrew_bible",
+   "priority": 2,
+   "rights_class": "open",
+   "holder": "Daniel Bomberg, Venice",
+   "why": "Jacob ben Chayyim's edition; the Masoretic text behind the KJV.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Public domain (1525).",
+   "nas_subdir": "manuscript_images/hebrew_bible",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "(title:(\"biblia rabbinica\") OR title:(\"mikraot gedolot\")) AND date:[1517 TO 1526]",
+    "max_items": 10,
+    "exclude": []
+   }
+  },
+  {
+   "id": "ginsburg_facsimiles_1898",
+   "title": "Ginsburg, facsimiles of manuscripts of the Hebrew Bible (1897-98)",
+   "group": "hebrew_bible",
+   "priority": 3,
+   "rights_class": "open",
+   "holder": "",
+   "why": "Plates of key Masoretic manuscripts.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
+   "nas_subdir": "manuscript_images/hebrew_bible",
+   "fetch": {
+    "kind": "lookup",
+    "note": "Ginsburg 1897-98 facsimiles: not found on archive.org yet"
+   }
+  },
+  {
+   "id": "peshitta_ambrosianus",
+   "title": "Codex Ambrosianus (Peshitta OT): Ceriani photolithographic facsimile (1876-83)",
+   "group": "versions",
+   "priority": 2,
+   "rights_class": "open",
+   "holder": "Biblioteca Ambrosiana B.21 inf.",
+   "why": "The key 6th-7th c. Syriac Old Testament, plus Ceriani's 1874 Syro-Hexapla facsimile.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
+   "nas_subdir": "manuscript_images/versions",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "translatiosyrape12unse",
+     "codexsyrohexapla00unse"
+    ]
+   }
+  },
+  {
+   "id": "codex_argenteus_1927",
+   "title": "Codex Argenteus (Gothic Gospels): Uppsala phototypic facsimile (1927)",
+   "group": "versions",
+   "priority": 2,
+   "rights_class": "open",
+   "holder": "Uppsala University Library",
+   "why": "Wulfila's 4th-c. Gothic Bible.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
+   "nas_subdir": "manuscript_images/versions",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "title:(\"codex argenteus\") AND date:[1920 TO 1929]",
+    "max_items": 5,
+    "exclude": []
+   }
+  },
+  {
+   "id": "codex_argenteus_uppsala",
+   "title": "Codex Argenteus: Uppsala digital images",
+   "group": "versions",
+   "priority": 3,
+   "rights_class": "open",
+   "holder": "Uppsala University Library",
+   "why": "Modern multispectral images.",
+   "terms_url": "https://www.alvin-portal.org/",
+   "terms_note": "Uppsala publishes most Alvin images as public domain; confirm per record.",
+   "nas_subdir": "manuscript_images/versions",
+   "fetch": {
+    "kind": "lookup",
+    "note": "Alvin portal record for Codex Argenteus"
+   }
+  },
+  {
+   "id": "codex_amiatinus",
+   "title": "Codex Amiatinus (oldest complete Latin Vulgate): Library of Congress / World Digital Library copy",
+   "group": "versions",
+   "priority": 1,
+   "rights_class": "open",
+   "holder": "Biblioteca Medicea Laurenziana, Amiatino 1",
+   "why": "c. 700, the best Vulgate witness.",
+   "terms_url": "https://www.loc.gov/item/2021668243/",
+   "terms_note": "LoC: 'unaware of any copyright or other restrictions ... free to use and reuse.'",
+   "nas_subdir": "manuscript_images/versions",
+   "fetch": {
+    "kind": "iiif",
+    "manifests": [
+     "https://www.loc.gov/item/2021668243/manifest.json"
+    ]
+   }
+  },
+  {
+   "id": "codex_gigas",
+   "title": "Codex Gigas (Stockholm, KB A 148)",
+   "group": "versions",
+   "priority": 3,
+   "rights_class": "open",
+   "holder": "National Library of Sweden",
+   "why": "Largest medieval Latin Bible, with Old Latin Acts and Revelation.",
+   "terms_url": "https://manuscripta.se/ms/100500",
+   "terms_note": "Images CC BY 4.0.",
+   "nas_subdir": "manuscript_images/versions",
+   "fetch": {
+    "kind": "iiif",
+    "manifests": [
+     "https://www.manuscripta.se/iiif/100500/manifest.json"
+    ]
+   }
+  },
+  {
+   "id": "book_of_kells",
+   "title": "Book of Kells",
+   "group": "versions",
+   "priority": 3,
+   "rights_class": "personal_use",
+   "holder": "Trinity College Dublin",
+   "why": "Insular Gospel book (c. 800).",
+   "terms_url": "https://digitalcollections.tcd.ie/",
+   "terms_note": "Check TCD terms (personal use).",
+   "nas_subdir": "manuscript_images/versions",
+   "fetch": {
+    "kind": "lookup",
+    "note": "Trinity College Dublin Digital Collections MS 58"
+   }
+  },
+  {
+   "id": "coptic_versions_morgan",
+   "title": "Pierpont Morgan Coptic biblical codices (Hamuli)",
+   "group": "versions",
+   "priority": 4,
+   "rights_class": "personal_use",
+   "holder": "Morgan Library",
+   "why": "Sahidic Coptic Bible books.",
+   "terms_url": "",
+   "terms_note": "Check terms.",
+   "nas_subdir": "manuscript_images/versions",
+   "fetch": {
+    "kind": "lookup",
+    "note": "Morgan Library CORSAIR"
+   }
+  },
+  {
+   "id": "gutenberg_bible",
+   "title": "Gutenberg Bible (Mainz, c. 1455)",
+   "group": "early_printed",
+   "priority": 1,
+   "rights_class": "open",
+   "holder": "Various copies (incl. Bavarian State Library via World Digital Library)",
+   "why": "The first printed Bible.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Public domain (15th c.).",
+   "nas_subdir": "historic_scans/early_printed_bibles",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "thegutembergbible",
+     "LATGUT_DBS_HS"
+    ]
+   }
+  },
+  {
+   "id": "complutensian_polyglot",
+   "title": "Complutensian Polyglot (Alcala 1514-17, issued 1520-22)",
+   "group": "early_printed",
+   "priority": 1,
+   "rights_class": "open",
+   "holder": "",
+   "why": "First printed Greek New Testament and Septuagint, with Hebrew, Aramaic and Latin.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Public domain.",
+   "nas_subdir": "historic_scans/early_printed_bibles",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "complutensianpolyglot"
+    ]
+   }
+  },
+  {
+   "id": "erasmus_1516",
+   "title": "Erasmus, Novum Instrumentum omne (Basel 1516)",
+   "group": "early_printed",
+   "priority": 1,
+   "rights_class": "open",
+   "holder": "Google Books scan",
+   "why": "First published Greek New Testament; root of the Textus Receptus.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Public domain.",
+   "nas_subdir": "historic_scans/early_printed_bibles",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "bub_gb_wd8jyWdVYRYC"
+    ]
+   }
+  },
+  {
+   "id": "erasmus_later_editions",
+   "title": "Erasmus NT, later editions (1519, 1522, 1527, 1535)",
+   "group": "early_printed",
+   "priority": 2,
+   "rights_class": "open",
+   "holder": "",
+   "why": "How the Textus Receptus changed edition to edition.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Public domain.",
+   "nas_subdir": "historic_scans/early_printed_bibles",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "(title:(\"novum testamentum omne\") OR title:(\"novum instrumentum\")) AND date:[1517 TO 1536]",
+    "max_items": 10,
+    "exclude": []
+   }
+  },
+  {
+   "id": "stephanus_1550",
+   "title": "Stephanus, Editio Regia Greek NT (Paris 1550) and 1551 (first verse numbers)",
+   "group": "early_printed",
+   "priority": 1,
+   "rights_class": "open",
+   "holder": "",
+   "why": "First critical apparatus; the 1551 edition introduced verse numbers.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Public domain.",
+   "nas_subdir": "historic_scans/early_printed_bibles",
+   "fetch": {
+    "kind": "lookup",
+    "note": "Not on archive.org under these titles. Look on e-rara, MDZ (BSB) or Gallica"
+   }
+  },
+  {
+   "id": "beza_greek_nt",
+   "title": "Beza's Greek New Testament (1565-1598)",
+   "group": "early_printed",
+   "priority": 2,
+   "rights_class": "open",
+   "holder": "",
+   "why": "A main source of the KJV New Testament.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Public domain.",
+   "nas_subdir": "historic_scans/early_printed_bibles",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "creator:(beza OR \"beze\") AND title:(novum testamentum OR \"iesu christi\") AND date:[1565 TO 1598]",
+    "max_items": 10,
+    "exclude": []
+   }
+  },
+  {
+   "id": "elzevir_1633",
+   "title": "Elzevir Greek NT (1624, 1633: 'Textus Receptus')",
+   "group": "early_printed",
+   "priority": 2,
+   "rights_class": "open",
+   "holder": "",
+   "why": "Source of the phrase 'textus receptus'.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Public domain.",
+   "nas_subdir": "historic_scans/early_printed_bibles",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "date:[1624 TO 1641] AND title:(\"kaine diatheke\" OR \"novum testamentum\")",
+    "max_items": 10,
+    "exclude": []
+   }
+  },
+  {
+   "id": "tyndale_nt",
+   "title": "Tyndale New Testament (1526, 1534) and facsimiles",
+   "group": "early_printed",
+   "priority": 1,
+   "rights_class": "open",
+   "holder": "",
+   "why": "First printed English New Testament from Greek.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Public domain (incl. 19th-c. facsimiles).",
+   "nas_subdir": "historic_scans/early_printed_bibles",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "creator:(tyndale) AND title:(testament) AND date:[1526 TO 1871]",
+    "max_items": 15,
+    "exclude": []
+   }
+  },
+  {
+   "id": "luther_bible_1522_1545",
+   "title": "Luther Bible: September Testament (1522), full Bible (1534) and 1545",
+   "group": "early_printed",
+   "priority": 1,
+   "rights_class": "open",
+   "holder": "",
+   "why": "Luther's German Bible.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Public domain.",
+   "nas_subdir": "historic_scans/early_printed_bibles",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "(title:(\"das newe testament deutzsch\") OR title:(\"biblia das ist die gantze heilige schrifft\")) AND date:[1522 TO 1546]",
+    "max_items": 15,
+    "exclude": []
+   }
+  },
+  {
+   "id": "geneva_bible_1560",
+   "title": "Geneva Bible (1560)",
+   "group": "early_printed",
+   "priority": 2,
+   "rights_class": "open",
+   "holder": "",
+   "why": "The Reformers' English Bible.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Public domain.",
+   "nas_subdir": "historic_scans/early_printed_bibles",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "title:(bible) AND (title:(geneva) OR title:(\"conteyned in the olde and newe testament\")) AND date:[1560 TO 1561]",
+    "max_items": 8,
+    "exclude": []
+   }
+  },
+  {
+   "id": "kjv_1611",
+   "title": "King James Version, first edition (1611)",
+   "group": "early_printed",
+   "priority": 1,
+   "rights_class": "open",
+   "holder": "",
+   "why": "The 1611 'He' Bible.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Public domain (1611); scan provenance not stated by uploader.",
+   "nas_subdir": "historic_scans/early_printed_bibles",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "1611-king-james-bible"
+    ]
+   }
+  },
+  {
+   "id": "sixtine_clementine_vulgate",
+   "title": "Sixtine (1590) and Clementine (1592) Vulgate",
+   "group": "early_printed",
+   "priority": 3,
+   "rights_class": "open",
+   "holder": "",
+   "why": "Official Catholic Latin Bible.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Public domain.",
+   "nas_subdir": "historic_scans/early_printed_bibles",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "title:(\"biblia sacra vulgatae editionis\") AND date:[1590 TO 1600]",
+    "max_items": 8,
+    "exclude": []
+   }
+  },
+  {
+   "id": "polyglots_antwerp_paris_london",
+   "title": "Antwerp (1569-72), Paris (1629-45) and London/Walton (1654-57) Polyglots",
+   "group": "early_printed",
+   "priority": 3,
+   "rights_class": "open",
+   "holder": "",
+   "why": "Brought Syriac, Samaritan, Arabic and Ethiopic versions into print.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Public domain.",
+   "nas_subdir": "historic_scans/early_printed_bibles",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "title:(\"biblia sacra polyglotta\") OR (title:(hebraice AND chaldaice) AND date:[1568 TO 1660])",
+    "max_items": 25,
+    "exclude": []
+   }
+  },
+  {
+   "id": "tischendorf_octava",
+   "title": "Tischendorf, Novum Testamentum Graece, editio octava critica maior (1869-94)",
+   "group": "early_printed",
+   "priority": 3,
+   "rights_class": "open",
+   "holder": "",
+   "why": "The great 19th-c. apparatus.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
+   "nas_subdir": "historic_scans/early_printed_bibles",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "creator:(tischendorf) AND title:(\"novum testamentum graece\") AND date:[1869 TO 1894]",
+    "max_items": 8,
+    "exclude": []
+   }
+  },
+  {
+   "id": "westcott_hort_1881",
+   "title": "Westcott and Hort, The New Testament in the Original Greek (1881-82)",
+   "group": "early_printed",
+   "priority": 3,
+   "rights_class": "open",
+   "holder": "",
+   "why": "Basis of the modern critical text.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
+   "nas_subdir": "historic_scans/early_printed_bibles",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "creator:(westcott) AND title:(\"new testament in the original greek\") AND date:[1881 TO 1896]",
+    "max_items": 6,
+    "exclude": []
+   }
+  },
+  {
+   "id": "migne_pg",
+   "title": "Migne, Patrologia Graeca (161 vols, 1857-66), complete",
+   "group": "fathers",
+   "priority": 3,
+   "rights_class": "open",
+   "holder": "J.-P. Migne, Paris",
+   "why": "Greek fathers in Greek with Latin translation (about 390 GB).",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Public domain.",
+   "nas_subdir": "historic_scans/patristic_scans",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "PatrologiaGraeca"
+    ]
+   }
+  },
+  {
+   "id": "migne_pl",
+   "title": "Migne, Patrologia Latina (221 vols, 1844-65)",
+   "group": "fathers",
+   "priority": 3,
+   "rights_class": "open",
+   "holder": "J.-P. Migne, Paris",
+   "why": "Latin fathers to Innocent III.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Public domain.",
+   "nas_subdir": "historic_scans/patristic_scans",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "title:(\"patrologiae cursus completus\") AND (title:(latina) OR title:(\"series latina\")) AND date:[1840 TO 1905]",
+    "max_items": 300,
+    "exclude": [
+     "i",
+     "d",
+     "e",
+     "n",
+     "t",
+     "i",
+     "f",
+     "i",
+     "e",
+     "r",
+     " ",
+     "a",
+     "s",
+     "c"
+    ]
+   }
+  },
+  {
+   "id": "csel_series",
+   "title": "Corpus Scriptorum Ecclesiasticorum Latinorum (Vienna, volumes to 1929)",
+   "group": "fathers",
+   "priority": 3,
+   "rights_class": "open",
+   "holder": "Vienna Academy",
+   "why": "Critical Latin patristic editions.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org. Skips the CSEL volumes the church-fathers job already has.",
+   "nas_subdir": "historic_scans/patristic_scans",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "title:(\"corpus scriptorum ecclesiasticorum latinorum\") AND date:[1866 TO 1929]",
+    "max_items": 120,
+    "exclude": [
+     "sanctiaureliaugu281augu",
+     "sanctiaureliaugu401augu",
+     "sanctiaureliaugu402augu",
+     "sanctiaureliaugu42augu",
+     "corpusscriptorum60auguuoft"
+    ]
+   }
+  },
+  {
+   "id": "gcs_series",
+   "title": "Die griechischen christlichen Schriftsteller (Berlin, volumes to 1929)",
+   "group": "fathers",
+   "priority": 3,
+   "rights_class": "open",
+   "holder": "Berlin Academy",
+   "why": "Critical Greek patristic editions.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
+   "nas_subdir": "historic_scans/patristic_scans",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "title:(\"griechischen christlichen schriftsteller\") AND date:[1897 TO 1929]",
+    "max_items": 80,
+    "exclude": [
+     "origeneswerke05orig"
+    ]
+   }
+  },
+  {
+   "id": "maurist_augustine",
+   "title": "Augustine, Maurist edition of the Opera (Paris 1679-1700)",
+   "group": "fathers",
+   "priority": 2,
+   "rights_class": "open",
+   "holder": "Benedictines of St Maur",
+   "why": "Standard edition of Augustine for 200 years.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Public domain.",
+   "nas_subdir": "historic_scans/patristic_scans",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "title:(\"augustini\") AND title:(opera OR operum) AND date:[1679 TO 1700]",
+    "max_items": 20,
+    "exclude": []
+   }
+  },
+  {
+   "id": "erasmus_fathers_editions",
+   "title": "Erasmus' Froben edition of Augustine's works (Basel 1528-29)",
+   "group": "fathers",
+   "priority": 3,
+   "rights_class": "open",
+   "holder": "Froben, Basel",
+   "why": "Renaissance editions that shaped the Reformation's reading of the fathers.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Public domain.",
+   "nas_subdir": "historic_scans/patristic_scans",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "title:(augustini) AND (title:operum OR title:tomus) AND date:[1528 TO 1530]",
+    "max_items": 20,
+    "exclude": []
+   }
+  },
+  {
+   "id": "fathers_manuscripts",
+   "title": "Early manuscripts of the fathers' works (Augustine, Jerome, Gregory, Athanasius...)",
+   "group": "fathers",
+   "priority": 3,
+   "rights_class": "personal_use",
+   "holder": "Various",
+   "why": "Photos of the oldest copies of the fathers' writings.",
+   "terms_url": "",
+   "terms_note": "Per-library terms; added one by one.",
+   "nas_subdir": "manuscript_images/fathers",
+   "fetch": {
+    "kind": "lookup",
+    "note": "Weekly research pass: find oldest MSS on Gallica, e-codices, Cambridge, BSB with open/NC terms and add IIIF entries"
+   }
+  },
+  {
+   "id": "aquinas_leonine",
+   "title": "Thomas Aquinas, Leonine edition (Rome, volumes 1882-1930)",
+   "group": "theologians",
+   "priority": 3,
+   "rights_class": "open",
+   "holder": "Leonine Commission",
+   "why": "Critical edition of Aquinas, incl. the Summa Theologiae.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
+   "nas_subdir": "historic_scans/theologian_scans",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "title:(\"iussu impensaque leonis xiii\") AND date:[1882 TO 1930]",
+    "max_items": 30,
+    "exclude": []
+   }
+  },
+  {
+   "id": "luther_weimar",
+   "title": "Luther, Weimar Ausgabe (volumes 1883-1929)",
+   "group": "theologians",
+   "priority": 3,
+   "rights_class": "open",
+   "holder": "Weimar",
+   "why": "Critical edition of Luther's works.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
+   "nas_subdir": "historic_scans/theologian_scans",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "title:(\"luthers werke\") AND title:(kritische OR gesamtausgabe) AND date:[1883 TO 1929]",
+    "max_items": 150,
+    "exclude": []
+   }
+  },
+  {
+   "id": "luther_95_theses_prints",
+   "title": "Luther's 95 Theses and 1520 treatises: original prints",
+   "group": "theologians",
+   "priority": 2,
+   "rights_class": "open",
+   "holder": "",
+   "why": "Founding Reformation documents in their first printings.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Public domain.",
+   "nas_subdir": "historic_scans/theologian_scans",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "creator:(luther) AND date:[1517 TO 1521]",
+    "max_items": 40,
+    "exclude": []
+   }
+  },
+  {
+   "id": "calvin_opera",
+   "title": "Calvin, Ioannis Calvini Opera quae supersunt omnia (Corpus Reformatorum, 1863-1900)",
+   "group": "theologians",
+   "priority": 3,
+   "rights_class": "open",
+   "holder": "Brunswick",
+   "why": "Critical edition of Calvin's works.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
+   "nas_subdir": "historic_scans/theologian_scans",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "title:(\"calvini opera quae supersunt omnia\")",
+    "max_items": 70,
+    "exclude": []
+   }
+  },
+  {
+   "id": "calvin_institutes_editions",
+   "title": "Calvin, Institutio Christianae Religionis: 1536, 1539 and 1559 editions",
+   "group": "theologians",
+   "priority": 2,
+   "rights_class": "open",
+   "holder": "",
+   "why": "First editions of the Institutes.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Public domain.",
+   "nas_subdir": "historic_scans/theologian_scans",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "creator:(calvin) AND title:(institutio) AND date:[1536 TO 1560]",
+    "max_items": 15,
+    "exclude": []
+   }
+  },
+  {
+   "id": "anselm_bernard_bonaventure",
+   "title": "Anselm, Bernard and Bonaventure: standard Opera (Gerberon 1675, Mabillon 1690, Quaracchi 1882-1902)",
+   "group": "theologians",
+   "priority": 4,
+   "rights_class": "open",
+   "holder": "",
+   "why": "Medieval theology.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
+   "nas_subdir": "historic_scans/theologian_scans",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "title:(\"opera omnia\") AND (title:bonaventurae OR title:anselmi OR title:bernardi) AND date:[1675 TO 1929]",
+    "max_items": 40,
+    "exclude": []
+   }
+  },
+  {
+   "id": "wesley_works_jackson",
+   "title": "John Wesley, Works (Jackson edition, 1829-31 / 1872)",
+   "group": "theologians",
+   "priority": 4,
+   "rights_class": "open",
+   "holder": "",
+   "why": "Wesley's sermons, journals and letters.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
+   "nas_subdir": "historic_scans/theologian_scans",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "creator:(wesley) AND title:(\"works of the rev. john wesley\") AND date:[1829 TO 1872]",
+    "max_items": 16,
+    "exclude": []
+   }
+  },
+  {
+   "id": "edwards_works_19c",
+   "title": "Jonathan Edwards, Works (Worcester 1808-09; Dwight 1829-30)",
+   "group": "theologians",
+   "priority": 4,
+   "rights_class": "open",
+   "holder": "",
+   "why": "American Reformed theology.",
+   "terms_url": "https://archive.org/about/terms.php",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
+   "nas_subdir": "historic_scans/theologian_scans",
+   "fetch": {
+    "kind": "ia_search",
+    "query": "creator:(edwards) AND title:(\"works of president edwards\" OR \"works of jonathan edwards\") AND date:[1808 TO 1850]",
+    "max_items": 15,
+    "exclude": []
+   }
+  }
+ ]
+}
