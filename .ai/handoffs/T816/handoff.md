@@ -14,3 +14,8 @@
 - Next agent: read `<dest>/_manifest/image_crawl/STATUS.md` (copy in the owner's
   `03_World_View/_logos_image_crawl_status/`), fix failing targets in `build_catalog.py`,
   rebuild `catalog.json`, push to this branch.
+
+## Weekly pass 2026-12-13
+- Laptop offline since 2026-12-10 01:58 UTC; the setup run never reported, so no crawl status exists yet.
+- Added 14 British Library Hebrew Bible codices on OPenn (Gaster Bibles, King's Bible, Lisbon Bible...) as one `http_index` item with several listings (crawler now accepts `index_urls`).
+- Stephanus 1550: BSB copy bsb11058944 (NoC-NC, personal_use), MDZ IIIF manifest unverified.

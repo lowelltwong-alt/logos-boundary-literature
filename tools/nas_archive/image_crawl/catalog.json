@@ -603,18 +603,34 @@
   },
   {
    "id": "openn_bl_hebrew",
-   "title": "Other British Library Hebrew Bible manuscripts on OPenn (collection 0047)",
+   "title": "British Library Hebrew Bible codices on OPenn: Gaster Bibles (10th c.), 12th-13th c. Bibles, King's Bible, Lisbon Bible",
    "group": "hebrew_bible",
-   "priority": 3,
+   "priority": 2,
    "rights_class": "open",
    "holder": "British Library via OPenn",
-   "why": "Hundreds of Hebrew manuscripts, public domain.",
+   "why": "The earliest Masoretic codices in London after Or 4445, plus fine medieval Bibles. About 70 more Bible MSS are listed at openn.library.upenn.edu/html/0047.html.",
    "terms_url": "https://openn.library.upenn.edu/html/collections.html",
    "terms_note": "Public Domain Mark.",
    "nas_subdir": "manuscript_images/hebrew_bible",
    "fetch": {
-    "kind": "lookup",
-    "note": "list OPenn collection 0047 Bible codices and add http_index entries"
+    "kind": "http_index",
+    "index_urls": [
+     "https://openn.library.upenn.edu/Data/0047/or_9879/data/master/",
+     "https://openn.library.upenn.edu/Data/0047/or_9880/data/master/",
+     "https://openn.library.upenn.edu/Data/0047/or_9881/data/master/",
+     "https://openn.library.upenn.edu/Data/0047/or_9882/data/master/",
+     "https://openn.library.upenn.edu/Data/0047/add_ms_21161/data/master/",
+     "https://openn.library.upenn.edu/Data/0047/add_ms_4708/data/master/",
+     "https://openn.library.upenn.edu/Data/0047/add_ms_9403/data/master/",
+     "https://openn.library.upenn.edu/Data/0047/or_11016/data/master/",
+     "https://openn.library.upenn.edu/Data/0047/arundel_or_2/data/master/",
+     "https://openn.library.upenn.edu/Data/0047/harley_ms_5710/data/master/",
+     "https://openn.library.upenn.edu/Data/0047/harley_ms_5711/data/master/",
+     "https://openn.library.upenn.edu/Data/0047/kings_ms_1/data/master/",
+     "https://openn.library.upenn.edu/Data/0047/add_ms_15250/data/master/",
+     "https://openn.library.upenn.edu/Data/0047/or_2626/data/master/"
+    ],
+    "pattern": "\\.(jpe?g|tiff?)$"
    }
   },
   {
@@ -932,15 +948,17 @@
    "title": "Stephanus, Editio Regia Greek NT (Paris 1550) and 1551 (first verse numbers)",
    "group": "early_printed",
    "priority": 1,
-   "rights_class": "open",
-   "holder": "",
-   "why": "First critical apparatus; the 1551 edition introduced verse numbers.",
-   "terms_url": "https://archive.org/about/terms.php",
-   "terms_note": "Public domain.",
+   "rights_class": "personal_use",
+   "holder": "Bayerische Staatsbibliothek (copy: Regensburg, Staatliche Bibliothek 999/2Script.67)",
+   "why": "First critical apparatus; the 1551 edition introduced verse numbers. This BSB copy is the 1550 Gospels-Acts volume; the Epistles volume and 1551 are still to find.",
+   "terms_url": "http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb11058944-4",
+   "terms_note": "BSB: 'No copyright - Non-commercial use only' (RightsStatements NoC-NC 1.0). Manifest URL follows the MDZ API pattern; not yet verified.",
    "nas_subdir": "historic_scans/early_printed_bibles",
    "fetch": {
-    "kind": "lookup",
-    "note": "Not on archive.org under these titles. Look on e-rara, MDZ (BSB) or Gallica"
+    "kind": "iiif",
+    "manifests": [
+     "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11058944/manifest"
+    ]
    }
   },
   {

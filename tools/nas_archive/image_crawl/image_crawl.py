@@ -252,13 +252,21 @@ def build_plan(item, item_state, dest_dir):
             (dest_dir / f"m{i:02d}_manifest.json").write_text(json.dumps(man, ensure_ascii=False, indent=1), encoding="utf-8")
     elif kind == "http_index":
         # plain directory listing (e.g. OPenn); take links matching the pattern
-        with http_get(fetch["index_url"]) as r:
-            html = r.read().decode("utf-8", "replace")
+        indexes = fetch.get("index_urls") or [fetch["index_url"]]
         pat = re.compile(fetch.get("pattern", r"\.(jpe?g|tiff?|xml)$"), re.I)
-        for href in sorted(set(re.findall(r'href="([^"?#]+)"', html))):
-            if pat.search(href):
-                files.append({"rel": safe_name(urllib.parse.unquote(href.split("/")[-1])),
-                              "url": urllib.parse.urljoin(fetch["index_url"], href)})
+        for index_url in indexes:
+            # several listings: one subfolder each, named after the part before /data/
+            sub = "" if len(indexes) == 1 else safe_name(index_url.split("/data/")[0].rstrip("/").split("/")[-1]) + "/"
+            try:
+                with http_get(index_url) as r:
+                    html = r.read().decode("utf-8", "replace")
+            except Exception as e:
+                item_state.setdefault("plan_errors", {})[index_url] = str(e)[:300]
+                continue
+            for href in sorted(set(re.findall(r'href="([^"?#]+)"', html))):
+                if pat.search(href):
+                    files.append({"rel": sub + safe_name(urllib.parse.unquote(href.split("/")[-1])),
+                                  "url": urllib.parse.urljoin(index_url, href)})
     elif kind == "url_template":
         # numbered images with no manifest: probe from start until `stop_after` misses in a row
         tpl, n, misses = fetch["template"], int(fetch.get("start", 1)), 0

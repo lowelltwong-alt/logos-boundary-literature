@@ -108,8 +108,9 @@ add("london_codex_or4445","London Codex of the Pentateuch (BL Or 4445, c. 925-95
     {"kind":"http_index","index_url":"https://openn.library.upenn.edu/Data/0047/or_4445/data/master/","pattern":"\\.(jpe?g|tiff?)$"},
     "British Library (mirror: OPenn, University of Pennsylvania)","One of the oldest Masoretic Pentateuch codices, with full Masorah.",
     "https://openn.library.upenn.edu/Data/0047/html/or_4445.html","OPenn: 'free of known copyright restrictions and in the public domain' (Public Domain Mark).")
-add("openn_bl_hebrew","Other British Library Hebrew Bible manuscripts on OPenn (collection 0047)","hebrew_bible",3,"open",LK("list OPenn collection 0047 Bible codices and add http_index entries"),
-    "British Library via OPenn","Hundreds of Hebrew manuscripts, public domain.","https://openn.library.upenn.edu/html/collections.html","Public Domain Mark.")
+add("openn_bl_hebrew","British Library Hebrew Bible codices on OPenn: Gaster Bibles (10th c.), 12th-13th c. Bibles, King's Bible, Lisbon Bible","hebrew_bible",2,"open",
+    {"kind":"http_index","index_urls":[f"https://openn.library.upenn.edu/Data/0047/{m}/data/master/" for m in ['or_9879', 'or_9880', 'or_9881', 'or_9882', 'add_ms_21161', 'add_ms_4708', 'add_ms_9403', 'or_11016', 'arundel_or_2', 'harley_ms_5710', 'harley_ms_5711', 'kings_ms_1', 'add_ms_15250', 'or_2626']],"pattern":"\\.(jpe?g|tiff?)$"},
+    "British Library via OPenn","The earliest Masoretic codices in London after Or 4445, plus fine medieval Bibles. About 70 more Bible MSS are listed at openn.library.upenn.edu/html/0047.html.","https://openn.library.upenn.edu/html/collections.html","Public Domain Mark.")
 add("cairo_codex_prophets","Cairo Codex of the Prophets (Moshe ben Asher)","hebrew_bible",2,"permission_needed",LK("CSIC simurg.csic.es photo archive"),
     "Karaite community, Cairo; photos CSIC Madrid","Masoretic Prophets codex, colophon 895/6.","https://biblioteca.cchs.csic.es/Codice-Profetas-Cairo/en/",
     "Photographs (c) CSIC; viewing allowed, bulk copy needs CSIC permission.")
@@ -155,8 +156,10 @@ add("erasmus_1516","Erasmus, Novum Instrumentum omne (Basel 1516)","early_printe
     "Google Books scan","First published Greek New Testament; root of the Textus Receptus.",IAT,"Public domain.","historic_scans/"+EP)
 add("erasmus_later_editions","Erasmus NT, later editions (1519, 1522, 1527, 1535)","early_printed",2,"open",
     ias('(title:("novum testamentum omne") OR title:("novum instrumentum")) AND date:[1517 TO 1536]',10),"","How the Textus Receptus changed edition to edition.",IAT,"Public domain.","historic_scans/"+EP)
-add("stephanus_1550","Stephanus, Editio Regia Greek NT (Paris 1550) and 1551 (first verse numbers)","early_printed",1,"open",
-    LK("Not on archive.org under these titles. Look on e-rara, MDZ (BSB) or Gallica"),"","First critical apparatus; the 1551 edition introduced verse numbers.",IAT,"Public domain.","historic_scans/"+EP)
+add("stephanus_1550","Stephanus, Editio Regia Greek NT (Paris 1550) and 1551 (first verse numbers)","early_printed",1,"personal_use",
+    {"kind":"iiif","manifests":["https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11058944/manifest"]},"Bayerische Staatsbibliothek (copy: Regensburg, Staatliche Bibliothek 999/2Script.67)",
+    "First critical apparatus; the 1551 edition introduced verse numbers. This BSB copy is the 1550 Gospels-Acts volume; the Epistles volume and 1551 are still to find.",
+    "http://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb11058944-4","BSB: 'No copyright - Non-commercial use only' (RightsStatements NoC-NC 1.0). Manifest URL follows the MDZ API pattern; not yet verified.","historic_scans/"+EP)
 add("beza_greek_nt","Beza's Greek New Testament (1565-1598)","early_printed",2,"open",
     ias('creator:(beza OR "beze") AND title:(novum testamentum OR "iesu christi") AND date:[1565 TO 1598]',10),"","A main source of the KJV New Testament.",IAT,"Public domain.","historic_scans/"+EP)
 add("elzevir_1633","Elzevir Greek NT (1624, 1633: 'Textus Receptus')","early_printed",2,"open",
