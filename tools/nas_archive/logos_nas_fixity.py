@@ -16,7 +16,7 @@ yourself), so the files and their fingerprints can never be changed together.
 import datetime, hashlib, json, os, sys
 from pathlib import Path
 
-SKIP_DIRS = {"_manifest", "#recycle", "@Recycle", "#snapshot", ".git"}
+SKIP_DIRS = {"#recycle", "@Recycle", "#snapshot", ".git"}
 
 def sha256(p):
     h = hashlib.sha256()
@@ -27,7 +27,8 @@ def sha256(p):
 
 def walk(root):
     for dirpath, dirnames, filenames in os.walk(root):
-        dirnames[:] = sorted(d for d in dirnames if d not in SKIP_DIRS)
+        dirnames[:] = sorted(d for d in dirnames if d not in SKIP_DIRS
+                             and not (Path(dirpath).name == "_manifest" and d == "fixity"))
         for name in sorted(filenames):
             p = Path(dirpath) / name
             yield p.relative_to(root).as_posix(), p
