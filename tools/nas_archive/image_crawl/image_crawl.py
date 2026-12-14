@@ -27,7 +27,7 @@ import urllib.error
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-UA = "logos-personal-archive-crawler/1.0 (personal non-commercial study; slow, one request at a time)"
+UA = "Mozilla/5.0 (compatible; logos-personal-archive-crawler/1.1; personal non-commercial study; one request at a time)"
 DOWNLOAD_CLASSES = {"open": "10_open", "personal_use": "20_restricted"}
 IA_KEEP_FORMATS = {
     "Single Page Processed JP2 ZIP", "Single Page Original JP2 ZIP", "Single Page Original JP2 Tar",
@@ -354,6 +354,7 @@ def process_item(item, st, dest, budget, log, dry):
     if dry:
         print(f"   would plan {item['fetch']['kind']}")
         return
+    st.pop("plan_errors", None)  # rebuilt on every attempt; any left after planning keep the item partial
     files, extra = build_plan(item, st, d)
     d.mkdir(parents=True, exist_ok=True)
     src = {k: item.get(k) for k in ("id", "title", "holder", "rights_class", "terms_url", "terms_note", "why", "group")}
@@ -386,7 +387,10 @@ def process_item(item, st, dest, budget, log, dry):
                 break
     save_json(done_path, done)
     st["files_done"] = sum(1 for f in files if f["rel"] in done)
-    if files and st["files_done"] == len(files):
+    plan_errors = st.get("plan_errors")
+    if plan_errors:
+        st["last_error"] = "could not list: " + "; ".join(f"{k}: {v}" for k, v in plan_errors.items())[:400]
+    if files and st["files_done"] == len(files) and not plan_errors:
         st["status"] = "complete"
         st["attempts"] = 0
         st.pop("last_error", None)
