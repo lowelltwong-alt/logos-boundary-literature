@@ -1,7 +1,7 @@
 object_type: governance_dependency_map_mirror
 trust_zone: canonical
 lifecycle_status: active
-provenance_note: "Created 2026-06-29 to mirror the upstream Logos governance dependency-map update gate inside logos-boundary-literature. Updated 2026-07-06 for Fable PR-6 boundary schema-control and authority-crosswalk surfaces. Updated 2026-07-07 for W2-2 mirror freshness checks. Updated 2026-07-11 for W2-8 LLOS v1 adapter and empty lesson-index bootstrap."
+provenance_note: "Created 2026-06-29 to mirror the upstream Logos governance dependency-map update gate inside logos-boundary-literature. Updated 2026-07-06 for Fable PR-6 boundary schema-control and authority-crosswalk surfaces. Updated 2026-07-07 for W2-2 mirror freshness checks. Updated 2026-07-11 for W2-8 LLOS v1 adapter and empty lesson-index bootstrap. Updated 2026-12-09 (T964) to record content digests of the mirrored upstream controls; freshness is now checked against those digests, and the upstream commit is kept as a provenance record."
 reason_for_inclusion: "Force boundary-local governance changes to check the upstream governance dependency map and local mirror surfaces instead of relying on chat memory."
 schema_version: governance_dependency_map_mirror.v1
 mirror_id: logos_boundary_literature_governance_dependency_map_mirror
@@ -15,8 +15,12 @@ upstream_dependency_map:
 mirror_freshness:
   freshness_standard_ref: logos-governance-architecture:governance/MIRROR_FRESHNESS_STANDARD.yaml
   cross_repo_reference_manifest_ref: logos-governance-architecture:governance/CROSS_REPO_REFERENCE_MANIFEST.yaml
-  upstream_governance_commit: ad338b5c2dc2c8d979843707aaaabb834cf64785
-  verified_against_upstream_commit_at: "2026-07-07T00:00:00Z"
+  upstream_governance_commit: dda23940f159bc0615642a8ed0e8eb2a967e3902
+  verified_against_upstream_commit_at: "2026-12-09T00:00:00Z"
+  upstream_content_sha256:
+    dependency_map_artifact_GD-014: 07e098a37a589d4aa49b992e10da9a54086e635173e9e0754fd27d4e53aec6c5
+    mirror_freshness_standard: 276aea0d12b9ff1616e2a5ef4b1077a545c1f4cabfbda4879fe512e507cca6ed
+    cross_repo_reference_manifest: 6982bc7d9390cdb7a945d3210e02b5f577b274e2fb753bb4ad55c57ee9a3f4e7
   staleness_budget_days: 14
   local_source_repo_root_candidates:
     - ../logos-governance-architecture
