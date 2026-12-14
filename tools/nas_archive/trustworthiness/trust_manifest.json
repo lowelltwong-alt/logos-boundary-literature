@@ -1,0 +1,4461 @@
+{
+ "schema": "logos_nas_archive_manifest.v1",
+ "generated": "2026-12-14",
+ "task": "trustworthiness-archive",
+ "note": "Owner approved all items on 2026-12-14 (decision card). Licence classes are AI drafts; licence_verified=false items are pre-1930 public domain by date and should be confirmed on the archive.org page. Each item's 'graph' block holds knowledge-graph tags using ontology_core node classes and doctrine-genealogy fields.",
+ "items": [
+  {
+   "id": "westcott-hort-introduction",
+   "name": "Westcott and Hort, The New Testament in the Original Greek: Introduction and Appendix (1881-82)",
+   "category": "transmission",
+   "area": "transmission",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/newtestamentinor82west",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "newtestamentinor82west"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/transmission_and_textual_criticism/westcott-hort-introduction",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "transmission",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1881-1896",
+     "date_precision": "decade"
+    },
+    "event": "textual_criticism_method"
+   }
+  },
+  {
+   "id": "scrivener-plain-introduction",
+   "name": "Scrivener, A Plain Introduction to the Criticism of the New Testament, 4th ed. (1894)",
+   "category": "transmission",
+   "area": "transmission",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~90 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 90000000,
+   "landing_url": "https://archive.org/details/aplainintroducti00scriuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "aplainintroducti00scriuoft",
+     "cu31924092355118",
+     "cu31924092355100"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/transmission_and_textual_criticism/scrivener-plain-introduction",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "transmission",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1894",
+     "date_precision": "year"
+    }
+   }
+  },
+  {
+   "id": "kenyon-handbook-textual-criticism",
+   "name": "Kenyon, Handbook to the Textual Criticism of the New Testament (1901/1912)",
+   "category": "transmission",
+   "area": "transmission",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/handbooktotextua00kenyuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "handbooktotextua00kenyuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/transmission_and_textual_criticism/kenyon-handbook-textual-criticism",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "transmission",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1901-1926",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "kenyon-our-bible-ancient-mss",
+   "name": "Kenyon, Our Bible and the Ancient Manuscripts (1895/1903)",
+   "category": "transmission",
+   "area": "transmission",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/ourbibleancien00keny",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "ourbibleancien00keny"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/transmission_and_textual_criticism/kenyon-our-bible-ancient-mss",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "transmission",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1895-1928",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "ginsburg-introduction-massoretic",
+   "name": "Ginsburg, Introduction to the Massoretico-Critical Edition of the Hebrew Bible (1897)",
+   "category": "transmission",
+   "area": "transmission",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/introductionofma00ginsuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "introductionofma00ginsuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/transmission_and_textual_criticism/ginsburg-introduction-massoretic",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "transmission",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1897",
+     "date_precision": "year"
+    },
+    "testament": "OT"
+   }
+  },
+  {
+   "id": "kennicott-vetus-testamentum",
+   "name": "Kennicott, Vetus Testamentum Hebraicum cum variis lectionibus (1776-80)",
+   "category": "transmission",
+   "area": "transmission",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~90 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 90000000,
+   "landing_url": "https://archive.org/details/vetustestamentum02kenn",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "vetustestamentum02kenn",
+     "vetustestamentum01kenn",
+     "kennicott_vetus-testamentum-hebraicum-cum-variis-lectionibus-1776"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/transmission_and_textual_criticism/kennicott-vetus-testamentum",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "transmission",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1776-1780",
+     "date_precision": "decade"
+    },
+    "testament": "OT"
+   }
+  },
+  {
+   "id": "derossi-variae-lectiones",
+   "name": "De Rossi, Variae lectiones Veteris Testamenti (1784-88)",
+   "category": "transmission",
+   "area": "transmission",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/VariaeLectiones",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "VariaeLectiones"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/transmission_and_textual_criticism/derossi-variae-lectiones",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "transmission",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1784-1798",
+     "date_precision": "decade"
+    },
+    "testament": "OT"
+   }
+  },
+  {
+   "id": "westcott-history-canon-nt",
+   "name": "Westcott, A General Survey of the History of the Canon of the New Testament (1889)",
+   "category": "canon",
+   "area": "canon",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/ageneralsurveyof00westuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "ageneralsurveyof00westuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/canon/westcott-history-canon-nt",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "canon",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1855-1896",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "gregory-canon-and-text",
+   "name": "Gregory, Canon and Text of the New Testament (1907)",
+   "category": "canon",
+   "area": "canon",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/canonandtextnew00greguoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "canonandtextnew00greguoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/canon/gregory-canon-and-text",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "canon",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1907-1924",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "swete-introduction-ot-greek",
+   "name": "Swete, An Introduction to the Old Testament in Greek (1900/1914)",
+   "category": "transmission",
+   "area": "transmission",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/anintrotooldtes00swetuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "anintrotooldtes00swetuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/transmission_and_textual_criticism/swete-introduction-ot-greek",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "transmission",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1900-1914",
+     "date_precision": "decade"
+    },
+    "testament": "OT"
+   }
+  },
+  {
+   "id": "green-ot-canon",
+   "name": "W. H. Green, General Introduction to the Old Testament: The Canon (1898)",
+   "category": "canon",
+   "area": "canon",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/generalintroduct00gree",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "generalintroduct00gree"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/canon/green-ot-canon",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "canon",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1898-1899",
+     "date_precision": "decade"
+    },
+    "testament": "OT"
+   }
+  },
+  {
+   "id": "green-ot-text",
+   "name": "W. H. Green, General Introduction to the Old Testament: The Text (1899)",
+   "category": "transmission",
+   "area": "transmission",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/generalintroduct1899gree",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "generalintroduct1899gree"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/transmission_and_textual_criticism/green-ot-text",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "transmission",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1899",
+     "date_precision": "year"
+    },
+    "testament": "OT"
+   }
+  },
+  {
+   "id": "warfield-textual-criticism",
+   "name": "Warfield, An Introduction to the Textual Criticism of the New Testament (1886)",
+   "category": "transmission",
+   "area": "transmission",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/introductionto00warf",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "introductionto00warf"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/transmission_and_textual_criticism/warfield-textual-criticism",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "transmission",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1886-1907",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "nestle-textual-criticism",
+   "name": "Nestle, Introduction to the Textual Criticism of the Greek New Testament (1901)",
+   "category": "transmission",
+   "area": "transmission",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/introductiontote00nestrich",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "introductiontote00nestrich"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/transmission_and_textual_criticism/nestle-textual-criticism",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "transmission",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1901",
+     "date_precision": "year"
+    }
+   }
+  },
+  {
+   "id": "burgon-revision-revised",
+   "name": "Burgon, The Revision Revised (1883)",
+   "category": "transmission",
+   "area": "transmission",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/a549037300burguoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "a549037300burguoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/transmission_and_textual_criticism/burgon-revision-revised",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "transmission",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1883",
+     "date_precision": "year"
+    },
+    "side": "byzantine_priority"
+   }
+  },
+  {
+   "id": "ramsay-bearing-recent-discovery",
+   "name": "Ramsay, The Bearing of Recent Discovery on the Trustworthiness of the New Testament (1915)",
+   "category": "reliability",
+   "area": "reliability",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/bearingofrecentd00ramsuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "bearingofrecentd00ramsuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/historical_reliability/ramsay-bearing-recent-discovery",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "reliability",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1915-1920",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "greenleaf-testimony-evangelists",
+   "name": "Greenleaf, The Testimony of the Evangelists (1846)",
+   "category": "reliability",
+   "area": "reliability",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/examinationoftes00greerich",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "examinationoftes00greerich"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/historical_reliability/greenleaf-testimony-evangelists",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "reliability",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1846-1903",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "lightfoot-supernatural-religion",
+   "name": "Lightfoot, Essays on the Work Entitled Supernatural Religion (1889)",
+   "category": "reliability",
+   "area": "reliability",
+   "tier": "T3-open",
+   "importance": "T3",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/essaysontheworke00lighuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "essaysontheworke00lighuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/historical_reliability/lightfoot-supernatural-religion",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "reliability",
+    "priority": 3,
+    "date_block": {
+     "date_label": "1889-1893",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "rv-nt-1881-preface",
+   "name": "Revised Version New Testament (1881), with the revisers' preface",
+   "category": "translation",
+   "area": "translation",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/newtestamentofou00cambuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "newtestamentofou00cambuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/translation/rv-nt-1881-preface",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "translation",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1881",
+     "date_precision": "year"
+    }
+   }
+  },
+  {
+   "id": "asv-1901-preface",
+   "name": "American Standard Version (1901), with preface",
+   "category": "translation",
+   "area": "translation",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/holybibleasvthom0000unse",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "holybibleasvthom0000unse"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/translation/asv-1901-preface",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "translation",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1901",
+     "date_precision": "year"
+    }
+   }
+  },
+  {
+   "id": "westcott-history-english-bible",
+   "name": "Westcott, A General View of the History of the English Bible (1868/1905)",
+   "category": "translation",
+   "area": "translation",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/generalviewofhis00westrich",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "generalviewofhis00westrich"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/translation/westcott-history-english-bible",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "translation",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1868-1916",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "lightfoot-fresh-revision",
+   "name": "Lightfoot, On a Fresh Revision of the English New Testament (1871)",
+   "category": "translation",
+   "area": "translation",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/onfreshrevisiono00lighrich",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "onfreshrevisiono00lighrich"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/translation/lightfoot-fresh-revision",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "translation",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1871-1891",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "trench-authorized-version",
+   "name": "Trench, On the Authorized Version of the New Testament (1858)",
+   "category": "translation",
+   "area": "translation",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/onauthorizedvers00tren",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "onauthorizedvers00tren"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/translation/trench-authorized-version",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "translation",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1858-1859",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "eadie-english-bible",
+   "name": "Eadie, The English Bible (1876)",
+   "category": "translation",
+   "area": "translation",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~90 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 90000000,
+   "landing_url": "https://archive.org/details/englishbibleexte01eadi",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "englishbibleexte01eadi",
+     "theenglishbiblea02eadiuoft",
+     "theenglishbible00eadiuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/translation/eadie-english-bible",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "translation",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1876",
+     "date_precision": "year"
+    }
+   }
+  },
+  {
+   "id": "moulton-history-english-bible",
+   "name": "Moulton, The History of the English Bible (1878)",
+   "category": "translation",
+   "area": "translation",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/historyofenglish00moul",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "historyofenglish00moul"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/translation/moulton-history-english-bible",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "translation",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1878-1911",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "tyndale-doctrinal-treatises",
+   "name": "Tyndale, Doctrinal Treatises and Prologues; Obedience of a Christian Man (Parker Society, 1848)",
+   "category": "translation",
+   "area": "translation",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/doctrinaltreatis00tynduoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "doctrinaltreatis00tynduoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/translation/tyndale-doctrinal-treatises",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "translation",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1848",
+     "date_precision": "year"
+    },
+    "tradition": "lutheran_early_english"
+   }
+  },
+  {
+   "id": "aquinas-catena-aurea",
+   "name": "Thomas Aquinas, Catena Aurea on the Four Gospels (tr. Newman et al., 1841-45)",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~330 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 330000000,
+   "landing_url": "https://archive.org/details/p1catenaaureacom01thomuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "p1catenaaureacom01thomuoft",
+     "catenaaureacomme00thomuoft",
+     "commentgospel02newmuoft",
+     "p1catenaaureaco03thom",
+     "p3catenaaureacomm01thom",
+     "catenaaureacomme01thom",
+     "catenaaureacomme03thomuoft",
+     "catenaaureacomme04thom",
+     "commentgospelp201newmuoft",
+     "CatenaAureaNewEdV6",
+     "catenaaureacomme02thomuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/exegesis_and_hermeneutics/aquinas-catena-aurea",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "exegesis",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1841-1874",
+     "date_precision": "decade"
+    },
+    "tradition": "roman_catholic"
+   }
+  },
+  {
+   "id": "terry-biblical-hermeneutics",
+   "name": "Terry, Biblical Hermeneutics (1883/1890)",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/biblicalhermeneu00terr",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "biblicalhermeneu00terr"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/exegesis_and_hermeneutics/terry-biblical-hermeneutics",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "exegesis",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1883-1911",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "farrar-history-interpretation",
+   "name": "Farrar, History of Interpretation (1886)",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/historyinterpre01farrgoog",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "historyinterpre01farrgoog"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/exegesis_and_hermeneutics/farrar-history-interpretation",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "exegesis",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1886",
+     "date_precision": "year"
+    }
+   }
+  },
+  {
+   "id": "calvin-commentaries-cts",
+   "name": "Calvin's Commentaries (Calvin Translation Society, 1843-55)",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~930 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 930000000,
+   "landing_url": "https://archive.org/details/commentaryongosp01calvuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "commentaryongosp01calvuoft",
+     "commentaryonbook01calvuoft",
+     "harmonyrevelatio01calvuoft",
+     "commentaryuponth01calvuoft",
+     "harmonyofevangel03calvuoft",
+     "commentaryonbook02calvuoft",
+     "commentaryongosp02calvuoft",
+     "commentaryonboo01calv",
+     "commentaryonbook04calvuoft",
+     "harmonyrevelatio02calvuoft",
+     "commentaryonepis01calvuoft",
+     "commentaryuponth00calvuoft",
+     "9thcommentaryonbo02calv",
+     "commentaryonepis02calv",
+     "commentaryonbook03calv",
+     "commentaryuponac02beve",
+     "calvinscommentar0011calv",
+     "calvinscommentar0031calv",
+     "calvinscommentar0001calv_d4p3",
+     "calvinscommentar0000calv_f0b6",
+     "calvinscommentar0000calv_s2w6",
+     "calvinscommentar0001calv_g7g9",
+     "gtu_A32400006316545B_10",
+     "calvinscommentar0033calv",
+     "calvinscommentar0000calv_p9v7",
+     "calvinscommentar0009calv",
+     "calvinscommentar0014calv",
+     "calvinscommentar0032calv",
+     "calvinscommentar0034calv",
+     "calvinscommentar0003calv",
+     "calvinscommentar0004calv_z7k1"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/exegesis_and_hermeneutics/calvin-commentaries-cts",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "exegesis",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1843-1855",
+     "date_precision": "decade"
+    },
+    "tradition": "reformed"
+   }
+  },
+  {
+   "id": "glossa-ordinaria-1480",
+   "name": "Biblia sacra cum Glossa ordinaria (1603 edition, 6 vols)",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~180 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 180000000,
+   "landing_url": "https://archive.org/details/bibliorumsacroru01strauoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "bibliorumsacroru01strauoft",
+     "bibliorumsacroru02strauoft",
+     "bibliorumsacroru03strauoft",
+     "bibliorumsacror04strauoft",
+     "bibliorumsacroru05strauoft",
+     "bibliorumsacroru06strauoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/exegesis_and_hermeneutics/glossa-ordinaria-1480",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "exegesis",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1480-1603",
+     "date_precision": "decade"
+    },
+    "tradition": "pre_division_western"
+   }
+  },
+  {
+   "id": "lyra-postilla",
+   "name": "Nicholas of Lyra, Postilla super totam Bibliam",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/postillaseuexpos00nich",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "postillaseuexpos00nich"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/exegesis_and_hermeneutics/lyra-postilla",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "exegesis",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1471-1634",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "tyconius-book-of-rules",
+   "name": "Tyconius, The Book of Rules (ed. Burkitt, 1894)",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/bookofrulesoftyc00ticouoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "bookofrulesoftyc00ticouoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/exegesis_and_hermeneutics/tyconius-book-of-rules",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "exegesis",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1894",
+     "date_precision": "year"
+    },
+    "tradition": "donatist"
+   }
+  },
+  {
+   "id": "fairbairn-hermeneutical-manual",
+   "name": "Fairbairn, Hermeneutical Manual (1858)",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/hermeneutical00fairrich",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "hermeneutical00fairrich"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/exegesis_and_hermeneutics/fairbairn-hermeneutical-manual",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "exegesis",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1858-1859",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "fairbairn-typology",
+   "name": "Fairbairn, The Typology of Scripture (1845-47)",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~90 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 90000000,
+   "landing_url": "https://archive.org/details/thetypologyofscr01fairuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "thetypologyofscr01fairuoft",
+     "typologyofscript00fairuoft",
+     "typologyscriptur02fairuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/exegesis_and_hermeneutics/fairbairn-typology",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "exegesis",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1845-1900",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "ernesti-elements-interpretation",
+   "name": "Ernesti, Elements of Interpretation (tr. Stuart, 1827)",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/elementsofinterp00ernerich",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "elementsofinterp00ernerich"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/exegesis_and_hermeneutics/ernesti-elements-interpretation",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "exegesis",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1822-1842",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "bengel-gnomon",
+   "name": "Bengel, Gnomon of the New Testament (English, 1857-58)",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~210 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 210000000,
+   "landing_url": "https://archive.org/details/cu31924092350523",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "cu31924092350523",
+     "gnomonofthenewte04benguoft",
+     "cu31924092350515",
+     "gnomonofthenewte01benguoft",
+     "cu31924092350499",
+     "cu31924092350531",
+     "cu31924092350507"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/exegesis_and_hermeneutics/bengel-gnomon",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "exegesis",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1857-1877",
+     "date_precision": "decade"
+    },
+    "tradition": "lutheran_pietist"
+   }
+  },
+  {
+   "id": "keil-delitzsch-ot",
+   "name": "Keil and Delitzsch, Biblical Commentary on the Old Testament (English, 1866-91)",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~990 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 990000000,
+   "landing_url": "https://archive.org/details/biblicalcomm01keiluoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "biblicalcomm01keiluoft",
+     "biblicalcommenta00keil4",
+     "biblicalcommenta05keil05",
+     "biblicalcomm04keiluoft",
+     "biblicalcommenta00keil01",
+     "biblicalcommenta06keil06",
+     "biblicalcomm02keiluoft",
+     "biblicalcommenta03keiluoft",
+     "cu31924070685718",
+     "biblicalcommenta00keil10",
+     "biblicalcommenta00keil3",
+     "biblicalcommenta03keil03",
+     "biblicalcommenta07keil07",
+     "biblicalcommenta00keil2",
+     "biblicalcommenta00keil9",
+     "biblicalcommenta00keil8",
+     "cu31924070689462",
+     "cu31924070685874",
+     "cu31924070685841",
+     "cu31924070685833",
+     "cu31924070685817",
+     "cu31924070685775",
+     "cu31924070685809",
+     "cu31924070685734",
+     "cu31924058517529",
+     "cu31924070685791",
+     "cu31924070685783",
+     "cu31924070685866",
+     "cu31924070685825",
+     "cu31924070685882",
+     "cu31924070685767",
+     "cu31924070689454",
+     "cu31924070685890"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/exegesis_and_hermeneutics/keil-delitzsch-ot",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "exegesis",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1864-1900",
+     "date_precision": "decade"
+    },
+    "testament": "OT",
+    "tradition": "lutheran"
+   }
+  },
+  {
+   "id": "lightfoot-galatians",
+   "name": "Lightfoot, St Paul's Epistle to the Galatians (1865)",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/stpaulsepistleto00ligh",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "stpaulsepistleto00ligh"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/exegesis_and_hermeneutics/lightfoot-galatians",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "exegesis",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1865-1910",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "lightfoot-philippians",
+   "name": "Lightfoot, St Paul's Epistle to the Philippians (1868)",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/epistlephilippia00lighuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "epistlephilippia00lighuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/exegesis_and_hermeneutics/lightfoot-philippians",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "exegesis",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1868-1913",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "lightfoot-colossians",
+   "name": "Lightfoot, St Paul's Epistles to the Colossians and to Philemon (1875)",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/saintpaulsepistl1880ligh",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "saintpaulsepistl1880ligh"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/exegesis_and_hermeneutics/lightfoot-colossians",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "exegesis",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1875-1916",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "luther-sermons-lenker",
+   "name": "Luther, Sermons (ed. Lenker, 1904-09)",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "",
+   "fetch": {
+    "kind": "manual"
+   },
+   "nas_path": "10_open/trustworthiness/exegesis_and_hermeneutics/luther-sermons-lenker",
+   "notes": "Lenker's Luther sermons are scattered across archive.org and HathiTrust with inconsistent titles; collect by hand.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "exegesis",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1904-1909",
+     "date_precision": "decade"
+    },
+    "tradition": "lutheran"
+   }
+  },
+  {
+   "id": "matthew-henry-commentary",
+   "name": "Matthew Henry, Commentary on the Whole Bible",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T3-open",
+   "importance": "T3",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~240 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 240000000,
+   "landing_url": "https://archive.org/details/expositionofoldn01henr",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "expositionofoldn01henr",
+     "expositionofoldn02henr",
+     "expositionofoldn06henr",
+     "expositionofoldn04henr",
+     "expositionofoldn03henr",
+     "expositionofoldn05henr",
+     "expositionofoldn186001henr",
+     "expositionofoldn186003henr"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/exegesis_and_hermeneutics/matthew-henry-commentary",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "exegesis",
+    "priority": 3,
+    "date_block": {
+     "date_label": "1706-1928",
+     "date_precision": "decade"
+    },
+    "tradition": "reformed"
+   }
+  },
+  {
+   "id": "lange-commentary",
+   "name": "Lange, Commentary on the Holy Scriptures (ed. Schaff, 1865-80)",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T3-open",
+   "importance": "T3",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~990 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 990000000,
+   "landing_url": "https://archive.org/details/acommentaryonthe01languoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "acommentaryonthe01languoft",
+     "acommentaryonthe15languoft",
+     "scripturecommen08languoft",
+     "acommentaryonthe18languoft",
+     "acommentaryonthe11languoft",
+     "acommentaryonthe16maceuoft",
+     "acommentaryonthe04languoft",
+     "acommentaryonthe14languoft",
+     "commentaryscript12languoft",
+     "acommentaryonthe06languoft",
+     "cu31924092344351",
+     "acommentaryonthe13languoft",
+     "commentaryscript02languoft",
+     "commentaryscript05languoft",
+     "cu31924092344237",
+     "commentaryscript03languoft",
+     "commentaryscrip07languoft",
+     "acommentaryonthe10languoft",
+     "cu31924092344302",
+     "cu31924092344260",
+     "acommentaryonthe17languoft",
+     "cu31924092344310",
+     "acommentaryonthe09languoft",
+     "cu31924092344328",
+     "cu31924092344344",
+     "cu31924092344401",
+     "cu31924092342769",
+     "commentaryonholy00lang",
+     "cu31924092342777",
+     "cu31924092344278",
+     "cu31924092342793",
+     "cu31924092344377",
+     "cu31924092344245"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/exegesis_and_hermeneutics/lange-commentary",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "exegesis",
+    "priority": 3,
+    "date_block": {
+     "date_label": "1865-1900",
+     "date_precision": "decade"
+    },
+    "tradition": "reformed"
+   }
+  },
+  {
+   "id": "alford-greek-testament",
+   "name": "Alford, The Greek Testament (1849-61)",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T3-open",
+   "importance": "T3",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~180 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 180000000,
+   "landing_url": "https://archive.org/details/greektestamentw02alfo",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "greektestamentw02alfo",
+     "greektestamentw03alfo",
+     "greektestamentwi01alfo",
+     "greektestament03alfo",
+     "greektestamentwi5604alfo",
+     "greektestament02alfo"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/exegesis_and_hermeneutics/alford-greek-testament",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "exegesis",
+    "priority": 3,
+    "date_block": {
+     "date_label": "1849-1894",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "lightfoot-apostolic-fathers",
+   "name": "Lightfoot, The Apostolic Fathers (1885-90)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~210 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 210000000,
+   "landing_url": "https://archive.org/details/apostolicfathep2v1clemuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "apostolicfathep2v1clemuoft",
+     "p1apostolicfathe01clemuoft",
+     "a590752000clemuoft",
+     "apostolicfathers0101clem",
+     "p2apostolicfathe01clemuoft",
+     "apostolicfathers0102clem",
+     "apostolicfathers0203clem"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/doctrine_and_orthodoxy/lightfoot-apostolic-fathers",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "doctrine",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1885-1891",
+     "date_precision": "decade"
+    },
+    "era": "c.95-160",
+    "event": "apostolic_deposit",
+    "tradition": "pre_division_patristic"
+   }
+  },
+  {
+   "id": "schaff-didache",
+   "name": "Schaff, The Oldest Church Manual called the Teaching of the Twelve Apostles (1885)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/oldestchurchmanu00scha",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "oldestchurchmanu00scha"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/doctrine_and_orthodoxy/schaff-didache",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "doctrine",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1885-1889",
+     "date_precision": "decade"
+    },
+    "era": "c.95-160",
+    "event": "apostolic_deposit"
+   }
+  },
+  {
+   "id": "harnack-marcion",
+   "name": "Harnack, Marcion: das Evangelium vom fremden Gott (1921)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/marciondasevange00harn",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "marciondasevange00harn"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/doctrine_and_orthodoxy/harnack-marcion",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "doctrine",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1921-1924",
+     "date_precision": "decade"
+    },
+    "era": "c.140-200",
+    "event": "marcionism",
+    "side": "marcion"
+   }
+  },
+  {
+   "id": "optatus-against-donatists",
+   "name": "Optatus, Against the Donatists (tr. Vassall-Phillips, 1917)",
+   "category": "schism",
+   "area": "schism",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/theworkofstoptat00philuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "theworkofstoptat00philuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/schisms/optatus-against-donatists",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "schism",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1917",
+     "date_precision": "year"
+    },
+    "era": "311-411",
+    "event": "donatist_schism",
+    "locus": "ecclesiology"
+   }
+  },
+  {
+   "id": "newman-arians",
+   "name": "Newman, The Arians of the Fourth Century (1833)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/ariansA2h189000newmuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "ariansA2h189000newmuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/doctrine_and_orthodoxy/newman-arians",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "doctrine",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1833-1919",
+     "date_precision": "decade"
+    },
+    "era": "318-381",
+    "event": "arian_controversy",
+    "locus": "trinity"
+   }
+  },
+  {
+   "id": "gwatkin-studies-arianism",
+   "name": "Gwatkin, Studies of Arianism (2nd ed., 1900)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/a585998000gwatuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "a585998000gwatuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/doctrine_and_orthodoxy/gwatkin-studies-arianism",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "doctrine",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1882-1900",
+     "date_precision": "decade"
+    },
+    "era": "318-381",
+    "event": "arian_controversy",
+    "locus": "trinity"
+   }
+  },
+  {
+   "id": "pelagius-romans-souter",
+   "name": "Souter, studies of Pelagius' Commentary on the Epistles of Paul (1906, 1916)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~60 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 60000000,
+   "landing_url": "https://archive.org/details/commentaryofpela00soutuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "commentaryofpela00soutuoft",
+     "characterhistory00soutuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/doctrine_and_orthodoxy/pelagius-romans-souter",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "doctrine",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1922-1931",
+     "date_precision": "decade"
+    },
+    "era": "411-529",
+    "event": "pelagian_controversy",
+    "locus": "soteriology",
+    "side": "pelagius"
+   }
+  },
+  {
+   "id": "nestorius-bazaar",
+   "name": "Nestorius, The Bazaar of Heracleides (tr. Driver and Hodgson, 1925)",
+   "category": "schism",
+   "area": "schism",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/nestoriusbazaaro0000nest",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "nestoriusbazaaro0000nest"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/schisms/nestorius-bazaar",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "schism",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1925",
+     "date_precision": "year"
+    },
+    "era": "428-451",
+    "event": "nestorian_controversy",
+    "locus": "christology",
+    "side": "nestorius"
+   }
+  },
+  {
+   "id": "bethune-baker-nestorius",
+   "name": "Bethune-Baker, Nestorius and His Teaching (1908)",
+   "category": "schism",
+   "area": "schism",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/nestoriushisteac00beth",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "nestoriushisteac00beth"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/schisms/bethune-baker-nestorius",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "schism",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1908",
+     "date_precision": "year"
+    },
+    "era": "428-451",
+    "event": "nestorian_controversy",
+    "locus": "christology"
+   }
+  },
+  {
+   "id": "fortescue-lesser-eastern",
+   "name": "Fortescue, The Lesser Eastern Churches (1913)",
+   "category": "schism",
+   "area": "schism",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/lessereasternchu00fortuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "lessereasternchu00fortuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/schisms/fortescue-lesser-eastern",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "schism",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1913",
+     "date_precision": "year"
+    },
+    "era": "428-451",
+    "event": "chalcedonian_schism",
+    "tradition": "oriental_orthodox"
+   }
+  },
+  {
+   "id": "damascene-holy-images",
+   "name": "John of Damascus, On Holy Images (tr. Allies, 1898)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/stjohndamasceneo00alliuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "stjohndamasceneo00alliuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/doctrine_and_orthodoxy/damascene-holy-images",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "doctrine",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1898",
+     "date_precision": "year"
+    },
+    "era": "553-787",
+    "event": "iconoclasm"
+   }
+  },
+  {
+   "id": "will-acta-scripta-1054",
+   "name": "Will, Acta et scripta quae de controversiis ecclesiae graecae et latinae saeculo undecimo composita extant (1861)",
+   "category": "schism",
+   "area": "schism",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/Will1861ActaEtScripta",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "Will1861ActaEtScripta"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/schisms/will-acta-scripta-1054",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "schism",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1861",
+     "date_precision": "year"
+    },
+    "era": "1054",
+    "event": "east_west_schism"
+   }
+  },
+  {
+   "id": "fortescue-orthodox-eastern",
+   "name": "Fortescue, The Orthodox Eastern Church (1907)",
+   "category": "schism",
+   "area": "schism",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/orthodoxeasternc00fortuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "orthodoxeasternc00fortuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/schisms/fortescue-orthodox-eastern",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "schism",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1907-1929",
+     "date_precision": "decade"
+    },
+    "era": "589-1054",
+    "event": "east_west_schism",
+    "tradition": "eastern_orthodox"
+   }
+  },
+  {
+   "id": "neale-holy-eastern-church",
+   "name": "Neale, A History of the Holy Eastern Church (1847-73)",
+   "category": "schism",
+   "area": "schism",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~210 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 210000000,
+   "landing_url": "https://archive.org/details/historyofholyeas01neal",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "historyofholyeas01neal",
+     "ahistoryofthehol00nealuoft",
+     "historyofholyeas03neal",
+     "historyofholyeas02neal",
+     "holyeasternchurc00neal",
+     "historyofholyeas0000john_e8t6",
+     "historyofholyeas0000revj_h3v2"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/schisms/neale-holy-eastern-church",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "schism",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1847-1873",
+     "date_precision": "decade"
+    },
+    "event": "east_west_schism",
+    "tradition": "eastern_orthodox"
+   }
+  },
+  {
+   "id": "anselm-cur-deus-homo",
+   "name": "Anselm, Proslogium, Monologium, Cur Deus Homo (tr. Deane, 1903)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/stanselmeproslog00anseuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "stanselmeproslog00anseuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/doctrine_and_orthodoxy/anselm-cur-deus-homo",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "doctrine",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1903-1926",
+     "date_precision": "decade"
+    },
+    "era": "1095-1439",
+    "locus": "soteriology"
+   }
+  },
+  {
+   "id": "salembier-great-schism-west",
+   "name": "Salembier, The Great Schism of the West (1907)",
+   "category": "schism",
+   "area": "schism",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/TheGreatSchismOfTheWest",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "TheGreatSchismOfTheWest"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/schisms/salembier-great-schism-west",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "schism",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1907",
+     "date_precision": "year"
+    },
+    "era": "1378-1417",
+    "event": "western_schism"
+   }
+  },
+  {
+   "id": "hus-de-ecclesia",
+   "name": "Hus, The Church (De Ecclesia, tr. Schaff, 1915)",
+   "category": "schism",
+   "area": "schism",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/deecclesiachurch00husjuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "deecclesiachurch00husjuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/schisms/hus-de-ecclesia",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "schism",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1915",
+     "date_precision": "year"
+    },
+    "era": "1378-1417",
+    "event": "hussite",
+    "locus": "ecclesiology",
+    "side": "hus"
+   }
+  },
+  {
+   "id": "wycliffe-select-english-works",
+   "name": "Wycliffe, Select English Works (ed. Arnold, 1869-71)",
+   "category": "schism",
+   "area": "schism",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~90 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 90000000,
+   "landing_url": "https://archive.org/details/selectenglishwor01wycl",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "selectenglishwor01wycl",
+     "selectenglishwor02wycl",
+     "selectenglishwor03wycl"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/schisms/wycliffe-select-english-works",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "schism",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1869-1871",
+     "date_precision": "decade"
+    },
+    "era": "1378-1417",
+    "event": "lollard",
+    "side": "wycliffe"
+   }
+  },
+  {
+   "id": "luther-bondage-of-will",
+   "name": "Luther, The Bondage of the Will (tr. Cole, 1823)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/martinlutheronth00luthuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "martinlutheronth00luthuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/doctrine_and_orthodoxy/luther-bondage-of-will",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "doctrine",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1823-1931",
+     "date_precision": "decade"
+    },
+    "era": "1517-1563",
+    "event": "free_will_debate",
+    "locus": "anthropology",
+    "tradition": "lutheran"
+   }
+  },
+  {
+   "id": "erasmus-free-will",
+   "name": "Erasmus, De libero arbitrio / Discourse on Free Will (Latin ed. von Walter, 1910)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "",
+   "fetch": {
+    "kind": "manual"
+   },
+   "nas_path": "10_open/trustworthiness/doctrine_and_orthodoxy/erasmus-free-will",
+   "notes": "No clean public-domain scan found; look for the 1910 von Walter Latin edition on HathiTrust or Google Books.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "doctrine",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1524-1929",
+     "date_precision": "decade"
+    },
+    "era": "1517-1563",
+    "event": "free_will_debate",
+    "locus": "anthropology",
+    "tradition": "roman_catholic"
+   }
+  },
+  {
+   "id": "kidd-continental-reformation",
+   "name": "Kidd, Documents Illustrative of the Continental Reformation (1911)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/docreform00kidd",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "docreform00kidd"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/doctrine_and_orthodoxy/kidd-continental-reformation",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "doctrine",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1911",
+     "date_precision": "year"
+    },
+    "era": "1517-1563",
+    "event": "reformation"
+   }
+  },
+  {
+   "id": "lindsay-history-reformation",
+   "name": "Lindsay, A History of the Reformation (1906-07)",
+   "category": "history",
+   "area": "history",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~60 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 60000000,
+   "landing_url": "https://archive.org/details/historyr01linduoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "historyr01linduoft",
+     "historyr02linduoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/church_history_reference/lindsay-history-reformation",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "history",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1906-1917",
+     "date_precision": "decade"
+    },
+    "era": "1517-1563",
+    "event": "reformation"
+   }
+  },
+  {
+   "id": "hooker-ecclesiastical-polity",
+   "name": "Hooker, Works incl. Laws of Ecclesiastical Polity (ed. Keble, 1888)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~120 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 120000000,
+   "landing_url": "https://archive.org/details/a587915701hookuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "a587915701hookuoft",
+     "a587926402hookuoft",
+     "a587915703hookuoft",
+     "cu31924092357791"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/doctrine_and_orthodoxy/hooker-ecclesiastical-polity",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "doctrine",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1836-1888",
+     "date_precision": "decade"
+    },
+    "era": "1534-1662",
+    "event": "english_reformation",
+    "tradition": "anglican"
+   }
+  },
+  {
+   "id": "gee-hardy-english-church",
+   "name": "Gee and Hardy, Documents Illustrative of English Church History (1896)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/documentsillustrx00geeh",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "documentsillustrx00geeh"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/doctrine_and_orthodoxy/gee-hardy-english-church",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "doctrine",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1896-1921",
+     "date_precision": "decade"
+    },
+    "era": "1534-1662",
+    "event": "english_reformation"
+   }
+  },
+  {
+   "id": "arminius-works",
+   "name": "Arminius, Works (tr. Nichols, 1825-75)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~120 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 120000000,
+   "landing_url": "https://archive.org/details/worksofjamesarmi01armi",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "worksofjamesarmi01armi",
+     "worksofjamesarmi02armi",
+     "worksofjamesarmi03armi",
+     "worksofjamesarmi01armi_0"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/doctrine_and_orthodoxy/arminius-works",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "doctrine",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1825-1875",
+     "date_precision": "decade"
+    },
+    "era": "1610-1619",
+    "event": "arminian_controversy",
+    "locus": "soteriology",
+    "tradition": "arminian_wesleyan",
+    "side": "remonstrant"
+   }
+  },
+  {
+   "id": "kimmel-monumenta-orientalis",
+   "name": "Kimmel, Monumenta fidei ecclesiae orientalis (1850), incl. Lucaris' Confession",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "",
+   "fetch": {
+    "kind": "manual"
+   },
+   "nas_path": "10_open/trustworthiness/doctrine_and_orthodoxy/kimmel-monumenta-orientalis",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "doctrine",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1850",
+     "date_precision": "year"
+    },
+    "era": "1638-1672",
+    "event": "orthodox_protestant_encounter",
+    "tradition": "eastern_orthodox"
+   }
+  },
+  {
+   "id": "dollinger-pope-council",
+   "name": "Janus [Döllinger], The Pope and the Council (1869)",
+   "category": "schism",
+   "area": "schism",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/popecouncil0000janu",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "popecouncil0000janu"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/schisms/dollinger-pope-council",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "schism",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1869-1870",
+     "date_precision": "decade"
+    },
+    "era": "1854-1870",
+    "event": "vatican_i_old_catholic",
+    "side": "old_catholic"
+   }
+  },
+  {
+   "id": "harnack-what-is-christianity",
+   "name": "Harnack, What Is Christianity? (1901)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/whatischristiani00harn",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "whatischristiani00harn"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/doctrine_and_orthodoxy/harnack-what-is-christianity",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "doctrine",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1901-1912",
+     "date_precision": "decade"
+    },
+    "era": "1870-1929",
+    "event": "liberal_fundamentalist",
+    "side": "liberal"
+   }
+  },
+  {
+   "id": "warfield-revelation-inspiration",
+   "name": "Warfield, Revelation and Inspiration (1927)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/revelationinspir00warf",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "revelationinspir00warf"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/doctrine_and_orthodoxy/warfield-revelation-inspiration",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "doctrine",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1927",
+     "date_precision": "year"
+    },
+    "era": "1870-1929",
+    "event": "liberal_fundamentalist",
+    "locus": "bibliology",
+    "side": "conservative"
+   }
+  },
+  {
+   "id": "the-fundamentals",
+   "name": "The Fundamentals: A Testimony to the Truth (1910-15)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~480 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 480000000,
+   "landing_url": "https://archive.org/details/fundamentalstest17chic",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "fundamentalstest17chic",
+     "MN40295ucmf_2",
+     "cu31924031663168",
+     "cu31924098504685",
+     "cu31924092329758",
+     "fundamentalstest0001unse",
+     "cu31924092329766",
+     "fundamentalstest0000unse_q6u4",
+     "fundamentalstest0000unse_v8d5",
+     "fundamentalstest0000unse_c3o3",
+     "fundamentalstest0000unse_i7z2",
+     "fundamentalstest0000unse_l4u2",
+     "fundamentalstest0000unse_j7r1",
+     "fundamentalstest0000unse",
+     "fundamentalstest0000unse_c4m2",
+     "isbn_0801087511_2"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/doctrine_and_orthodoxy/the-fundamentals",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "doctrine",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1910-1917",
+     "date_precision": "decade"
+    },
+    "era": "1870-1929",
+    "event": "liberal_fundamentalist",
+    "side": "conservative"
+   }
+  },
+  {
+   "id": "orr-progress-dogma",
+   "name": "Orr, The Progress of Dogma (1901)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/theprogressofdog00orrduoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "theprogressofdog00orrduoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/doctrine_and_orthodoxy/orr-progress-dogma",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "doctrine",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1901-1909",
+     "date_precision": "decade"
+    },
+    "locus": "all"
+   }
+  },
+  {
+   "id": "smith-wace-dcb",
+   "name": "Smith and Wace, A Dictionary of Christian Biography (1877-87)",
+   "category": "history",
+   "area": "history",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~180 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 180000000,
+   "landing_url": "https://archive.org/details/p1dictionaryofch03smituoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "p1dictionaryofch03smituoft",
+     "dictionaryofchwace01smituoft",
+     "dictionaryofchri0004will",
+     "india.history.resource.87862",
+     "india.history.resource.87861",
+     "india.history.resource.87860"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/church_history_reference/smith-wace-dcb",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "history",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1877-1887",
+     "date_precision": "decade"
+    },
+    "role": "who_was_who"
+   }
+  },
+  {
+   "id": "hefele-councils",
+   "name": "Hefele, A History of the Councils of the Church (English, 1871-96)",
+   "category": "history",
+   "area": "history",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~210 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 210000000,
+   "landing_url": "https://archive.org/details/ahistoryofthecou00hefeuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "ahistoryofthecou00hefeuoft",
+     "ahistoryofthecou02hefeuoft",
+     "historyofcouncil03hefeuoft",
+     "historyofcouncil04hefeuoft",
+     "historyofcouncil05hefeuoft",
+     "councils00hefeuoft",
+     "historyofcouncil00hefeuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/church_history_reference/hefele-councils",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "history",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1871-1896",
+     "date_precision": "decade"
+    },
+    "role": "councils"
+   }
+  },
+  {
+   "id": "ayer-source-book",
+   "name": "Ayer, A Source Book for Ancient Church History (1913)",
+   "category": "history",
+   "area": "history",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/sourcebookforanc0000ayer",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "sourcebookforanc0000ayer"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/church_history_reference/ayer-source-book",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "history",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1913",
+     "date_precision": "year"
+    }
+   }
+  },
+  {
+   "id": "kidd-documents-church",
+   "name": "Kidd, Documents Illustrative of the History of the Church, vols 1-2 (1920-23)",
+   "category": "history",
+   "area": "history",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~90 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 90000000,
+   "landing_url": "https://archive.org/details/documentsillustr00kidduoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "documentsillustr00kidduoft",
+     "thdocumentsillustr00unknuoft",
+     "documentsillustr01unknuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/church_history_reference/kidd-documents-church",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "history",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1920-1923",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "hahn-bibliothek-symbole",
+   "name": "Hahn, Bibliothek der Symbole und Glaubensregeln der alten Kirche (3rd ed., 1897)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/BibliothekDerSymboleUndGlaubensregel",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "BibliothekDerSymboleUndGlaubensregel"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/doctrine_and_orthodoxy/hahn-bibliothek-symbole",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "doctrine",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1842-1897",
+     "date_precision": "decade"
+    },
+    "locus": "creeds"
+   }
+  },
+  {
+   "id": "newman-development",
+   "name": "Newman, An Essay on the Development of Christian Doctrine (1845/1878)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/a599872600newmuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "a599872600newmuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/doctrine_and_orthodoxy/newman-development",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "doctrine",
+    "priority": 1,
+    "date_block": {
+     "date_label": "1845-1920",
+     "date_precision": "decade"
+    },
+    "locus": "method"
+   }
+  },
+  {
+   "id": "seeberg-history-doctrines",
+   "name": "Seeberg, Text-Book of the History of Doctrines (1905)",
+   "category": "history",
+   "area": "history",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~90 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 90000000,
+   "landing_url": "https://archive.org/details/cu31924029300064",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "cu31924029300064",
+     "textbookofhistor02seeb",
+     "textbookofhistor01seeb"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/church_history_reference/seeberg-history-doctrines",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "history",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1904-1905",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "shedd-history-doctrine",
+   "name": "Shedd, A History of Christian Doctrine (1863)",
+   "category": "history",
+   "area": "history",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~90 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 90000000,
+   "landing_url": "https://archive.org/details/AHistoryOfChristianDoctrineVolI",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "AHistoryOfChristianDoctrineVolI",
+     "historyofchristi01shediala",
+     "historyofchristi02shediala"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/church_history_reference/shedd-history-doctrine",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "history",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1863-1889",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "hagenbach-history-doctrines",
+   "name": "Hagenbach, A History of Christian Doctrines (1880-81)",
+   "category": "history",
+   "area": "history",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~120 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 120000000,
+   "landing_url": "https://archive.org/details/historyofchristi02hage",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "historyofchristi02hage",
+     "historyofchristi03hage",
+     "historyofchristi01hage",
+     "india.history.resource.78853"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/church_history_reference/hagenbach-history-doctrines",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "history",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1846-1884",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "fisher-history-doctrine",
+   "name": "Fisher, History of Christian Doctrine (1896)",
+   "category": "history",
+   "area": "history",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/historyofchristi96fish",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "historyofchristi96fish"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/church_history_reference/fisher-history-doctrine",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "history",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1896-1923",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "evagrius-ecclesiastical-history",
+   "name": "Evagrius, Ecclesiastical History (Bohn, 1854)",
+   "category": "history",
+   "area": "history",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "",
+   "fetch": {
+    "kind": "manual"
+   },
+   "nas_path": "10_open/trustworthiness/church_history_reference/evagrius-ecclesiastical-history",
+   "notes": "Bohn 1854 'Theodoret and Evagrius' volume: not found on archive.org by search; check HathiTrust.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "history",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1846-1854",
+     "date_precision": "decade"
+    },
+    "era": "431-594"
+   }
+  },
+  {
+   "id": "philostorgius-walford",
+   "name": "Philostorgius, Ecclesiastical History, epitome (tr. Walford, 1855)",
+   "category": "history",
+   "area": "history",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/ecclesiasticalhi0000sozo",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "ecclesiasticalhi0000sozo"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/church_history_reference/philostorgius-walford",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "history",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1855",
+     "date_precision": "year"
+    },
+    "era": "318-425",
+    "side": "arian"
+   }
+  },
+  {
+   "id": "gieseler-compendium",
+   "name": "Gieseler, A Compendium of Ecclesiastical History (1846-55)",
+   "category": "history",
+   "area": "history",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~180 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 180000000,
+   "landing_url": "https://archive.org/details/compendiumeccles04giesuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "compendiumeccles04giesuoft",
+     "compendiumofeccl01gies",
+     "compendiumofeccl02gies",
+     "compendiumofeccl03gies",
+     "compendiumofeccl05gies",
+     "compendiumofeccl0000gies"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/church_history_reference/gieseler-compendium",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "history",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1846-1880",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "robertson-history-church",
+   "name": "J. C. Robertson, History of the Christian Church (1874-75)",
+   "category": "history",
+   "area": "history",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~330 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 330000000,
+   "landing_url": "https://archive.org/details/historyofchristi05robe",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "historyofchristi05robe",
+     "historyofchristi06robe",
+     "historyofchristi04robe",
+     "historyofchrist01robe",
+     "historyofchristi03robeuoft",
+     "historyofchrist03robe",
+     "historyofchristi21robe",
+     "historyofchristi08robe",
+     "historyofchristi00robe",
+     "historyofchristi07robe",
+     "historyofchristi02robe"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/church_history_reference/robertson-history-church",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "history",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1858-1875",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "neander-general-history",
+   "name": "Neander, General History of the Christian Religion and Church (1850-58)",
+   "category": "history",
+   "area": "history",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~210 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 210000000,
+   "landing_url": "https://archive.org/details/generalhistoryof07neanuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "generalhistoryof07neanuoft",
+     "generalhistoryo01nean",
+     "generalhistoryo03nean",
+     "generalhistoryof05neanuoft",
+     "generalhistory09neanuoft",
+     "generalhistoryo02nean",
+     "a597562208neanuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/church_history_reference/neander-general-history",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "history",
+    "priority": 2,
+    "date_block": {
+     "date_label": "1847-1872",
+     "date_precision": "decade"
+    }
+   }
+  },
+  {
+   "id": "creighton-history-papacy",
+   "name": "Creighton, A History of the Papacy (1897)",
+   "category": "history",
+   "area": "history",
+   "tier": "T3-open",
+   "importance": "T3",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~240 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 240000000,
+   "landing_url": "https://archive.org/details/historyofpapacyf01creiuoft",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "historyofpapacyf01creiuoft",
+     "historyofpapa04crei",
+     "historyofpapacyd01crei",
+     "historyofpapacyf03crei",
+     "historyofpapa02crei",
+     "historyofpapacy06creiuoft",
+     "ahistoryofthepap05creiuoft",
+     "historyofpapacyf02creiuoft"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/church_history_reference/creighton-history-papacy",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "history",
+    "priority": 3,
+    "date_block": {
+     "date_label": "1882-1919",
+     "date_precision": "decade"
+    },
+    "era": "1378-1527"
+   }
+  },
+  {
+   "id": "wace-piercy-dcb",
+   "name": "Wace and Piercy, Dictionary of Christian Biography and Literature to the End of the Sixth Century (1911)",
+   "category": "history",
+   "area": "history",
+   "tier": "T3-open",
+   "importance": "T3",
+   "licence": "Public domain (published before 1930; US)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~30 MB (PDF scans + OCR text)",
+   "size_bytes_estimate": 30000000,
+   "landing_url": "https://archive.org/details/dictionaryofchri00wacerich",
+   "fetch": {
+    "kind": "ia",
+    "identifiers": [
+     "dictionaryofchri00wacerich"
+    ],
+    "glob": "*.pdf|*_djvu.txt"
+   },
+   "nas_path": "10_open/trustworthiness/church_history_reference/wace-piercy-dcb",
+   "notes": "archive.org copies chosen automatically by title, author and date (most-downloaded scan per volume). Check the volume list after download; extra or duplicate scans are possible for multi-volume sets.",
+   "graph": {
+    "node_class": "Work",
+    "edition_node_class": "Edition",
+    "evidence_role": "history",
+    "priority": 3,
+    "date_block": {
+     "date_label": "1911",
+     "date_precision": "year"
+    },
+    "role": "who_was_who"
+   }
+  },
+  {
+   "id": "ccel-anf08",
+   "name": "ANF 8 (Schaff ed., CCEL PDF): completes the 38-volume Ante-Nicene and Nicene Fathers",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Translation public domain; CCEL file personal use only",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~10 MB",
+   "size_bytes_estimate": 10000000,
+   "landing_url": "https://ccel.org/ccel/schaff/anf08",
+   "fetch": {
+    "kind": "http",
+    "url": "https://ccel.org/ccel/schaff/anf08/cache/anf08.pdf"
+   },
+   "nas_path": "01_public_domain_translations/ANF",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "graph": {
+    "node_class": "TextCollection",
+    "evidence_role": "exegesis",
+    "tradition_scope": "pre_division_patristic",
+    "priority": 1
+   }
+  },
+  {
+   "id": "ccel-anf09",
+   "name": "ANF 9 (Schaff ed., CCEL PDF): completes the 38-volume Ante-Nicene and Nicene Fathers",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Translation public domain; CCEL file personal use only",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~10 MB",
+   "size_bytes_estimate": 10000000,
+   "landing_url": "https://ccel.org/ccel/schaff/anf09",
+   "fetch": {
+    "kind": "http",
+    "url": "https://ccel.org/ccel/schaff/anf09/cache/anf09.pdf"
+   },
+   "nas_path": "01_public_domain_translations/ANF",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "graph": {
+    "node_class": "TextCollection",
+    "evidence_role": "exegesis",
+    "tradition_scope": "pre_division_patristic",
+    "priority": 1
+   }
+  },
+  {
+   "id": "ccel-anf10",
+   "name": "ANF 10 (Schaff ed., CCEL PDF): completes the 38-volume Ante-Nicene and Nicene Fathers",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Translation public domain; CCEL file personal use only",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~10 MB",
+   "size_bytes_estimate": 10000000,
+   "landing_url": "https://ccel.org/ccel/schaff/anf10",
+   "fetch": {
+    "kind": "http",
+    "url": "https://ccel.org/ccel/schaff/anf10/cache/anf10.pdf"
+   },
+   "nas_path": "01_public_domain_translations/ANF",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "graph": {
+    "node_class": "TextCollection",
+    "evidence_role": "exegesis",
+    "tradition_scope": "pre_division_patristic",
+    "priority": 1
+   }
+  },
+  {
+   "id": "ccel-npnf104",
+   "name": "NPNF1 4 (Schaff ed., CCEL PDF): completes the 38-volume Ante-Nicene and Nicene Fathers",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Translation public domain; CCEL file personal use only",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~10 MB",
+   "size_bytes_estimate": 10000000,
+   "landing_url": "https://ccel.org/ccel/schaff/npnf104",
+   "fetch": {
+    "kind": "http",
+    "url": "https://ccel.org/ccel/schaff/npnf104/cache/npnf104.pdf"
+   },
+   "nas_path": "01_public_domain_translations/NPNF1",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "graph": {
+    "node_class": "TextCollection",
+    "evidence_role": "exegesis",
+    "tradition_scope": "pre_division_patristic",
+    "priority": 1
+   }
+  },
+  {
+   "id": "ccel-npnf106",
+   "name": "NPNF1 6 (Schaff ed., CCEL PDF): completes the 38-volume Ante-Nicene and Nicene Fathers",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Translation public domain; CCEL file personal use only",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~10 MB",
+   "size_bytes_estimate": 10000000,
+   "landing_url": "https://ccel.org/ccel/schaff/npnf106",
+   "fetch": {
+    "kind": "http",
+    "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.pdf"
+   },
+   "nas_path": "01_public_domain_translations/NPNF1",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "graph": {
+    "node_class": "TextCollection",
+    "evidence_role": "exegesis",
+    "tradition_scope": "pre_division_patristic",
+    "priority": 1
+   }
+  },
+  {
+   "id": "ccel-npnf107",
+   "name": "NPNF1 7 (Schaff ed., CCEL PDF): completes the 38-volume Ante-Nicene and Nicene Fathers",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Translation public domain; CCEL file personal use only",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~10 MB",
+   "size_bytes_estimate": 10000000,
+   "landing_url": "https://ccel.org/ccel/schaff/npnf107",
+   "fetch": {
+    "kind": "http",
+    "url": "https://ccel.org/ccel/schaff/npnf107/cache/npnf107.pdf"
+   },
+   "nas_path": "01_public_domain_translations/NPNF1",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "graph": {
+    "node_class": "TextCollection",
+    "evidence_role": "exegesis",
+    "tradition_scope": "pre_division_patristic",
+    "priority": 1
+   }
+  },
+  {
+   "id": "ccel-npnf108",
+   "name": "NPNF1 8 (Schaff ed., CCEL PDF): completes the 38-volume Ante-Nicene and Nicene Fathers",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Translation public domain; CCEL file personal use only",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~10 MB",
+   "size_bytes_estimate": 10000000,
+   "landing_url": "https://ccel.org/ccel/schaff/npnf108",
+   "fetch": {
+    "kind": "http",
+    "url": "https://ccel.org/ccel/schaff/npnf108/cache/npnf108.pdf"
+   },
+   "nas_path": "01_public_domain_translations/NPNF1",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "graph": {
+    "node_class": "TextCollection",
+    "evidence_role": "exegesis",
+    "tradition_scope": "pre_division_patristic",
+    "priority": 1
+   }
+  },
+  {
+   "id": "ccel-npnf109",
+   "name": "NPNF1 9 (Schaff ed., CCEL PDF): completes the 38-volume Ante-Nicene and Nicene Fathers",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Translation public domain; CCEL file personal use only",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~10 MB",
+   "size_bytes_estimate": 10000000,
+   "landing_url": "https://ccel.org/ccel/schaff/npnf109",
+   "fetch": {
+    "kind": "http",
+    "url": "https://ccel.org/ccel/schaff/npnf109/cache/npnf109.pdf"
+   },
+   "nas_path": "01_public_domain_translations/NPNF1",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "graph": {
+    "node_class": "TextCollection",
+    "evidence_role": "exegesis",
+    "tradition_scope": "pre_division_patristic",
+    "priority": 1
+   }
+  },
+  {
+   "id": "ccel-npnf110",
+   "name": "NPNF1 10 (Schaff ed., CCEL PDF): completes the 38-volume Ante-Nicene and Nicene Fathers",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Translation public domain; CCEL file personal use only",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~10 MB",
+   "size_bytes_estimate": 10000000,
+   "landing_url": "https://ccel.org/ccel/schaff/npnf110",
+   "fetch": {
+    "kind": "http",
+    "url": "https://ccel.org/ccel/schaff/npnf110/cache/npnf110.pdf"
+   },
+   "nas_path": "01_public_domain_translations/NPNF1",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "graph": {
+    "node_class": "TextCollection",
+    "evidence_role": "exegesis",
+    "tradition_scope": "pre_division_patristic",
+    "priority": 1
+   }
+  },
+  {
+   "id": "ccel-npnf111",
+   "name": "NPNF1 11 (Schaff ed., CCEL PDF): completes the 38-volume Ante-Nicene and Nicene Fathers",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Translation public domain; CCEL file personal use only",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~10 MB",
+   "size_bytes_estimate": 10000000,
+   "landing_url": "https://ccel.org/ccel/schaff/npnf111",
+   "fetch": {
+    "kind": "http",
+    "url": "https://ccel.org/ccel/schaff/npnf111/cache/npnf111.pdf"
+   },
+   "nas_path": "01_public_domain_translations/NPNF1",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "graph": {
+    "node_class": "TextCollection",
+    "evidence_role": "exegesis",
+    "tradition_scope": "pre_division_patristic",
+    "priority": 1
+   }
+  },
+  {
+   "id": "ccel-npnf112",
+   "name": "NPNF1 12 (Schaff ed., CCEL PDF): completes the 38-volume Ante-Nicene and Nicene Fathers",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Translation public domain; CCEL file personal use only",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~10 MB",
+   "size_bytes_estimate": 10000000,
+   "landing_url": "https://ccel.org/ccel/schaff/npnf112",
+   "fetch": {
+    "kind": "http",
+    "url": "https://ccel.org/ccel/schaff/npnf112/cache/npnf112.pdf"
+   },
+   "nas_path": "01_public_domain_translations/NPNF1",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "graph": {
+    "node_class": "TextCollection",
+    "evidence_role": "exegesis",
+    "tradition_scope": "pre_division_patristic",
+    "priority": 1
+   }
+  },
+  {
+   "id": "ccel-npnf113",
+   "name": "NPNF1 13 (Schaff ed., CCEL PDF): completes the 38-volume Ante-Nicene and Nicene Fathers",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Translation public domain; CCEL file personal use only",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~10 MB",
+   "size_bytes_estimate": 10000000,
+   "landing_url": "https://ccel.org/ccel/schaff/npnf113",
+   "fetch": {
+    "kind": "http",
+    "url": "https://ccel.org/ccel/schaff/npnf113/cache/npnf113.pdf"
+   },
+   "nas_path": "01_public_domain_translations/NPNF1",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "graph": {
+    "node_class": "TextCollection",
+    "evidence_role": "exegesis",
+    "tradition_scope": "pre_division_patristic",
+    "priority": 1
+   }
+  },
+  {
+   "id": "ccel-npnf114",
+   "name": "NPNF1 14 (Schaff ed., CCEL PDF): completes the 38-volume Ante-Nicene and Nicene Fathers",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Translation public domain; CCEL file personal use only",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~10 MB",
+   "size_bytes_estimate": 10000000,
+   "landing_url": "https://ccel.org/ccel/schaff/npnf114",
+   "fetch": {
+    "kind": "http",
+    "url": "https://ccel.org/ccel/schaff/npnf114/cache/npnf114.pdf"
+   },
+   "nas_path": "01_public_domain_translations/NPNF1",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "graph": {
+    "node_class": "TextCollection",
+    "evidence_role": "exegesis",
+    "tradition_scope": "pre_division_patristic",
+    "priority": 1
+   }
+  },
+  {
+   "id": "ccel-npnf210",
+   "name": "NPNF2 10 (Schaff ed., CCEL PDF): completes the 38-volume Ante-Nicene and Nicene Fathers",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Translation public domain; CCEL file personal use only",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~10 MB",
+   "size_bytes_estimate": 10000000,
+   "landing_url": "https://ccel.org/ccel/schaff/npnf210",
+   "fetch": {
+    "kind": "http",
+    "url": "https://ccel.org/ccel/schaff/npnf210/cache/npnf210.pdf"
+   },
+   "nas_path": "01_public_domain_translations/NPNF2",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "graph": {
+    "node_class": "TextCollection",
+    "evidence_role": "exegesis",
+    "tradition_scope": "pre_division_patristic",
+    "priority": 1
+   }
+  },
+  {
+   "id": "ccel-npnf213",
+   "name": "NPNF2 13 (Schaff ed., CCEL PDF): completes the 38-volume Ante-Nicene and Nicene Fathers",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Translation public domain; CCEL file personal use only",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "~10 MB",
+   "size_bytes_estimate": 10000000,
+   "landing_url": "https://ccel.org/ccel/schaff/npnf213",
+   "fetch": {
+    "kind": "http",
+    "url": "https://ccel.org/ccel/schaff/npnf213/cache/npnf213.pdf"
+   },
+   "nas_path": "01_public_domain_translations/NPNF2",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "graph": {
+    "node_class": "TextCollection",
+    "evidence_role": "exegesis",
+    "tradition_scope": "pre_division_patristic",
+    "priority": 1
+   }
+  },
+  {
+   "id": "unfoldingword-translation-notes",
+   "name": "unfoldingWord Translation Notes (English)",
+   "category": "translation",
+   "area": "translation",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "CC BY-SA 4.0",
+   "licence_class": "open",
+   "licence_verified": true,
+   "approx_size": "varies",
+   "size_bytes_estimate": 0,
+   "landing_url": "https://git.door43.org/unfoldingWord/en_tn",
+   "fetch": {
+    "kind": "git",
+    "repo": "https://git.door43.org/unfoldingWord/en_tn.git"
+   },
+   "nas_path": "10_open/trustworthiness/translation/unfoldingword-translation-notes",
+   "notes": "",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "translation"
+   }
+  },
+  {
+   "id": "unfoldingword-translation-academy",
+   "name": "unfoldingWord translationAcademy (manual on faithful translation)",
+   "category": "translation",
+   "area": "translation",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "CC BY-SA 4.0",
+   "licence_class": "open",
+   "licence_verified": true,
+   "approx_size": "varies",
+   "size_bytes_estimate": 0,
+   "landing_url": "https://door43.org/u/unfoldingWord/en_ta/master/",
+   "fetch": {
+    "kind": "git",
+    "repo": "https://git.door43.org/unfoldingWord/en_ta.git"
+   },
+   "nas_path": "10_open/trustworthiness/translation/unfoldingword-translation-academy",
+   "notes": "",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "translation"
+   }
+  },
+  {
+   "id": "unfoldingword-translation-words",
+   "name": "unfoldingWord Translation Words (key terms)",
+   "category": "translation",
+   "area": "translation",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "CC BY-SA 4.0",
+   "licence_class": "open",
+   "licence_verified": true,
+   "approx_size": "varies",
+   "size_bytes_estimate": 0,
+   "landing_url": "https://git.door43.org/unfoldingWord/en_tw",
+   "fetch": {
+    "kind": "git",
+    "repo": "https://git.door43.org/unfoldingWord/en_tw.git"
+   },
+   "nas_path": "10_open/trustworthiness/translation/unfoldingword-translation-words",
+   "notes": "",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "translation"
+   }
+  },
+  {
+   "id": "unfoldingword-translation-questions",
+   "name": "unfoldingWord Translation Questions",
+   "category": "translation",
+   "area": "translation",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "CC BY-SA 4.0",
+   "licence_class": "open",
+   "licence_verified": true,
+   "approx_size": "varies",
+   "size_bytes_estimate": 0,
+   "landing_url": "https://git.door43.org/unfoldingWord/en_tq",
+   "fetch": {
+    "kind": "git",
+    "repo": "https://git.door43.org/unfoldingWord/en_tq.git"
+   },
+   "nas_path": "10_open/trustworthiness/translation/unfoldingword-translation-questions",
+   "notes": "",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "translation"
+   }
+  },
+  {
+   "id": "houghton-latin-nt",
+   "name": "Houghton, The Latin New Testament (OUP 2016), open-access PDF",
+   "category": "transmission",
+   "area": "transmission",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Open access (licence printed in the PDF)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "varies",
+   "size_bytes_estimate": 0,
+   "landing_url": "https://library.oapen.org/handle/20.500.12657/31592",
+   "fetch": {
+    "kind": "http",
+    "url": "https://library.oapen.org/bitstream/20.500.12657/31592/1/626900.pdf"
+   },
+   "nas_path": "10_open/trustworthiness/transmission_and_textual_criticism/houghton-latin-nt",
+   "notes": "",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "transmission"
+   }
+  },
+  {
+   "id": "tc-journal",
+   "name": "TC: A Journal of Biblical Textual Criticism (1996 to now)",
+   "category": "transmission",
+   "area": "transmission",
+   "tier": "T1-open",
+   "importance": "T1",
+   "licence": "Free to read and download; no republishing without permission",
+   "licence_class": "personal_use",
+   "licence_verified": false,
+   "approx_size": "varies",
+   "size_bytes_estimate": 0,
+   "landing_url": "https://jbtc.org",
+   "fetch": {
+    "kind": "manual"
+   },
+   "nas_path": "20_restricted/trustworthiness/transmission_and_textual_criticism/tc-journal",
+   "notes": "Per-article PDFs; download volume by volume. Keep in 20_restricted because republishing needs permission.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "transmission"
+   }
+  },
+  {
+   "id": "berean-interlinear",
+   "name": "Berean Interlinear Bible and BSB translators' tables",
+   "category": "translation",
+   "area": "translation",
+   "tier": "T2-open",
+   "importance": "T2",
+   "licence": "Public domain (2023)",
+   "licence_class": "open",
+   "licence_verified": false,
+   "approx_size": "varies",
+   "size_bytes_estimate": 0,
+   "landing_url": "https://berean.bible/downloads.htm",
+   "fetch": {
+    "kind": "manual"
+   },
+   "nas_path": "10_open/trustworthiness/translation/berean-interlinear",
+   "notes": "Download the interlinear spreadsheet from the Berean downloads page.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "translation"
+   }
+  },
+  {
+   "id": "buy-metzger-and-ehrman-the-text-of-the-new-testament-4",
+   "name": "Metzger and Ehrman, The Text of the New Testament (4th ed., 2005)",
+   "category": "transmission",
+   "area": "transmission",
+   "tier": "T1-link_only",
+   "importance": "buy",
+   "licence": "Copyrighted: buy in print",
+   "licence_class": "link_only",
+   "licence_verified": true,
+   "approx_size": "print",
+   "size_bytes_estimate": 0,
+   "landing_url": "",
+   "fetch": {
+    "kind": "none"
+   },
+   "nas_path": "",
+   "notes": "Buy a paper copy; paper cannot be silently edited.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "transmission"
+   }
+  },
+  {
+   "id": "buy-metzger-a-textual-commentary-on-the-greek-new-test",
+   "name": "Metzger, A Textual Commentary on the Greek New Testament (2nd ed., 1994)",
+   "category": "transmission",
+   "area": "transmission",
+   "tier": "T1-link_only",
+   "importance": "buy",
+   "licence": "Copyrighted: buy in print",
+   "licence_class": "link_only",
+   "licence_verified": true,
+   "approx_size": "print",
+   "size_bytes_estimate": 0,
+   "landing_url": "",
+   "fetch": {
+    "kind": "none"
+   },
+   "nas_path": "",
+   "notes": "Buy a paper copy; paper cannot be silently edited.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "transmission"
+   }
+  },
+  {
+   "id": "buy-tov-textual-criticism-of-the-hebrew-bible-4th-ed-2",
+   "name": "Tov, Textual Criticism of the Hebrew Bible (4th ed., 2022)",
+   "category": "transmission",
+   "area": "transmission",
+   "tier": "T1-link_only",
+   "importance": "buy",
+   "licence": "Copyrighted: buy in print",
+   "licence_class": "link_only",
+   "licence_verified": true,
+   "approx_size": "print",
+   "size_bytes_estimate": 0,
+   "landing_url": "",
+   "fetch": {
+    "kind": "none"
+   },
+   "nas_path": "",
+   "notes": "Buy a paper copy; paper cannot be silently edited.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "transmission"
+   }
+  },
+  {
+   "id": "buy-hixson-and-gurry-eds-myths-and-mistakes-in-new-tes",
+   "name": "Hixson and Gurry (eds.), Myths and Mistakes in New Testament Textual Criticism (2019)",
+   "category": "transmission",
+   "area": "transmission",
+   "tier": "T1-link_only",
+   "importance": "buy",
+   "licence": "Copyrighted: buy in print",
+   "licence_class": "link_only",
+   "licence_verified": true,
+   "approx_size": "print",
+   "size_bytes_estimate": 0,
+   "landing_url": "",
+   "fetch": {
+    "kind": "none"
+   },
+   "nas_path": "",
+   "notes": "Buy a paper copy; paper cannot be silently edited.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "transmission"
+   }
+  },
+  {
+   "id": "buy-ehrman-misquoting-jesus-2005",
+   "name": "Ehrman, Misquoting Jesus (2005)",
+   "category": "transmission",
+   "area": "transmission",
+   "tier": "T1-link_only",
+   "importance": "buy",
+   "licence": "Copyrighted: buy in print",
+   "licence_class": "link_only",
+   "licence_verified": true,
+   "approx_size": "print",
+   "size_bytes_estimate": 0,
+   "landing_url": "",
+   "fetch": {
+    "kind": "none"
+   },
+   "nas_path": "",
+   "notes": "Buy a paper copy; paper cannot be silently edited.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "transmission"
+   }
+  },
+  {
+   "id": "buy-wallace-ed-revisiting-the-corruption-of-the-new-te",
+   "name": "Wallace (ed.), Revisiting the Corruption of the New Testament (2011)",
+   "category": "transmission",
+   "area": "transmission",
+   "tier": "T1-link_only",
+   "importance": "buy",
+   "licence": "Copyrighted: buy in print",
+   "licence_class": "link_only",
+   "licence_verified": true,
+   "approx_size": "print",
+   "size_bytes_estimate": 0,
+   "landing_url": "",
+   "fetch": {
+    "kind": "none"
+   },
+   "nas_path": "",
+   "notes": "Buy a paper copy; paper cannot be silently edited.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "transmission"
+   }
+  },
+  {
+   "id": "buy-nestle-aland-novum-testamentum-graece-28th-ed",
+   "name": "Nestle-Aland Novum Testamentum Graece, 28th ed.",
+   "category": "transmission",
+   "area": "transmission",
+   "tier": "T1-link_only",
+   "importance": "buy",
+   "licence": "Copyrighted: buy in print",
+   "licence_class": "link_only",
+   "licence_verified": true,
+   "approx_size": "print",
+   "size_bytes_estimate": 0,
+   "landing_url": "",
+   "fetch": {
+    "kind": "none"
+   },
+   "nas_path": "",
+   "notes": "Buy a paper copy; paper cannot be silently edited.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "transmission"
+   }
+  },
+  {
+   "id": "buy-ubs-greek-new-testament-5th-ed",
+   "name": "UBS Greek New Testament, 5th ed.",
+   "category": "transmission",
+   "area": "transmission",
+   "tier": "T1-link_only",
+   "importance": "buy",
+   "licence": "Copyrighted: buy in print",
+   "licence_class": "link_only",
+   "licence_verified": true,
+   "approx_size": "print",
+   "size_bytes_estimate": 0,
+   "landing_url": "",
+   "fetch": {
+    "kind": "none"
+   },
+   "nas_path": "",
+   "notes": "Buy a paper copy; paper cannot be silently edited.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "transmission"
+   }
+  },
+  {
+   "id": "buy-bruce-the-canon-of-scripture-1988",
+   "name": "Bruce, The Canon of Scripture (1988)",
+   "category": "canon",
+   "area": "canon",
+   "tier": "T1-link_only",
+   "importance": "buy",
+   "licence": "Copyrighted: buy in print",
+   "licence_class": "link_only",
+   "licence_verified": true,
+   "approx_size": "print",
+   "size_bytes_estimate": 0,
+   "landing_url": "",
+   "fetch": {
+    "kind": "none"
+   },
+   "nas_path": "",
+   "notes": "Buy a paper copy; paper cannot be silently edited.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "canon"
+   }
+  },
+  {
+   "id": "buy-kruger-canon-revisited-2012",
+   "name": "Kruger, Canon Revisited (2012)",
+   "category": "canon",
+   "area": "canon",
+   "tier": "T1-link_only",
+   "importance": "buy",
+   "licence": "Copyrighted: buy in print",
+   "licence_class": "link_only",
+   "licence_verified": true,
+   "approx_size": "print",
+   "size_bytes_estimate": 0,
+   "landing_url": "",
+   "fetch": {
+    "kind": "none"
+   },
+   "nas_path": "",
+   "notes": "Buy a paper copy; paper cannot be silently edited.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "canon"
+   }
+  },
+  {
+   "id": "buy-gallagher-and-meade-the-biblical-canon-lists-from",
+   "name": "Gallagher and Meade, The Biblical Canon Lists from Early Christianity (2017)",
+   "category": "canon",
+   "area": "canon",
+   "tier": "T1-link_only",
+   "importance": "buy",
+   "licence": "Copyrighted: buy in print",
+   "licence_class": "link_only",
+   "licence_verified": true,
+   "approx_size": "print",
+   "size_bytes_estimate": 0,
+   "landing_url": "",
+   "fetch": {
+    "kind": "none"
+   },
+   "nas_path": "",
+   "notes": "Buy a paper copy; paper cannot be silently edited.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "canon"
+   }
+  },
+  {
+   "id": "buy-blomberg-the-historical-reliability-of-the-gospels",
+   "name": "Blomberg, The Historical Reliability of the Gospels (2nd ed., 2007)",
+   "category": "reliability",
+   "area": "reliability",
+   "tier": "T1-link_only",
+   "importance": "buy",
+   "licence": "Copyrighted: buy in print",
+   "licence_class": "link_only",
+   "licence_verified": true,
+   "approx_size": "print",
+   "size_bytes_estimate": 0,
+   "landing_url": "",
+   "fetch": {
+    "kind": "none"
+   },
+   "nas_path": "",
+   "notes": "Buy a paper copy; paper cannot be silently edited.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "reliability"
+   }
+  },
+  {
+   "id": "buy-bauckham-jesus-and-the-eyewitnesses-2nd-ed-2017",
+   "name": "Bauckham, Jesus and the Eyewitnesses (2nd ed., 2017)",
+   "category": "reliability",
+   "area": "reliability",
+   "tier": "T1-link_only",
+   "importance": "buy",
+   "licence": "Copyrighted: buy in print",
+   "licence_class": "link_only",
+   "licence_verified": true,
+   "approx_size": "print",
+   "size_bytes_estimate": 0,
+   "landing_url": "",
+   "fetch": {
+    "kind": "none"
+   },
+   "nas_path": "",
+   "notes": "Buy a paper copy; paper cannot be silently edited.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "reliability"
+   }
+  },
+  {
+   "id": "buy-ryken-the-word-of-god-in-english-2002",
+   "name": "Ryken, The Word of God in English (2002)",
+   "category": "translation",
+   "area": "translation",
+   "tier": "T1-link_only",
+   "importance": "buy",
+   "licence": "Copyrighted: buy in print",
+   "licence_class": "link_only",
+   "licence_verified": true,
+   "approx_size": "print",
+   "size_bytes_estimate": 0,
+   "landing_url": "",
+   "fetch": {
+    "kind": "none"
+   },
+   "nas_path": "",
+   "notes": "Buy a paper copy; paper cannot be silently edited.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "translation"
+   }
+  },
+  {
+   "id": "buy-fee-and-strauss-how-to-choose-a-translation-for-al",
+   "name": "Fee and Strauss, How to Choose a Translation for All Its Worth (2007)",
+   "category": "translation",
+   "area": "translation",
+   "tier": "T1-link_only",
+   "importance": "buy",
+   "licence": "Copyrighted: buy in print",
+   "licence_class": "link_only",
+   "licence_verified": true,
+   "approx_size": "print",
+   "size_bytes_estimate": 0,
+   "landing_url": "",
+   "fetch": {
+    "kind": "none"
+   },
+   "nas_path": "",
+   "notes": "Buy a paper copy; paper cannot be silently edited.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "translation"
+   }
+  },
+  {
+   "id": "buy-fee-and-stuart-how-to-read-the-bible-for-all-its-w",
+   "name": "Fee and Stuart, How to Read the Bible for All Its Worth (4th ed., 2014)",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-link_only",
+   "importance": "buy",
+   "licence": "Copyrighted: buy in print",
+   "licence_class": "link_only",
+   "licence_verified": true,
+   "approx_size": "print",
+   "size_bytes_estimate": 0,
+   "landing_url": "",
+   "fetch": {
+    "kind": "none"
+   },
+   "nas_path": "",
+   "notes": "Buy a paper copy; paper cannot be silently edited.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "exegesis"
+   }
+  },
+  {
+   "id": "buy-carson-exegetical-fallacies-2nd-ed-1996",
+   "name": "Carson, Exegetical Fallacies (2nd ed., 1996)",
+   "category": "exegesis",
+   "area": "exegesis",
+   "tier": "T1-link_only",
+   "importance": "buy",
+   "licence": "Copyrighted: buy in print",
+   "licence_class": "link_only",
+   "licence_verified": true,
+   "approx_size": "print",
+   "size_bytes_estimate": 0,
+   "landing_url": "",
+   "fetch": {
+    "kind": "none"
+   },
+   "nas_path": "",
+   "notes": "Buy a paper copy; paper cannot be silently edited.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "exegesis"
+   }
+  },
+  {
+   "id": "buy-kelly-early-christian-creeds-3rd-ed",
+   "name": "Kelly, Early Christian Creeds (3rd ed.)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T1-link_only",
+   "importance": "buy",
+   "licence": "Copyrighted: buy in print",
+   "licence_class": "link_only",
+   "licence_verified": true,
+   "approx_size": "print",
+   "size_bytes_estimate": 0,
+   "landing_url": "",
+   "fetch": {
+    "kind": "none"
+   },
+   "nas_path": "",
+   "notes": "Buy a paper copy; paper cannot be silently edited.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "doctrine"
+   }
+  },
+  {
+   "id": "buy-kelly-early-christian-doctrines-5th-ed",
+   "name": "Kelly, Early Christian Doctrines (5th ed.)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T1-link_only",
+   "importance": "buy",
+   "licence": "Copyrighted: buy in print",
+   "licence_class": "link_only",
+   "licence_verified": true,
+   "approx_size": "print",
+   "size_bytes_estimate": 0,
+   "landing_url": "",
+   "fetch": {
+    "kind": "none"
+   },
+   "nas_path": "",
+   "notes": "Buy a paper copy; paper cannot be silently edited.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "doctrine"
+   }
+  },
+  {
+   "id": "buy-pelikan-the-christian-tradition-5-vols-1971-89",
+   "name": "Pelikan, The Christian Tradition (5 vols, 1971-89)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T1-link_only",
+   "importance": "buy",
+   "licence": "Copyrighted: buy in print",
+   "licence_class": "link_only",
+   "licence_verified": true,
+   "approx_size": "print",
+   "size_bytes_estimate": 0,
+   "landing_url": "",
+   "fetch": {
+    "kind": "none"
+   },
+   "nas_path": "",
+   "notes": "Buy a paper copy; paper cannot be silently edited.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "doctrine"
+   }
+  },
+  {
+   "id": "buy-pelikan-and-hotchkiss-creeds-and-confessions-of-fa",
+   "name": "Pelikan and Hotchkiss, Creeds and Confessions of Faith in the Christian Tradition (2003)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T1-link_only",
+   "importance": "buy",
+   "licence": "Copyrighted: buy in print",
+   "licence_class": "link_only",
+   "licence_verified": true,
+   "approx_size": "print",
+   "size_bytes_estimate": 0,
+   "landing_url": "",
+   "fetch": {
+    "kind": "none"
+   },
+   "nas_path": "",
+   "notes": "Buy a paper copy; paper cannot be silently edited.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "doctrine"
+   }
+  },
+  {
+   "id": "buy-tanner-ed-decrees-of-the-ecumenical-councils-1990",
+   "name": "Tanner (ed.), Decrees of the Ecumenical Councils (1990)",
+   "category": "doctrine",
+   "area": "doctrine",
+   "tier": "T1-link_only",
+   "importance": "buy",
+   "licence": "Copyrighted: buy in print",
+   "licence_class": "link_only",
+   "licence_verified": true,
+   "approx_size": "print",
+   "size_bytes_estimate": 0,
+   "landing_url": "",
+   "fetch": {
+    "kind": "none"
+   },
+   "nas_path": "",
+   "notes": "Buy a paper copy; paper cannot be silently edited.",
+   "graph": {
+    "node_class": "Work",
+    "evidence_role": "doctrine"
+   }
+  }
+ ]
+}
