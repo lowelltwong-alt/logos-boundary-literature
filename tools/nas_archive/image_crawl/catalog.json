@@ -6,6 +6,7 @@
  "items": [
   {
    "id": "sinaiticus_lake_nt_1911",
+   "revision": 1,
    "title": "Codex Sinaiticus, New Testament: Lake photographic facsimile (1911)",
    "group": "greek_bible",
    "priority": 1,
@@ -24,6 +25,7 @@
   },
   {
    "id": "sinaiticus_lake_ot_1922",
+   "revision": 1,
    "title": "Codex Sinaiticus, Old Testament: Lake photographic facsimile (1922)",
    "group": "greek_bible",
    "priority": 1,
@@ -42,6 +44,7 @@
   },
   {
    "id": "sinaiticus_bl_iiif",
+   "revision": 2,
    "title": "Codex Sinaiticus, British Library leaves (Add MS 43725): colour IIIF images",
    "group": "greek_bible",
    "priority": 1,
@@ -49,7 +52,7 @@
    "holder": "British Library",
    "why": "Modern colour photos of the 347 London leaves (most of the codex), back online after the 2023 cyber-attack.",
    "terms_url": "https://bl.digirati.io/iiif/ark:/81055/man_10000055.0x000001",
-   "terms_note": "BL manifest: 'Usage terms: Public Domain in most countries other than the UK.' NT manifest verified by the NAS thread.",
+   "terms_note": "BL manifest: 'Usage terms: Public Domain in most countries other than the UK.' Pages offer visible and raking light; the crawler takes visible light.",
    "nas_subdir": "manuscript_images/greek_bible",
    "fetch": {
     "kind": "iiif",
@@ -61,6 +64,7 @@
   },
   {
    "id": "sinaiticus_tischendorf_1862",
+   "revision": 1,
    "title": "Codex Sinaiticus Petropolitanus: Tischendorf facsimile edition (1862)",
    "group": "greek_bible",
    "priority": 2,
@@ -77,6 +81,7 @@
   },
   {
    "id": "sinaiticus_online",
+   "revision": 1,
    "title": "Codex Sinaiticus Project: full colour images of all four holders",
    "group": "greek_bible",
    "priority": 2,
@@ -93,6 +98,7 @@
   },
   {
    "id": "alexandrinus_bm_1909",
+   "revision": 1,
    "title": "Codex Alexandrinus: British Museum reduced photographic facsimile (1909-1957)",
    "group": "greek_bible",
    "priority": 1,
@@ -112,6 +118,7 @@
   },
   {
    "id": "alexandrinus_thompson_1879",
+   "revision": 1,
    "title": "Codex Alexandrinus: Thompson full-size photographic facsimile (1879-1883)",
    "group": "greek_bible",
    "priority": 2,
@@ -130,6 +137,7 @@
   },
   {
    "id": "vaticanus_phototypic",
+   "revision": 1,
    "title": "Codex Vaticanus (Vat. gr. 1209): phototypic facsimile editions (1889-1907)",
    "group": "greek_bible",
    "priority": 1,
@@ -146,6 +154,7 @@
   },
   {
    "id": "vaticanus_digivatlib",
+   "revision": 1,
    "title": "Codex Vaticanus: DigiVatLib colour images",
    "group": "greek_bible",
    "priority": 1,
@@ -162,6 +171,7 @@
   },
   {
    "id": "p75_hanna_vatican",
+   "revision": 1,
    "title": "Papyrus 75 (Hanna Papyrus 1, Luke and John, c. 200)",
    "group": "greek_bible",
    "priority": 1,
@@ -178,6 +188,7 @@
   },
   {
    "id": "bezae_1899",
+   "revision": 1,
    "title": "Codex Bezae: Cambridge photographic facsimile (1899)",
    "group": "greek_bible",
    "priority": 1,
@@ -197,6 +208,7 @@
   },
   {
    "id": "bezae_cudl",
+   "revision": 1,
    "title": "Codex Bezae: Cambridge Digital Library colour images",
    "group": "greek_bible",
    "priority": 2,
@@ -215,6 +227,7 @@
   },
   {
    "id": "washington_facsimiles",
+   "revision": 1,
    "title": "Freer (Washington) manuscripts: photographic facsimiles (1910-1927)",
    "group": "greek_bible",
    "priority": 1,
@@ -237,6 +250,7 @@
   },
   {
    "id": "washington_smithsonian",
+   "revision": 1,
    "title": "Codex Washingtonianus: Smithsonian colour images (373)",
    "group": "greek_bible",
    "priority": 2,
@@ -253,6 +267,7 @@
   },
   {
    "id": "bm_biblical_facsimiles_1900",
+   "revision": 1,
    "title": "Kenyon, Facsimiles of Biblical Manuscripts in the British Museum (1900)",
    "group": "greek_bible",
    "priority": 2,
@@ -271,6 +286,7 @@
   },
   {
    "id": "bnf_greek_facsimiles_omont",
+   "revision": 1,
    "title": "Omont, facsimiles of the oldest Greek manuscripts in the Bibliotheque nationale",
    "group": "greek_bible",
    "priority": 2,
@@ -289,6 +305,7 @@
   },
   {
    "id": "chester_beatty_papyri_cbl",
+   "revision": 1,
    "title": "Chester Beatty biblical papyri (P45, P46, P47, Septuagint papyri): Chester Beatty viewer",
    "group": "greek_bible",
    "priority": 1,
@@ -330,6 +347,7 @@
   },
   {
    "id": "chester_beatty_kenyon_1933",
+   "revision": 1,
    "title": "Kenyon, The Chester Beatty Biblical Papyri, plates volumes (1933-1958)",
    "group": "greek_bible",
    "priority": 2,
@@ -348,6 +366,7 @@
   },
   {
    "id": "michigan_p46",
+   "revision": 1,
    "title": "Papyrus 46, Michigan leaves (Pauline letters)",
    "group": "greek_bible",
    "priority": 1,
@@ -364,6 +383,7 @@
   },
   {
    "id": "ephraemi_gallica",
+   "revision": 1,
    "title": "Codex Ephraemi Rescriptus (BnF Grec 9): Gallica images",
    "group": "greek_bible",
    "priority": 1,
@@ -374,14 +394,14 @@
    "terms_note": "Gallica: non-commercial reuse is free.",
    "nas_subdir": "manuscript_images/greek_bible",
    "fetch": {
-    "kind": "iiif",
-    "manifests": [
-     "https://gallica.bnf.fr/iiif/ark:/12148/btv1b8470433r/manifest.json"
-    ]
+    "kind": "lookup",
+    "note": "Gallica answers 403 to the crawler from home too; do not work around it. Save the Gallica PDF by hand or find another route.",
+    "manifest": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b8470433r/manifest.json"
    }
   },
   {
    "id": "claromontanus_gallica",
+   "revision": 1,
    "title": "Codex Claromontanus (BnF Grec 107): Gallica images",
    "group": "greek_bible",
    "priority": 2,
@@ -398,6 +418,7 @@
   },
   {
    "id": "sangallensis_delta",
+   "revision": 1,
    "title": "Codex Sangallensis 48 (Delta 037): e-codices",
    "group": "greek_bible",
    "priority": 3,
@@ -416,6 +437,7 @@
   },
   {
    "id": "bodmer_p66",
+   "revision": 1,
    "title": "Papyrus Bodmer II (P66, John, c. 200): Bodmer Lab images",
    "group": "greek_bible",
    "priority": 1,
@@ -435,6 +457,7 @@
   },
   {
    "id": "bodmer_p72_jude",
+   "revision": 1,
    "title": "Bodmer composite codex incl. P.Bodmer VII (P72, Jude): Bodmer Lab images",
    "group": "greek_bible",
    "priority": 1,
@@ -454,6 +477,7 @@
   },
   {
    "id": "bodmer_other",
+   "revision": 1,
    "title": "Other Bodmer biblical papyri (P74 Acts, Psalms, Septuagint)",
    "group": "greek_bible",
    "priority": 2,
@@ -470,6 +494,7 @@
   },
   {
    "id": "p52_rylands",
+   "revision": 1,
    "title": "P52, St John fragment (John 18)",
    "group": "greek_bible",
    "priority": 2,
@@ -488,6 +513,7 @@
   },
   {
    "id": "marchalianus_vatican",
+   "revision": 1,
    "title": "Codex Marchalianus (Vat. gr. 2125, Septuagint Prophets with Hexaplaric notes)",
    "group": "greek_bible",
    "priority": 3,
@@ -504,6 +530,7 @@
   },
   {
    "id": "csntm_collection",
+   "revision": 1,
    "title": "CSNTM digital images of hundreds of New Testament manuscripts",
    "group": "greek_bible",
    "priority": 2,
@@ -520,6 +547,7 @@
   },
   {
    "id": "ntvmr_munster",
+   "revision": 1,
    "title": "INTF NT.VMR images (Munster)",
    "group": "greek_bible",
    "priority": 3,
@@ -536,6 +564,7 @@
   },
   {
    "id": "leningrad_codex",
+   "revision": 1,
    "title": "Leningrad Codex (B19a), the oldest complete Hebrew Bible",
    "group": "hebrew_bible",
    "priority": 1,
@@ -552,6 +581,7 @@
   },
   {
    "id": "leningrad_codex_wsrp",
+   "revision": 1,
    "title": "Leningrad Codex: full colour photographs (Zuckerman / West Semitic Research, 1990) on archive.org",
    "group": "hebrew_bible",
    "priority": 1,
@@ -570,6 +600,7 @@
   },
   {
    "id": "aleppo_codex",
+   "revision": 1,
    "title": "Aleppo Codex",
    "group": "hebrew_bible",
    "priority": 1,
@@ -586,6 +617,7 @@
   },
   {
    "id": "london_codex_or4445",
+   "revision": 1,
    "title": "London Codex of the Pentateuch (BL Or 4445, c. 925-950): OPenn master images",
    "group": "hebrew_bible",
    "priority": 1,
@@ -603,6 +635,7 @@
   },
   {
    "id": "openn_bl_hebrew",
+   "revision": 1,
    "title": "British Library Hebrew Bible codices on OPenn: Gaster Bibles (10th c.), 12th-13th c. Bibles, King's Bible, Lisbon Bible",
    "group": "hebrew_bible",
    "priority": 2,
@@ -635,6 +668,7 @@
   },
   {
    "id": "cairo_codex_prophets",
+   "revision": 1,
    "title": "Cairo Codex of the Prophets (Moshe ben Asher)",
    "group": "hebrew_bible",
    "priority": 2,
@@ -651,6 +685,7 @@
   },
   {
    "id": "dss_leon_levy",
+   "revision": 1,
    "title": "Dead Sea Scrolls: Leon Levy Digital Library",
    "group": "hebrew_bible",
    "priority": 1,
@@ -667,6 +702,7 @@
   },
   {
    "id": "dss_israel_museum",
+   "revision": 1,
    "title": "Dead Sea Scrolls: Israel Museum (Great Isaiah Scroll and others)",
    "group": "hebrew_bible",
    "priority": 1,
@@ -683,6 +719,7 @@
   },
   {
    "id": "cairo_genizah_biblical",
+   "revision": 1,
    "title": "Cairo Genizah biblical fragments (Taylor-Schechter): Cambridge Digital Library",
    "group": "hebrew_bible",
    "priority": 3,
@@ -699,6 +736,7 @@
   },
   {
    "id": "nash_papyrus_cudl",
+   "revision": 1,
    "title": "Nash Papyrus (Decalogue and Shema, 2nd c. BC)",
    "group": "hebrew_bible",
    "priority": 2,
@@ -717,6 +755,7 @@
   },
   {
    "id": "biblia_rabbinica_1524",
+   "revision": 1,
    "title": "Second Rabbinic Bible (Bomberg, Venice 1524-25)",
    "group": "hebrew_bible",
    "priority": 2,
@@ -735,6 +774,7 @@
   },
   {
    "id": "ginsburg_facsimiles_1898",
+   "revision": 1,
    "title": "Ginsburg, facsimiles of manuscripts of the Hebrew Bible (1897-98)",
    "group": "hebrew_bible",
    "priority": 3,
@@ -751,6 +791,7 @@
   },
   {
    "id": "peshitta_ambrosianus",
+   "revision": 1,
    "title": "Codex Ambrosianus (Peshitta OT): Ceriani photolithographic facsimile (1876-83)",
    "group": "versions",
    "priority": 2,
@@ -770,6 +811,7 @@
   },
   {
    "id": "codex_argenteus_1927",
+   "revision": 1,
    "title": "Codex Argenteus (Gothic Gospels): Uppsala phototypic facsimile (1927)",
    "group": "versions",
    "priority": 2,
@@ -788,6 +830,7 @@
   },
   {
    "id": "codex_argenteus_uppsala",
+   "revision": 1,
    "title": "Codex Argenteus: Uppsala digital images",
    "group": "versions",
    "priority": 3,
@@ -804,6 +847,7 @@
   },
   {
    "id": "codex_amiatinus",
+   "revision": 1,
    "title": "Codex Amiatinus (oldest complete Latin Vulgate): Library of Congress / World Digital Library copy",
    "group": "versions",
    "priority": 1,
@@ -811,17 +855,18 @@
    "holder": "Biblioteca Medicea Laurenziana, Amiatino 1",
    "why": "c. 700, the best Vulgate witness.",
    "terms_url": "https://www.loc.gov/item/2021668243/",
-   "terms_note": "LoC: 'unaware of any copyright or other restrictions ... free to use and reuse.'",
+   "terms_note": "LoC/WDL: 'unaware of any copyright or other restrictions ... free to use and reuse.' loc.gov blocks automated clients (Cloudflare), so this uses the archive.org copy (3.1 GB PDF, marked public domain).",
    "nas_subdir": "manuscript_images/versions",
    "fetch": {
-    "kind": "iiif",
-    "manifests": [
-     "https://www.loc.gov/item/2021668243/manifest.json"
+    "kind": "ia",
+    "identifiers": [
+     "codex-amiatinua"
     ]
    }
   },
   {
    "id": "codex_gigas",
+   "revision": 1,
    "title": "Codex Gigas (Stockholm, KB A 148)",
    "group": "versions",
    "priority": 3,
@@ -840,6 +885,7 @@
   },
   {
    "id": "book_of_kells",
+   "revision": 1,
    "title": "Book of Kells",
    "group": "versions",
    "priority": 3,
@@ -856,6 +902,7 @@
   },
   {
    "id": "coptic_versions_morgan",
+   "revision": 1,
    "title": "Pierpont Morgan Coptic biblical codices (Hamuli)",
    "group": "versions",
    "priority": 4,
@@ -872,6 +919,7 @@
   },
   {
    "id": "gutenberg_bible",
+   "revision": 1,
    "title": "Gutenberg Bible (Mainz, c. 1455)",
    "group": "early_printed",
    "priority": 1,
@@ -891,6 +939,7 @@
   },
   {
    "id": "complutensian_polyglot",
+   "revision": 1,
    "title": "Complutensian Polyglot (Alcala 1514-17, issued 1520-22)",
    "group": "early_printed",
    "priority": 1,
@@ -909,6 +958,7 @@
   },
   {
    "id": "erasmus_1516",
+   "revision": 1,
    "title": "Erasmus, Novum Instrumentum omne (Basel 1516)",
    "group": "early_printed",
    "priority": 1,
@@ -927,6 +977,7 @@
   },
   {
    "id": "erasmus_later_editions",
+   "revision": 1,
    "title": "Erasmus NT, later editions (1519, 1522, 1527, 1535)",
    "group": "early_printed",
    "priority": 2,
@@ -945,6 +996,7 @@
   },
   {
    "id": "stephanus_1550",
+   "revision": 1,
    "title": "Stephanus, Editio Regia Greek NT (Paris 1550) and 1551 (first verse numbers)",
    "group": "early_printed",
    "priority": 1,
@@ -963,6 +1015,7 @@
   },
   {
    "id": "beza_greek_nt",
+   "revision": 1,
    "title": "Beza's Greek New Testament (1565-1598)",
    "group": "early_printed",
    "priority": 2,
@@ -981,6 +1034,7 @@
   },
   {
    "id": "elzevir_1633",
+   "revision": 1,
    "title": "Elzevir Greek NT (1624, 1633: 'Textus Receptus')",
    "group": "early_printed",
    "priority": 2,
@@ -999,6 +1053,7 @@
   },
   {
    "id": "tyndale_nt",
+   "revision": 1,
    "title": "Tyndale New Testament (1526, 1534) and facsimiles",
    "group": "early_printed",
    "priority": 1,
@@ -1017,6 +1072,7 @@
   },
   {
    "id": "luther_bible_1522_1545",
+   "revision": 1,
    "title": "Luther Bible: September Testament (1522), full Bible (1534) and 1545",
    "group": "early_printed",
    "priority": 1,
@@ -1035,6 +1091,7 @@
   },
   {
    "id": "geneva_bible_1560",
+   "revision": 1,
    "title": "Geneva Bible (1560)",
    "group": "early_printed",
    "priority": 2,
@@ -1053,6 +1110,7 @@
   },
   {
    "id": "kjv_1611",
+   "revision": 1,
    "title": "King James Version, first edition (1611)",
    "group": "early_printed",
    "priority": 1,
@@ -1071,6 +1129,7 @@
   },
   {
    "id": "sixtine_clementine_vulgate",
+   "revision": 1,
    "title": "Sixtine (1590) and Clementine (1592) Vulgate",
    "group": "early_printed",
    "priority": 3,
@@ -1089,6 +1148,7 @@
   },
   {
    "id": "polyglots_antwerp_paris_london",
+   "revision": 1,
    "title": "Antwerp (1569-72), Paris (1629-45) and London/Walton (1654-57) Polyglots",
    "group": "early_printed",
    "priority": 3,
@@ -1107,6 +1167,7 @@
   },
   {
    "id": "tischendorf_octava",
+   "revision": 1,
    "title": "Tischendorf, Novum Testamentum Graece, editio octava critica maior (1869-94)",
    "group": "early_printed",
    "priority": 3,
@@ -1125,6 +1186,7 @@
   },
   {
    "id": "westcott_hort_1881",
+   "revision": 1,
    "title": "Westcott and Hort, The New Testament in the Original Greek (1881-82)",
    "group": "early_printed",
    "priority": 3,
@@ -1143,6 +1205,7 @@
   },
   {
    "id": "migne_pg",
+   "revision": 1,
    "title": "Migne, Patrologia Graeca (161 vols, 1857-66), complete",
    "group": "fathers",
    "priority": 3,
@@ -1161,6 +1224,7 @@
   },
   {
    "id": "migne_pl",
+   "revision": 1,
    "title": "Migne, Patrologia Latina (221 vols, 1844-65)",
    "group": "fathers",
    "priority": 3,
@@ -1194,6 +1258,7 @@
   },
   {
    "id": "csel_series",
+   "revision": 1,
    "title": "Corpus Scriptorum Ecclesiasticorum Latinorum (Vienna, volumes to 1929)",
    "group": "fathers",
    "priority": 3,
@@ -1218,6 +1283,7 @@
   },
   {
    "id": "gcs_series",
+   "revision": 1,
    "title": "Die griechischen christlichen Schriftsteller (Berlin, volumes to 1929)",
    "group": "fathers",
    "priority": 3,
@@ -1238,6 +1304,7 @@
   },
   {
    "id": "maurist_augustine",
+   "revision": 1,
    "title": "Augustine, Maurist edition of the Opera (Paris 1679-1700)",
    "group": "fathers",
    "priority": 2,
@@ -1256,6 +1323,7 @@
   },
   {
    "id": "erasmus_fathers_editions",
+   "revision": 1,
    "title": "Erasmus' Froben edition of Augustine's works (Basel 1528-29)",
    "group": "fathers",
    "priority": 3,
@@ -1274,6 +1342,7 @@
   },
   {
    "id": "fathers_manuscripts",
+   "revision": 1,
    "title": "Early manuscripts of the fathers' works (Augustine, Jerome, Gregory, Athanasius...)",
    "group": "fathers",
    "priority": 3,
@@ -1290,6 +1359,7 @@
   },
   {
    "id": "creeds_councils_oldest_mss",
+   "revision": 1,
    "title": "Oldest manuscripts of the Nicene Creed and the Chalcedon Definition (conciliar collections)",
    "group": "fathers",
    "priority": 2,
@@ -1306,6 +1376,7 @@
   },
   {
    "id": "reformation_confessions_first_prints",
+   "revision": 1,
    "title": "First prints of the Augsburg Confession (1531), Heidelberg Catechism (1563) and Canons of Dort (1619-20)",
    "group": "theologians",
    "priority": 2,
@@ -1328,6 +1399,7 @@
   },
   {
    "id": "aquinas_leonine",
+   "revision": 1,
    "title": "Thomas Aquinas, Leonine edition (Rome, volumes 1882-1930)",
    "group": "theologians",
    "priority": 3,
@@ -1346,6 +1418,7 @@
   },
   {
    "id": "luther_weimar",
+   "revision": 1,
    "title": "Luther, Weimar Ausgabe (volumes 1883-1929)",
    "group": "theologians",
    "priority": 3,
@@ -1364,6 +1437,7 @@
   },
   {
    "id": "luther_95_theses_prints",
+   "revision": 1,
    "title": "Luther's 95 Theses and 1520 treatises: original prints",
    "group": "theologians",
    "priority": 2,
@@ -1382,6 +1456,7 @@
   },
   {
    "id": "calvin_opera",
+   "revision": 1,
    "title": "Calvin, Ioannis Calvini Opera quae supersunt omnia (Corpus Reformatorum, 1863-1900)",
    "group": "theologians",
    "priority": 3,
@@ -1400,6 +1475,7 @@
   },
   {
    "id": "calvin_institutes_editions",
+   "revision": 1,
    "title": "Calvin, Institutio Christianae Religionis: 1536, 1539 and 1559 editions",
    "group": "theologians",
    "priority": 2,
@@ -1418,6 +1494,7 @@
   },
   {
    "id": "anselm_bernard_bonaventure",
+   "revision": 1,
    "title": "Anselm, Bernard and Bonaventure: standard Opera (Gerberon 1675, Mabillon 1690, Quaracchi 1882-1902)",
    "group": "theologians",
    "priority": 4,
@@ -1436,6 +1513,7 @@
   },
   {
    "id": "wesley_works_jackson",
+   "revision": 1,
    "title": "John Wesley, Works (Jackson edition, 1829-31 / 1872)",
    "group": "theologians",
    "priority": 4,
@@ -1454,6 +1532,7 @@
   },
   {
    "id": "edwards_works_19c",
+   "revision": 1,
    "title": "Jonathan Edwards, Works (Worcester 1808-09; Dwight 1829-30)",
    "group": "theologians",
    "priority": 4,

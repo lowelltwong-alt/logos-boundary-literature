@@ -27,6 +27,18 @@ import urllib.error
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+
+# Use the operating system's certificate store where possible (some library servers send
+# incomplete chains that Windows can complete but Python's bundled store cannot).
+try:
+    import truststore
+except ImportError:
+    try:
+        from pip._vendor import truststore
+    except ImportError:
+        truststore = None
+if truststore:
+    truststore.inject_into_ssl()
 UA = "Mozilla/5.0 (compatible; logos-personal-archive-crawler/1.1; personal non-commercial study; one request at a time)"
 DOWNLOAD_CLASSES = {"open": "10_open", "personal_use": "20_restricted"}
 IA_KEEP_FORMATS = {
@@ -186,43 +198,53 @@ def resolve_ia_search(fetch, item_state):
     return ids
 
 
-def plan_iiif(manifest_url, idx):
+def _pick_body(body):
+    """Return the image resource to fetch; for a Choice (e.g. visible / raking light) take the first."""
+    if isinstance(body, list):
+        body = body[0] if body else {}
+    if not isinstance(body, dict):
+        return {}
+    if body.get("type") in ("Choice", "oa:Choice") or body.get("@type") == "oa:Choice":
+        opts = body.get("items") or ([body["default"]] if body.get("default") else []) + (body.get("item") or [])
+        body = opts[0] if opts else {}
+    return body
+
+
+def _image_url(res, v3):
+    svc = res.get("service", [])
+    svc = svc[0] if isinstance(svc, list) and svc else svc
+    sid = isinstance(svc, dict) and (svc.get("id") or svc.get("@id"))
+    if sid:
+        return sid.rstrip("/") + ("/full/max/0/default.jpg" if v3 and "ImageService2" not in str(svc.get("type", "")) else "/full/full/0/default.jpg")
+    return res.get("id") or res.get("@id")
+
+
+def plan_iiif(manifest_url, idx, item_state=None):
     man = get_json(manifest_url)
-    files = []
+    files, missing = [], 0
     label = f"m{idx:02d}"
-    canvases = []
     if "sequences" in man:  # IIIF v2
-        for seq in man.get("sequences", [])[:1]:
-            canvases = seq.get("canvases", [])
+        canvases = (man.get("sequences") or [{}])[0].get("canvases", [])
         for i, c in enumerate(canvases, 1):
-            for img in c.get("images", [])[:1]:
-                res = img.get("resource", {})
-                svc = res.get("service", {})
-                svc = svc[0] if isinstance(svc, list) and svc else svc
-                if isinstance(svc, dict) and svc.get("@id"):
-                    url = svc["@id"].rstrip("/") + "/full/full/0/default.jpg"
-                else:
-                    url = res.get("@id")
-                if url:
-                    files.append({"rel": f"{label}/{i:04d}.jpg", "url": url})
+            imgs = c.get("images", [])
+            url = _image_url(_pick_body(imgs[0].get("resource", {})), False) if imgs else None
+            if url:
+                files.append({"rel": f"{label}/{i:04d}.jpg", "url": url})
+            else:
+                missing += 1
     else:  # IIIF v3
         for i, c in enumerate(man.get("items", []), 1):
             try:
-                body = c["items"][0]["items"][0]["body"]
-            except (KeyError, IndexError):
-                continue
-            body = body[0] if isinstance(body, list) else body
-            svc = body.get("service", [])
-            svc = svc[0] if isinstance(svc, list) and svc else svc
-            sid = isinstance(svc, dict) and (svc.get("id") or svc.get("@id"))
-            if sid:
-                level = str(svc.get("type", "")) + str(svc.get("profile", ""))
-                size = "max" if ("ImageService3" in level or "level" in level and "/2/" not in level) else "full"
-                url = sid.rstrip("/") + f"/full/{size}/0/default.jpg"
-            else:
-                url = body.get("id")
+                body = _pick_body(c["items"][0]["items"][0]["body"])
+            except (KeyError, IndexError, TypeError):
+                body = {}
+            url = _image_url(body, True) if body else None
             if url:
                 files.append({"rel": f"{label}/{i:04d}.jpg", "url": url})
+            else:
+                missing += 1
+    if missing and item_state is not None:
+        item_state.setdefault("plan_errors", {})[manifest_url] = f"{missing} canvases had no usable image"
     return files, man
 
 
@@ -246,7 +268,7 @@ def build_plan(item, item_state, dest_dir):
             extra.update(info)
     elif kind == "iiif":
         for i, m in enumerate(fetch["manifests"], 1):
-            f, man = plan_iiif(m, i)
+            f, man = plan_iiif(m, i, item_state)
             files += f
             dest_dir.mkdir(parents=True, exist_ok=True)
             (dest_dir / f"m{i:02d}_manifest.json").write_text(json.dumps(man, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -332,6 +354,8 @@ def order_items(catalog, state):
         if it["rights_class"] not in DOWNLOAD_CLASSES or it["fetch"]["kind"] == "lookup":
             continue
         st = state["items"].setdefault(it["id"], {"status": "pending"})
+        if it.get("revision", 1) > st.get("revision", 1):  # catalog fixed this item: re-plan it
+            st.update({"status": "pending", "attempts": 0, "revision": it["revision"]})
         if st["status"] == "complete" and it["fetch"]["kind"] != "ia_search":
             continue
         if st["status"] == "complete":  # series: recheck monthly for new volumes

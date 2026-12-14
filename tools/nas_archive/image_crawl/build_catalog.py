@@ -1,8 +1,8 @@
 # Source for catalog.json (T816). Edit here, then run: python build_catalog.py
 import json
 I=[]
-def add(id,title,group,prio,rc,fetch,holder="",why="",terms_url="",terms_note="",sub=None):
-    I.append(dict(id=id,title=title,group=group,priority=prio,rights_class=rc,holder=holder,why=why,
+def add(id,title,group,prio,rc,fetch,holder="",why="",terms_url="",terms_note="",sub=None,revision=1):
+    I.append(dict(id=id,revision=revision,title=title,group=group,priority=prio,rights_class=rc,holder=holder,why=why,
       terms_url=terms_url,terms_note=terms_note,nas_subdir=sub or f"manuscript_images/{group}",fetch=fetch))
 ia=lambda *ids: {"kind":"ia","identifiers":list(ids)}
 def ias(q,n=50,exclude=()): return {"kind":"ia_search","query":q,"max_items":n,"exclude":list(exclude)}
@@ -19,7 +19,7 @@ add("sinaiticus_lake_ot_1922","Codex Sinaiticus, Old Testament: Lake photographi
 add("sinaiticus_bl_iiif","Codex Sinaiticus, British Library leaves (Add MS 43725): colour IIIF images","greek_bible",1,"open",
     {"kind":"iiif","manifests":["https://bl.digirati.io/iiif/ark:/81055/man_10000052.0x000001","https://bl.digirati.io/iiif/ark:/81055/man_10000055.0x000001"]},
     "British Library","Modern colour photos of the 347 London leaves (most of the codex), back online after the 2023 cyber-attack.",
-    "https://bl.digirati.io/iiif/ark:/81055/man_10000055.0x000001","BL manifest: 'Usage terms: Public Domain in most countries other than the UK.' NT manifest verified by the NAS thread.")
+    "https://bl.digirati.io/iiif/ark:/81055/man_10000055.0x000001","BL manifest: 'Usage terms: Public Domain in most countries other than the UK.' Pages offer visible and raking light; the crawler takes visible light.",revision=2)
 add("sinaiticus_tischendorf_1862","Codex Sinaiticus Petropolitanus: Tischendorf facsimile edition (1862)","greek_bible",2,"open",
     LK("archive.org india.history.resource.100453/100455 are metadata-only; find a scanned copy (HathiTrust, Google Books, BSB)"),"Tischendorf, St Petersburg",
     "The first edition, made by the codex's discoverer.",IAT,PDF)
@@ -69,7 +69,7 @@ add("chester_beatty_kenyon_1933","Kenyon, The Chester Beatty Biblical Papyri, pl
 add("michigan_p46","Papyrus 46, Michigan leaves (Pauline letters)","greek_bible",1,"personal_use",LK("University of Michigan Papyrology Collection / APIS inv. 6238"),
     "University of Michigan Library","30 leaves of the oldest Pauline corpus.","https://www.lib.umich.edu/collections/collecting-areas/special-collections-and-archives/papyrology-collection",
     "Rights recorded by the papyrus thread; site blocked automated download. Needs a manifest lookup.")
-add("ephraemi_gallica","Codex Ephraemi Rescriptus (BnF Grec 9): Gallica images","greek_bible",1,"personal_use",{"kind":"iiif","manifests":["https://gallica.bnf.fr/iiif/ark:/12148/btv1b8470433r/manifest.json"]},
+add("ephraemi_gallica","Codex Ephraemi Rescriptus (BnF Grec 9): Gallica images","greek_bible",1,"personal_use",{"kind":"lookup","note":"Gallica answers 403 to the crawler from home too; do not work around it. Save the Gallica PDF by hand or find another route.","manifest":"https://gallica.bnf.fr/iiif/ark:/12148/btv1b8470433r/manifest.json"},
     "Bibliotheque nationale de France","5th-c. palimpsest Greek Bible.","https://gallica.bnf.fr/edit/und/conditions-dutilisation-des-contenus-de-gallica",
     "Gallica: non-commercial reuse is free.")
 add("claromontanus_gallica","Codex Claromontanus (BnF Grec 107): Gallica images","greek_bible",2,"personal_use",LK("find Gallica ark for Grec 107"),
@@ -138,8 +138,8 @@ add("codex_argenteus_1927","Codex Argenteus (Gothic Gospels): Uppsala phototypic
 add("codex_argenteus_uppsala","Codex Argenteus: Uppsala digital images","versions",3,"open",LK("Alvin portal record for Codex Argenteus"),
     "Uppsala University Library","Modern multispectral images.","https://www.alvin-portal.org/","Uppsala publishes most Alvin images as public domain; confirm per record.")
 add("codex_amiatinus","Codex Amiatinus (oldest complete Latin Vulgate): Library of Congress / World Digital Library copy","versions",1,"open",
-    {"kind":"iiif","manifests":["https://www.loc.gov/item/2021668243/manifest.json"]},"Biblioteca Medicea Laurenziana, Amiatino 1",
-    "c. 700, the best Vulgate witness.","https://www.loc.gov/item/2021668243/","LoC: 'unaware of any copyright or other restrictions ... free to use and reuse.'")
+    ia("codex-amiatinua"),"Biblioteca Medicea Laurenziana, Amiatino 1",
+    "c. 700, the best Vulgate witness.","https://www.loc.gov/item/2021668243/","LoC/WDL: 'unaware of any copyright or other restrictions ... free to use and reuse.' loc.gov blocks automated clients (Cloudflare), so this uses the archive.org copy (3.1 GB PDF, marked public domain).")
 add("codex_gigas","Codex Gigas (Stockholm, KB A 148)","versions",3,"open",{"kind":"iiif","manifests":["https://www.manuscripta.se/iiif/100500/manifest.json"]},
     "National Library of Sweden","Largest medieval Latin Bible, with Old Latin Acts and Revelation.","https://manuscripta.se/ms/100500","Images CC BY 4.0.")
 add("book_of_kells","Book of Kells","versions",3,"personal_use",LK("Trinity College Dublin Digital Collections MS 58"),"Trinity College Dublin",
