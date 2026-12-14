@@ -198,8 +198,16 @@ add("maurist_augustine","Augustine, Maurist edition of the Opera (Paris 1679-170
 add("erasmus_fathers_editions","Erasmus' Froben edition of Augustine's works (Basel 1528-29)","fathers",3,"open",
     ias('title:(augustini) AND (title:operum OR title:tomus) AND date:[1528 TO 1530]',20),"Froben, Basel","Renaissance editions that shaped the Reformation's reading of the fathers.",IAT,"Public domain.","historic_scans/"+PS)
 add("fathers_manuscripts","Early manuscripts of the fathers' works (Augustine, Jerome, Gregory, Athanasius...)","fathers",3,"personal_use",
-    LK("Weekly research pass: find oldest MSS on Gallica, e-codices, Cambridge, BSB with open/NC terms and add IIIF entries"),
+    LK("Weekly research pass: find the oldest MSS of Augustine, Jerome and Gregory the Great on e-codices, Gallica, the British Library and MDZ (BSB) with open/NC terms, and add IIIF entries"),
     "Various","Photos of the oldest copies of the fathers' writings.","","Per-library terms; added one by one.")
+add("creeds_councils_oldest_mss","Oldest manuscripts of the Nicene Creed and the Chalcedon Definition (conciliar collections)","fathers",2,"personal_use",
+    LK("Find the oldest Greek and Latin conciliar collections holding the Nicene Creed and the Chalcedonian Definition on DigiVatLib (permission), Gallica and MDZ (BSB) and add IIIF entries per shelfmark"),
+    "Vatican Library, BnF, Bayerische Staatsbibliothek","The earliest written witnesses to the creeds' wording.","",
+    "Gallica: non-commercial reuse free; BSB: mostly NoC-NC; Vatican: permission needed. Requested by the trustworthiness-archive thread (2026-12-14).")
+add("reformation_confessions_first_prints","First prints of the Augsburg Confession (1531), Heidelberg Catechism (1563) and Canons of Dort (1619-20)","theologians",2,"open",
+    ia("bub_gb_AP47AAAAcAAJ","11290353bsb","11301719bsb","ned-kbn-all-00001448-001","ned-kbn-all-00001297-001"),
+    "BSB, KB (National Library of the Netherlands), Google Books","Confessional texts of the Lutheran and Reformed churches in their first printings.",IAT,
+    "Public domain (16th-17th c.). Augsburg: 1531 German editio princeps; Dort: 1619 Dutch 'Oordeel' and the 1620 Latin Acta with the Canons.","historic_scans/theologian_scans")
 TS="theologian_scans"
 add("aquinas_leonine","Thomas Aquinas, Leonine edition (Rome, volumes 1882-1930)","theologians",3,"open",
     ias('title:("iussu impensaque leonis xiii") AND date:[1882 TO 1930]',30),"Leonine Commission","Critical edition of Aquinas, incl. the Summa Theologiae.",IAT,PDF,"historic_scans/"+TS)
