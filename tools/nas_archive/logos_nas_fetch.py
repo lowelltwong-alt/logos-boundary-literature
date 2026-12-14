@@ -92,7 +92,7 @@ def fetch_hf(spec, target, dry):
 
 FETCHERS = {"git": fetch_git, "http": fetch_http, "ia": fetch_ia, "hf": fetch_hf}
 
-def write_catalogues(items, dest, dry):
+def write_catalogues(items, dest, dry, tag=""):
     links = [i for i in items if i["licence_class"] == "link_only"]
     manual = [i for i in items if i["fetch"]["kind"] == "manual"]
     if dry:
@@ -100,11 +100,11 @@ def write_catalogues(items, dest, dry):
         return
     (dest / "30_links").mkdir(parents=True, exist_ok=True)
     (dest / "_manifest").mkdir(parents=True, exist_ok=True)
-    with open(dest / "30_links" / "links.md", "w", encoding="utf-8") as f:
+    with open(dest / "30_links" / f"links{tag}.md", "w", encoding="utf-8") as f:
         f.write("# Link-only sources (copyrighted or paid; do not mirror)\n\n")
         for i in links:
             f.write(f"- **{i['name']}** ({i['importance']}): {i['landing_url']}. {i['notes']}\n")
-    with open(dest / "_manifest" / "manual_todo.md", "w", encoding="utf-8") as f:
+    with open(dest / "_manifest" / f"manual_todo{tag}.md", "w", encoding="utf-8") as f:
         f.write("# Items to fetch by hand (no stable direct download)\n\n")
         for i in manual:
             where = i.get("nas_path") or "-"
@@ -167,7 +167,9 @@ def main():
                 target.mkdir(parents=True, exist_ok=True)
                 with open(target / "_source.json", "w", encoding="utf-8") as f:
                     json.dump({**rec, "name": it["name"], "attribution_notes": it["notes"]}, f, indent=1, ensure_ascii=False)
-    write_catalogues(items, dest, a.dry_run)
+    stem = Path(a.manifest).stem
+    tag = "" if stem == "logos_nas_archive_manifest" else f"_{stem}"
+    write_catalogues(items, dest, a.dry_run, tag)
     print(f"\nDone: {counts}")
 
 if __name__ == "__main__":

@@ -3409,11 +3409,10 @@
    "size_bytes_estimate": 10000000,
    "landing_url": "https://ccel.org/ccel/schaff/anf08",
    "fetch": {
-    "kind": "http",
-    "url": "https://ccel.org/ccel/schaff/anf08/cache/anf08.pdf"
+    "kind": "covered_by_other_entry"
    },
    "nas_path": "01_public_domain_translations/ANF",
-   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes. Already on the NAS from the fathers/theologians job (all 38 ANF/NPNF volumes, 20_restricted/ccel/schaff, CCEL personal-use files). Not refetched.",
    "graph": {
     "node_class": "TextCollection",
     "evidence_role": "exegesis",
@@ -3435,11 +3434,10 @@
    "size_bytes_estimate": 10000000,
    "landing_url": "https://ccel.org/ccel/schaff/anf09",
    "fetch": {
-    "kind": "http",
-    "url": "https://ccel.org/ccel/schaff/anf09/cache/anf09.pdf"
+    "kind": "covered_by_other_entry"
    },
    "nas_path": "01_public_domain_translations/ANF",
-   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes. Already on the NAS from the fathers/theologians job (all 38 ANF/NPNF volumes, 20_restricted/ccel/schaff, CCEL personal-use files). Not refetched.",
    "graph": {
     "node_class": "TextCollection",
     "evidence_role": "exegesis",
@@ -3461,11 +3459,10 @@
    "size_bytes_estimate": 10000000,
    "landing_url": "https://ccel.org/ccel/schaff/anf10",
    "fetch": {
-    "kind": "http",
-    "url": "https://ccel.org/ccel/schaff/anf10/cache/anf10.pdf"
+    "kind": "covered_by_other_entry"
    },
    "nas_path": "01_public_domain_translations/ANF",
-   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes. Already on the NAS from the fathers/theologians job (all 38 ANF/NPNF volumes, 20_restricted/ccel/schaff, CCEL personal-use files). Not refetched.",
    "graph": {
     "node_class": "TextCollection",
     "evidence_role": "exegesis",
@@ -3487,11 +3484,10 @@
    "size_bytes_estimate": 10000000,
    "landing_url": "https://ccel.org/ccel/schaff/npnf104",
    "fetch": {
-    "kind": "http",
-    "url": "https://ccel.org/ccel/schaff/npnf104/cache/npnf104.pdf"
+    "kind": "covered_by_other_entry"
    },
    "nas_path": "01_public_domain_translations/NPNF1",
-   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes. Already on the NAS from the fathers/theologians job (all 38 ANF/NPNF volumes, 20_restricted/ccel/schaff, CCEL personal-use files). Not refetched.",
    "graph": {
     "node_class": "TextCollection",
     "evidence_role": "exegesis",
@@ -3513,11 +3509,10 @@
    "size_bytes_estimate": 10000000,
    "landing_url": "https://ccel.org/ccel/schaff/npnf106",
    "fetch": {
-    "kind": "http",
-    "url": "https://ccel.org/ccel/schaff/npnf106/cache/npnf106.pdf"
+    "kind": "covered_by_other_entry"
    },
    "nas_path": "01_public_domain_translations/NPNF1",
-   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes. Already on the NAS from the fathers/theologians job (all 38 ANF/NPNF volumes, 20_restricted/ccel/schaff, CCEL personal-use files). Not refetched.",
    "graph": {
     "node_class": "TextCollection",
     "evidence_role": "exegesis",
@@ -3539,11 +3534,10 @@
    "size_bytes_estimate": 10000000,
    "landing_url": "https://ccel.org/ccel/schaff/npnf107",
    "fetch": {
-    "kind": "http",
-    "url": "https://ccel.org/ccel/schaff/npnf107/cache/npnf107.pdf"
+    "kind": "covered_by_other_entry"
    },
    "nas_path": "01_public_domain_translations/NPNF1",
-   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes. Already on the NAS from the fathers/theologians job (all 38 ANF/NPNF volumes, 20_restricted/ccel/schaff, CCEL personal-use files). Not refetched.",
    "graph": {
     "node_class": "TextCollection",
     "evidence_role": "exegesis",
@@ -3565,11 +3559,10 @@
    "size_bytes_estimate": 10000000,
    "landing_url": "https://ccel.org/ccel/schaff/npnf108",
    "fetch": {
-    "kind": "http",
-    "url": "https://ccel.org/ccel/schaff/npnf108/cache/npnf108.pdf"
+    "kind": "covered_by_other_entry"
    },
    "nas_path": "01_public_domain_translations/NPNF1",
-   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes. Already on the NAS from the fathers/theologians job (all 38 ANF/NPNF volumes, 20_restricted/ccel/schaff, CCEL personal-use files). Not refetched.",
    "graph": {
     "node_class": "TextCollection",
     "evidence_role": "exegesis",
@@ -3591,11 +3584,10 @@
    "size_bytes_estimate": 10000000,
    "landing_url": "https://ccel.org/ccel/schaff/npnf109",
    "fetch": {
-    "kind": "http",
-    "url": "https://ccel.org/ccel/schaff/npnf109/cache/npnf109.pdf"
+    "kind": "covered_by_other_entry"
    },
    "nas_path": "01_public_domain_translations/NPNF1",
-   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes. Already on the NAS from the fathers/theologians job (all 38 ANF/NPNF volumes, 20_restricted/ccel/schaff, CCEL personal-use files). Not refetched.",
    "graph": {
     "node_class": "TextCollection",
     "evidence_role": "exegesis",
@@ -3617,11 +3609,10 @@
    "size_bytes_estimate": 10000000,
    "landing_url": "https://ccel.org/ccel/schaff/npnf110",
    "fetch": {
-    "kind": "http",
-    "url": "https://ccel.org/ccel/schaff/npnf110/cache/npnf110.pdf"
+    "kind": "covered_by_other_entry"
    },
    "nas_path": "01_public_domain_translations/NPNF1",
-   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes. Already on the NAS from the fathers/theologians job (all 38 ANF/NPNF volumes, 20_restricted/ccel/schaff, CCEL personal-use files). Not refetched.",
    "graph": {
     "node_class": "TextCollection",
     "evidence_role": "exegesis",
@@ -3643,11 +3634,10 @@
    "size_bytes_estimate": 10000000,
    "landing_url": "https://ccel.org/ccel/schaff/npnf111",
    "fetch": {
-    "kind": "http",
-    "url": "https://ccel.org/ccel/schaff/npnf111/cache/npnf111.pdf"
+    "kind": "covered_by_other_entry"
    },
    "nas_path": "01_public_domain_translations/NPNF1",
-   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes. Already on the NAS from the fathers/theologians job (all 38 ANF/NPNF volumes, 20_restricted/ccel/schaff, CCEL personal-use files). Not refetched.",
    "graph": {
     "node_class": "TextCollection",
     "evidence_role": "exegesis",
@@ -3669,11 +3659,10 @@
    "size_bytes_estimate": 10000000,
    "landing_url": "https://ccel.org/ccel/schaff/npnf112",
    "fetch": {
-    "kind": "http",
-    "url": "https://ccel.org/ccel/schaff/npnf112/cache/npnf112.pdf"
+    "kind": "covered_by_other_entry"
    },
    "nas_path": "01_public_domain_translations/NPNF1",
-   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes. Already on the NAS from the fathers/theologians job (all 38 ANF/NPNF volumes, 20_restricted/ccel/schaff, CCEL personal-use files). Not refetched.",
    "graph": {
     "node_class": "TextCollection",
     "evidence_role": "exegesis",
@@ -3695,11 +3684,10 @@
    "size_bytes_estimate": 10000000,
    "landing_url": "https://ccel.org/ccel/schaff/npnf113",
    "fetch": {
-    "kind": "http",
-    "url": "https://ccel.org/ccel/schaff/npnf113/cache/npnf113.pdf"
+    "kind": "covered_by_other_entry"
    },
    "nas_path": "01_public_domain_translations/NPNF1",
-   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes. Already on the NAS from the fathers/theologians job (all 38 ANF/NPNF volumes, 20_restricted/ccel/schaff, CCEL personal-use files). Not refetched.",
    "graph": {
     "node_class": "TextCollection",
     "evidence_role": "exegesis",
@@ -3721,11 +3709,10 @@
    "size_bytes_estimate": 10000000,
    "landing_url": "https://ccel.org/ccel/schaff/npnf114",
    "fetch": {
-    "kind": "http",
-    "url": "https://ccel.org/ccel/schaff/npnf114/cache/npnf114.pdf"
+    "kind": "covered_by_other_entry"
    },
    "nas_path": "01_public_domain_translations/NPNF1",
-   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes. Already on the NAS from the fathers/theologians job (all 38 ANF/NPNF volumes, 20_restricted/ccel/schaff, CCEL personal-use files). Not refetched.",
    "graph": {
     "node_class": "TextCollection",
     "evidence_role": "exegesis",
@@ -3747,11 +3734,10 @@
    "size_bytes_estimate": 10000000,
    "landing_url": "https://ccel.org/ccel/schaff/npnf210",
    "fetch": {
-    "kind": "http",
-    "url": "https://ccel.org/ccel/schaff/npnf210/cache/npnf210.pdf"
+    "kind": "covered_by_other_entry"
    },
    "nas_path": "01_public_domain_translations/NPNF2",
-   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes. Already on the NAS from the fathers/theologians job (all 38 ANF/NPNF volumes, 20_restricted/ccel/schaff, CCEL personal-use files). Not refetched.",
    "graph": {
     "node_class": "TextCollection",
     "evidence_role": "exegesis",
@@ -3773,11 +3759,10 @@
    "size_bytes_estimate": 10000000,
    "landing_url": "https://ccel.org/ccel/schaff/npnf213",
    "fetch": {
-    "kind": "http",
-    "url": "https://ccel.org/ccel/schaff/npnf213/cache/npnf213.pdf"
+    "kind": "covered_by_other_entry"
    },
    "nas_path": "01_public_domain_translations/NPNF2",
-   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes.",
+   "notes": "Same folder and source as the church fathers list (church-fathers/nas_manifest.tsv), which has the other 23 volumes. Already on the NAS from the fathers/theologians job (all 38 ANF/NPNF volumes, 20_restricted/ccel/schaff, CCEL personal-use files). Not refetched.",
    "graph": {
     "node_class": "TextCollection",
     "evidence_role": "exegesis",
