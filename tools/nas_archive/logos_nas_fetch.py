@@ -67,7 +67,7 @@ def fetch_http(spec, target, dry):
     os.replace(tmp, out)
     return 0, {"file": name, "bytes": out.stat().st_size, "sha256": sha256(out)}
 
-def fetch_ia(spec, target, dry):
+def fetch_ia(spec, target, dry, item=None):
     if not shutil.which("ia") and not dry:
         print("  skipped: install the Internet Archive CLI (pip install internetarchive)")
         return 2, {}
@@ -77,7 +77,43 @@ def fetch_ia(spec, target, dry):
     for ident in spec["identifiers"]:
         rc, _ = run(["ia", "download", ident, f"--glob={spec.get('glob', '*')}", "--destdir", str(target)], dry)
         rc_all = rc_all or rc
-    return rc_all, {"identifiers": spec["identifiers"]}
+    extra = {"identifiers": spec["identifiers"]}
+    if dry:
+        return rc_all, extra
+    # Record a checksum for every downloaded file and compare with the custody block.
+    expected = {}
+    for scan in ((item or {}).get("custody") or {}).get("scans", []) or []:
+        for ef in scan.get("expected_files", []) or []:
+            expected[(scan.get("archive_org_identifier"), ef.get("name"))] = ef
+    files, mismatches = [], []
+    for ident in spec["identifiers"]:
+        d = target / ident
+        if not d.is_dir():
+            continue
+        for f in sorted(d.iterdir()):
+            if not f.is_file():
+                continue
+            md5 = hashlib.md5()
+            with open(f, "rb") as fh:
+                for chunk in iter(lambda: fh.read(1 << 20), b""):
+                    md5.update(chunk)
+            rec = {"identifier": ident, "file": f.name, "bytes": f.stat().st_size,
+                   "md5": md5.hexdigest(), "sha256": sha256(f)}
+            ef = expected.get((ident, f.name))
+            if ef:
+                ok = (ef.get("md5") in (None, rec["md5"])) and (str(ef.get("size") or rec["bytes"]) == str(rec["bytes"]))
+                rec["matches_custody"] = ok
+                if not ok:
+                    mismatches.append(rec)
+                    print(f"   CUSTODY MISMATCH {ident}/{f.name}: expected md5 {ef.get('md5')} size {ef.get('size')}, got {rec['md5']} {rec['bytes']}")
+            files.append(rec)
+    for (ident, name), ef in expected.items():
+        if ident in spec["identifiers"] and not any(r["identifier"] == ident and r["file"] == name for r in files):
+            print(f"   expected file not downloaded: {ident}/{name}")
+    extra.update({"files": files, "custody_mismatches": len(mismatches)})
+    if mismatches:
+        rc_all = rc_all or 3
+    return rc_all, extra
 
 def fetch_hf(spec, target, dry):
     exe = shutil.which("hf") or shutil.which("huggingface-cli")
@@ -152,7 +188,10 @@ def main():
         target = dest / Path(it["nas_path"])
         print(f"+ {it['id']} [{it['tier']}, {it['licence']}] -> {target}")
         try:
-            rc, extra = FETCHERS[kind](spec, target, a.dry_run)
+            if kind == "ia":
+                rc, extra = fetch_ia(spec, target, a.dry_run, it)
+            else:
+                rc, extra = FETCHERS[kind](spec, target, a.dry_run)
         except Exception as e:  # keep going on network errors
             print("   error:", e); rc, extra = 1, {"error": str(e)}
         status = "dry_run" if a.dry_run else ("ok" if rc == 0 else "failed")
@@ -166,7 +205,8 @@ def main():
             if rc == 0:
                 target.mkdir(parents=True, exist_ok=True)
                 with open(target / "_source.json", "w", encoding="utf-8") as f:
-                    json.dump({**rec, "name": it["name"], "attribution_notes": it["notes"]}, f, indent=1, ensure_ascii=False)
+                    json.dump({**rec, "name": it["name"], "attribution_notes": it["notes"],
+                               "custody": it.get("custody"), "graph": it.get("graph")}, f, indent=1, ensure_ascii=False)
     stem = Path(a.manifest).stem
     tag = "" if stem == "logos_nas_archive_manifest" else f"_{stem}"
     write_catalogues(items, dest, a.dry_run, tag)
