@@ -643,9 +643,10 @@
    "terms_note": "Gallica: non-commercial reuse is free.",
    "nas_subdir": "manuscript_images/greek_bible",
    "fetch": {
-    "kind": "lookup",
-    "note": "Gallica answers 403 to the crawler from home too; do not work around it. Save the Gallica PDF by hand or find another route.",
-    "manifest": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b8470433r/manifest.json"
+    "kind": "manual",
+    "host": "Gallica (Bibliotheque nationale de France)",
+    "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b8470433r",
+    "note": "Gallica refuses automated clients; the owner downloads the PDF by hand into 20_restricted/manuscript_images/manual and it is filed here."
    },
    "tags": [
     "group:greek_bible",

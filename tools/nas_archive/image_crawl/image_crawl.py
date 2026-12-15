@@ -367,7 +367,7 @@ def order_items(catalog, state):
     rank = {"partial": 0, "failed": 1, "pending": 2, "complete": 3}
     work = []
     for it in catalog["items"]:
-        if it["rights_class"] not in DOWNLOAD_CLASSES or it["fetch"]["kind"] == "lookup":
+        if it["rights_class"] not in DOWNLOAD_CLASSES or it["fetch"]["kind"] in ("lookup", "manual"):
             continue
         st = state["items"].setdefault(it["id"], {"status": "pending"})
         if it.get("revision", 1) > st.get("revision", 1):  # catalog fixed this item: re-plan it
@@ -394,6 +394,21 @@ HOSTS = {"archive.org": "Internet Archive (archive.org)", "cudl.lib.cam.ac.uk": 
 def custody_block(item, extra, d, done, complete):
     """SourceCopy record (custody pack): citation, where our copy came from, when, licence, checksums."""
     fetch = item["fetch"]
+    if fetch["kind"] == "manual":
+        times = sorted(v["at"] for v in done.values()) if done else []
+        return {"class": "SourceCopy",
+                "citation": f"{item['title']}. Held by {item.get('holder')}. Digital copy from {fetch.get('host')}.",
+                "copy_status": "held" if complete else "planned", "source_url": fetch.get("source_url"),
+                "hosted_by": fetch.get("host"), "publisher": item.get("holder"), "nas_path": str(d),
+                "rights_class": item["rights_class"], "license": item.get("terms_note"), "license_url": item.get("terms_url"),
+                "license_verified": False, "attribution": item.get("holder"),
+                "commercial_use_allowed": False if item["rights_class"] == "personal_use" else None,
+                "use": "Personal, non-commercial study only.", "downloaded_at": times[-1] if times else None,
+                "fetched_by": "Downloaded by hand by the owner with the site's own Download button", "fetch_kind": "manual",
+                "catalogued_by": "Claude for the project owner",
+                "files": {k: {"bytes": v["bytes"], "sha256": v.get("sha256"), "md5": v.get("md5"), "original_name": v.get("original_name")}
+                          for k, v in sorted(done.items())},
+                "custody_events": [{"custody_event_type": "downloaded", "at": times[-1], "by": "owner, by hand"}] if times else []}
     first_url = (fetch.get("manifests") or fetch.get("index_urls") or [fetch.get("index_url") or fetch.get("template") or ""])[0]
     if fetch["kind"] in ("ia", "ia_search"):
         first_url = "https://archive.org/details/" + (next(iter(extra), "") if extra else "")
@@ -541,6 +556,8 @@ def write_status(catalog, state, dest, copy_to):
             status = "link_only"
         elif it["fetch"]["kind"] == "lookup":
             status = "needs_lookup"
+        elif it["fetch"]["kind"] == "manual":
+            status = st.get("status") if st.get("status") == "complete" else "awaiting_manual_download"
         else:
             status = st.get("status", "pending")
         counts[status] = counts.get(status, 0) + 1

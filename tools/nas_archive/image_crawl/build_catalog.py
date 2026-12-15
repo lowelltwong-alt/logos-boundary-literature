@@ -69,7 +69,7 @@ add("chester_beatty_kenyon_1933","Kenyon, The Chester Beatty Biblical Papyri, pl
 add("michigan_p46","Papyrus 46, Michigan leaves (Pauline letters)","greek_bible",1,"personal_use",LK("University of Michigan Papyrology Collection / APIS inv. 6238"),
     "University of Michigan Library","30 leaves of the oldest Pauline corpus.","https://www.lib.umich.edu/collections/collecting-areas/special-collections-and-archives/papyrology-collection",
     "Rights recorded by the papyrus thread; site blocked automated download. Needs a manifest lookup.")
-add("ephraemi_gallica","Codex Ephraemi Rescriptus (BnF Grec 9): Gallica images","greek_bible",1,"personal_use",{"kind":"lookup","note":"Gallica answers 403 to the crawler from home too; do not work around it. Save the Gallica PDF by hand or find another route.","manifest":"https://gallica.bnf.fr/iiif/ark:/12148/btv1b8470433r/manifest.json"},
+add("ephraemi_gallica","Codex Ephraemi Rescriptus (BnF Grec 9): Gallica images","greek_bible",1,"personal_use",{"kind":"manual","host":"Gallica (Bibliotheque nationale de France)","source_url":"https://gallica.bnf.fr/ark:/12148/btv1b8470433r","note":"Gallica refuses automated clients; the owner downloads the PDF by hand into 20_restricted/manuscript_images/manual and it is filed here."},
     "Bibliotheque nationale de France","5th-c. palimpsest Greek Bible.","https://gallica.bnf.fr/edit/und/conditions-dutilisation-des-contenus-de-gallica",
     "Gallica: non-commercial reuse is free.")
 add("claromontanus_gallica","Codex Claromontanus (BnF Grec 107): Gallica images","greek_bible",2,"personal_use",LK("find Gallica ark for Grec 107"),
