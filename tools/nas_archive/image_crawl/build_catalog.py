@@ -142,10 +142,10 @@ add("codex_amiatinus","Codex Amiatinus (oldest complete Latin Vulgate): Library 
     "c. 700, the best Vulgate witness.","https://www.loc.gov/item/2021668243/","LoC/WDL: 'unaware of any copyright or other restrictions ... free to use and reuse.' loc.gov blocks automated clients (Cloudflare), so this uses the archive.org copy (3.1 GB PDF, marked public domain).")
 add("codex_gigas","Codex Gigas (Stockholm, KB A 148)","versions",3,"open",{"kind":"iiif","manifests":["https://www.manuscripta.se/iiif/100500/manifest.json"]},
     "National Library of Sweden","Largest medieval Latin Bible, with Old Latin Acts and Revelation.","https://manuscripta.se/ms/100500","Images CC BY 4.0.")
-add("book_of_kells","Book of Kells","versions",3,"personal_use",LK("Trinity College Dublin Digital Collections MS 58"),"Trinity College Dublin",
-    "Insular Gospel book (c. 800).","https://digitalcollections.tcd.ie/","Check TCD terms (personal use).")
-add("coptic_versions_morgan","Pierpont Morgan Coptic biblical codices (Hamuli)","versions",4,"personal_use",LK("Morgan Library CORSAIR"),"Morgan Library",
-    "Sahidic Coptic Bible books.","","Check terms.")
+add("book_of_kells","Book of Kells","versions",3,"permission_needed",LK("Trinity College Dublin Digital Collections MS 58"),"Trinity College Dublin",
+    "Insular Gospel book (c. 800).","https://www.tcd.ie/library/dris/copyright.php","TCD names MS 58 as an exception to its CC BY 4.0 licence: ask Digital.Collections@tcd.ie.")
+add("coptic_versions_morgan","Pierpont Morgan Coptic biblical codices (Hamuli)","versions",4,"personal_use",LK("Morgan Library CORSAIR; owner downloads by hand"),"Morgan Library",
+    "Sahidic Coptic Bible books.","https://themorgan.org/node/7","Morgan: images 'may be printed or downloaded for personal, educational, or noncommercial use', unaltered, with credit.")
 # ---------- early printed Bibles ----------
 EP="early_printed_bibles"
 add("gutenberg_bible","Gutenberg Bible (Mainz, c. 1455)","early_printed",1,"open",ia("thegutembergbible","LATGUT_DBS_HS"),

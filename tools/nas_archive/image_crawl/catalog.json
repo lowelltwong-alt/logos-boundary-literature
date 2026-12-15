@@ -1458,11 +1458,11 @@
    "title": "Book of Kells",
    "group": "versions",
    "priority": 3,
-   "rights_class": "personal_use",
+   "rights_class": "permission_needed",
    "holder": "Trinity College Dublin",
    "why": "Insular Gospel book (c. 800).",
-   "terms_url": "https://digitalcollections.tcd.ie/",
-   "terms_note": "Check TCD terms (personal use).",
+   "terms_url": "https://www.tcd.ie/library/dris/copyright.php",
+   "terms_note": "TCD names MS 58 as an exception to its CC BY 4.0 licence: ask Digital.Collections@tcd.ie.",
    "nas_subdir": "manuscript_images/versions",
    "fetch": {
     "kind": "lookup",
@@ -1470,7 +1470,7 @@
    },
    "tags": [
     "group:versions",
-    "rights:personal_use",
+    "rights:permission_needed",
     "priority:3",
     "type:manuscript-photos",
     "date:9th-century",
@@ -1490,12 +1490,12 @@
    "rights_class": "personal_use",
    "holder": "Morgan Library",
    "why": "Sahidic Coptic Bible books.",
-   "terms_url": "",
-   "terms_note": "Check terms.",
+   "terms_url": "https://themorgan.org/node/7",
+   "terms_note": "Morgan: images 'may be printed or downloaded for personal, educational, or noncommercial use', unaltered, with credit.",
    "nas_subdir": "manuscript_images/versions",
    "fetch": {
     "kind": "lookup",
-    "note": "Morgan Library CORSAIR"
+    "note": "Morgan Library CORSAIR; owner downloads by hand"
    },
    "tags": [
     "group:versions",
