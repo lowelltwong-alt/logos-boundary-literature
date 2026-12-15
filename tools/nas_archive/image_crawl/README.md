@@ -25,3 +25,14 @@ for any use beyond private study. Nothing from the NAS may enter a Logos repo wi
 source-intake workflow.
 
 Plan and permission letters: Claude doc "Manuscript photo archive: plan and permission requests".
+
+## Records on the NAS (custody and tags)
+
+- Each item folder's `_source.json` carries a `custody` block shaped as a custody-pack `SourceCopy`
+  (citation, copy_status, source_url, hosted_by, publisher, nas_path, rights_class, licence,
+  downloaded_at, per-file sha256 and md5, custody events; for archive.org scans also the physical
+  copy's holder, digitiser, scan date and call number). archive.org files are md5-checked against
+  the published value before they are kept.
+- `tags` use `prefix:value` (group, type, date, lang, corpus, witness, topic, holder, rights).
+- `_manifest/image_crawl/catalog_index.csv` (opens in Excel) and `.json` list every item with tags,
+  folder, status and rights, for search and filtering.

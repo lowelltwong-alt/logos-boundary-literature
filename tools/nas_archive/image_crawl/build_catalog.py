@@ -11,10 +11,10 @@ IAT="https://archive.org/about/terms.php"
 PDF="Published before 1930: public domain in the US. Library scan on archive.org."
 # ---------- P1 Greek Bible witnesses (photographic facsimiles = full codices) ----------
 add("sinaiticus_lake_nt_1911","Codex Sinaiticus, New Testament: Lake photographic facsimile (1911)","greek_bible",1,"open",
-    ia("per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake"),"Oxford (Clarendon), photos of St Petersburg leaves; now British Library Add MS 43725",
+    ia("per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake"),"British Library, Add MS 43725 (photos: K. and H. Lake, Oxford 1911)",
     "The oldest complete New Testament (4th c.). Full-page photographs.",IAT,PDF)
 add("sinaiticus_lake_ot_1922","Codex Sinaiticus, Old Testament: Lake photographic facsimile (1922)","greek_bible",1,"open",
-    ia("per_the-ancient-biblical-manuscripts_codex-sinaiticus-the-ol_helen-and-kirsopp-lake"),"Oxford (Clarendon)",
+    ia("per_the-ancient-biblical-manuscripts_codex-sinaiticus-the-ol_helen-and-kirsopp-lake"),"National Library of Russia and British Library (photos: K. and H. Lake, Oxford 1922)",
     "Sinaiticus' Septuagint leaves in St Petersburg.",IAT,PDF)
 add("sinaiticus_bl_iiif","Codex Sinaiticus, British Library leaves (Add MS 43725): colour IIIF images","greek_bible",1,"open",
     {"kind":"iiif","manifests":["https://bl.digirati.io/iiif/ark:/81055/man_10000052.0x000001","https://bl.digirati.io/iiif/ark:/81055/man_10000055.0x000001"]},
@@ -225,6 +225,86 @@ add("wesley_works_jackson","John Wesley, Works (Jackson edition, 1829-31 / 1872)
     ias('creator:(wesley) AND title:("works of the rev. john wesley") AND date:[1829 TO 1872]',16),"","Wesley's sermons, journals and letters.",IAT,PDF,"historic_scans/"+TS)
 add("edwards_works_19c","Jonathan Edwards, Works (Worcester 1808-09; Dwight 1829-30)","theologians",4,"open",
     ias('creator:(edwards) AND title:("works of president edwards" OR "works of jonathan edwards") AND date:[1808 TO 1850]',15),"","American Reformed theology.",IAT,PDF,"historic_scans/"+TS)
+
+# ---------- searchable tags (prefix:value). Explicit facts first, then rules by group and title ----------
+T={ # id: (date, languages, corpus, witness sigla)
+ "sinaiticus_bl_iiif":("4th-century","greek","septuagint;new-testament","01;aleph;Rahlfs-S"),
+ "sinaiticus_lake_nt_1911":("4th-century","greek","new-testament","01;aleph"),
+ "sinaiticus_lake_ot_1922":("4th-century","greek","septuagint","Rahlfs-S"),
+ "sinaiticus_tischendorf_1862":("4th-century","greek","septuagint;new-testament","01;aleph"),
+ "sinaiticus_online":("4th-century","greek","septuagint;new-testament","01;aleph"),
+ "alexandrinus_bm_1909":("5th-century","greek","septuagint;new-testament","02;A"),
+ "alexandrinus_thompson_1879":("5th-century","greek","septuagint;new-testament","02;A"),
+ "vaticanus_phototypic":("4th-century","greek","septuagint;new-testament","03;B"),
+ "vaticanus_digivatlib":("4th-century","greek","septuagint;new-testament","03;B"),
+ "p75_hanna_vatican":("3rd-century","greek","new-testament","P75"),
+ "bezae_1899":("5th-century","greek;latin","new-testament","05;D"),
+ "bezae_cudl":("5th-century","greek;latin","new-testament","05;D"),
+ "washington_facsimiles":("5th-century","greek","new-testament;septuagint","032;W"),
+ "washington_smithsonian":("5th-century","greek","new-testament","032;W"),
+ "ephraemi_gallica":("5th-century","greek","septuagint;new-testament","04;C"),
+ "claromontanus_gallica":("6th-century","greek;latin","new-testament","06;Dp"),
+ "sangallensis_delta":("9th-century","greek;latin","new-testament","037;Delta"),
+ "chester_beatty_papyri_cbl":("3rd-century","greek","new-testament;septuagint","P45;P46;P47"),
+ "chester_beatty_kenyon_1933":("3rd-century","greek","new-testament;septuagint","P45;P46;P47"),
+ "michigan_p46":("3rd-century","greek","new-testament","P46"),
+ "bodmer_p66":("3rd-century","greek","new-testament","P66"),
+ "bodmer_p72_jude":("4th-century","greek","new-testament","P72"),
+ "p52_rylands":("2nd-century","greek","new-testament","P52"),
+ "marchalianus_vatican":("6th-century","greek","septuagint","Rahlfs-Q"),
+ "leningrad_codex":("11th-century","hebrew","hebrew-bible","B19a;L"),
+ "leningrad_codex_wsrp":("11th-century","hebrew","hebrew-bible","B19a;L"),
+ "aleppo_codex":("10th-century","hebrew","hebrew-bible","A;Aleppo"),
+ "london_codex_or4445":("10th-century","hebrew","hebrew-bible","Or4445"),
+ "openn_bl_hebrew":("10th-15th-century","hebrew","hebrew-bible",""),
+ "cairo_codex_prophets":("10th-century","hebrew","hebrew-bible","C;Cairensis"),
+ "dss_leon_levy":("3rd-century-BC-1st-century","hebrew;aramaic;greek","hebrew-bible;dead-sea-scrolls",""),
+ "dss_israel_museum":("2nd-century-BC","hebrew","hebrew-bible;dead-sea-scrolls","1QIsa-a"),
+ "nash_papyrus_cudl":("2nd-century-BC","hebrew","hebrew-bible","Nash"),
+ "cairo_genizah_biblical":("9th-12th-century","hebrew","hebrew-bible",""),
+ "biblia_rabbinica_1524":("16th-century","hebrew;aramaic","hebrew-bible","Bomberg"),
+ "peshitta_ambrosianus":("6th-7th-century","syriac","peshitta;old-testament","7a1"),
+ "codex_argenteus_1927":("6th-century","gothic","new-testament",""),
+ "codex_argenteus_uppsala":("6th-century","gothic","new-testament",""),
+ "codex_amiatinus":("8th-century","latin","vulgate","A;Amiatinus"),
+ "codex_gigas":("13th-century","latin","vulgate;old-latin",""),
+ "book_of_kells":("9th-century","latin","vulgate;gospels",""),
+ "gutenberg_bible":("15th-century","latin","vulgate",""),
+ "complutensian_polyglot":("16th-century","hebrew;greek;latin;aramaic","polyglot",""),
+ "erasmus_1516":("16th-century","greek;latin","new-testament;textus-receptus",""),
+ "erasmus_later_editions":("16th-century","greek;latin","new-testament;textus-receptus",""),
+ "stephanus_1550":("16th-century","greek","new-testament;textus-receptus",""),
+ "beza_greek_nt":("16th-century","greek;latin","new-testament;textus-receptus",""),
+ "elzevir_1633":("17th-century","greek","new-testament;textus-receptus",""),
+ "tyndale_nt":("16th-century","english","new-testament;english-bible",""),
+ "luther_bible_1522_1545":("16th-century","german","german-bible",""),
+ "geneva_bible_1560":("16th-century","english","english-bible",""),
+ "kjv_1611":("17th-century","english","english-bible",""),
+ "migne_pg":("19th-century-edition","greek;latin","patristics",""),
+ "migne_pl":("19th-century-edition","latin","patristics",""),
+ "reformation_confessions_first_prints":("16th-17th-century","german;latin;dutch","confessions;creeds",""),
+ "creeds_councils_oldest_mss":("","greek;latin","creeds;councils",""),
+}
+TYPE={"greek_bible":"manuscript","hebrew_bible":"manuscript","versions":"manuscript","early_printed":"early-print","fathers":"edition-scan","theologians":"edition-scan"}
+def tags_for(i):
+    t=[f"group:{i['group']}",f"rights:{i['rights_class']}",f"priority:{i['priority']}"]
+    title=i['title'].lower()
+    typ=TYPE[i['group']]
+    if "facsimile" in title: typ="photo-facsimile"
+    elif typ=="manuscript": typ="manuscript-photos"
+    if i['group'] in ("fathers","theologians") and any(w in title for w in ("first print","original print","1536","1520","1528","manuscripts")): typ="early-print" if "manuscripts" not in title else "manuscript-photos"
+    t.append(f"type:{typ}")
+    date,langs,corpus,sig=T.get(i['id'],("","","",""))
+    if date: t.append(f"date:{date}")
+    t+= [f"lang:{x}" for x in langs.split(";") if x]
+    t+= [f"corpus:{x}" for x in corpus.split(";") if x]
+    t+= [f"witness:{x}" for x in sig.split(";") if x]
+    if i['group'] in ("fathers",) and "corpus:patristics" not in t: t.append("corpus:patristics")
+    if i['group']=="theologians": t.append("corpus:theology")
+    t.append("topic:"+("text-transmission" if i['group'] in ("greek_bible","hebrew_bible","versions","early_printed") else "doctrine-history"))
+    if i.get('holder'): t.append("holder:"+i['holder'].split(",")[0].split("(")[0].strip())
+    return t
+for i in I: i["tags"]=tags_for(i)
 cat={"schema":"logos_image_crawl_catalog.v1","task_id":"T816","updated":"2026-12-10",
  "note":"Rights classes are AI drafts from each holder's published terms, for the owner's personal, non-commercial study only. Only the owner decides rights for any other use.",
  "items":I}

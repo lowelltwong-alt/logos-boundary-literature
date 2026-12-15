@@ -11,7 +11,7 @@
    "group": "greek_bible",
    "priority": 1,
    "rights_class": "open",
-   "holder": "Oxford (Clarendon), photos of St Petersburg leaves; now British Library Add MS 43725",
+   "holder": "British Library, Add MS 43725 (photos: K. and H. Lake, Oxford 1911)",
    "why": "The oldest complete New Testament (4th c.). Full-page photographs.",
    "terms_url": "https://archive.org/about/terms.php",
    "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
@@ -21,7 +21,20 @@
     "identifiers": [
      "per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake"
     ]
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:open",
+    "priority:1",
+    "type:photo-facsimile",
+    "date:4th-century",
+    "lang:greek",
+    "corpus:new-testament",
+    "witness:01",
+    "witness:aleph",
+    "topic:text-transmission",
+    "holder:British Library"
+   ]
   },
   {
    "id": "sinaiticus_lake_ot_1922",
@@ -30,7 +43,7 @@
    "group": "greek_bible",
    "priority": 1,
    "rights_class": "open",
-   "holder": "Oxford (Clarendon)",
+   "holder": "National Library of Russia and British Library (photos: K. and H. Lake, Oxford 1922)",
    "why": "Sinaiticus' Septuagint leaves in St Petersburg.",
    "terms_url": "https://archive.org/about/terms.php",
    "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
@@ -40,7 +53,19 @@
     "identifiers": [
      "per_the-ancient-biblical-manuscripts_codex-sinaiticus-the-ol_helen-and-kirsopp-lake"
     ]
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:open",
+    "priority:1",
+    "type:photo-facsimile",
+    "date:4th-century",
+    "lang:greek",
+    "corpus:septuagint",
+    "witness:Rahlfs-S",
+    "topic:text-transmission",
+    "holder:National Library of Russia and British Library"
+   ]
   },
   {
    "id": "sinaiticus_bl_iiif",
@@ -60,7 +85,22 @@
      "https://bl.digirati.io/iiif/ark:/81055/man_10000052.0x000001",
      "https://bl.digirati.io/iiif/ark:/81055/man_10000055.0x000001"
     ]
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:open",
+    "priority:1",
+    "type:manuscript-photos",
+    "date:4th-century",
+    "lang:greek",
+    "corpus:septuagint",
+    "corpus:new-testament",
+    "witness:01",
+    "witness:aleph",
+    "witness:Rahlfs-S",
+    "topic:text-transmission",
+    "holder:British Library"
+   ]
   },
   {
    "id": "sinaiticus_tischendorf_1862",
@@ -77,7 +117,21 @@
    "fetch": {
     "kind": "lookup",
     "note": "archive.org india.history.resource.100453/100455 are metadata-only; find a scanned copy (HathiTrust, Google Books, BSB)"
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:open",
+    "priority:2",
+    "type:photo-facsimile",
+    "date:4th-century",
+    "lang:greek",
+    "corpus:septuagint",
+    "corpus:new-testament",
+    "witness:01",
+    "witness:aleph",
+    "topic:text-transmission",
+    "holder:Tischendorf"
+   ]
   },
   {
    "id": "sinaiticus_online",
@@ -94,7 +148,21 @@
    "fetch": {
     "kind": "lookup",
     "note": "codexsinaiticus.org serves tiles only; ask the British Library for a personal copy"
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:permission_needed",
+    "priority:2",
+    "type:manuscript-photos",
+    "date:4th-century",
+    "lang:greek",
+    "corpus:septuagint",
+    "corpus:new-testament",
+    "witness:01",
+    "witness:aleph",
+    "topic:text-transmission",
+    "holder:British Library"
+   ]
   },
   {
    "id": "alexandrinus_bm_1909",
@@ -114,7 +182,21 @@
      "codexalexandrinu01unse",
      "codexalexandrin02unknuoft"
     ]
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:open",
+    "priority:1",
+    "type:photo-facsimile",
+    "date:5th-century",
+    "lang:greek",
+    "corpus:septuagint",
+    "corpus:new-testament",
+    "witness:02",
+    "witness:A",
+    "topic:text-transmission",
+    "holder:British Library"
+   ]
   },
   {
    "id": "alexandrinus_thompson_1879",
@@ -133,7 +215,21 @@
     "identifiers": [
      "codex-alexandrinus"
     ]
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:open",
+    "priority:2",
+    "type:photo-facsimile",
+    "date:5th-century",
+    "lang:greek",
+    "corpus:septuagint",
+    "corpus:new-testament",
+    "witness:02",
+    "witness:A",
+    "topic:text-transmission",
+    "holder:British Museum"
+   ]
   },
   {
    "id": "vaticanus_phototypic",
@@ -150,7 +246,21 @@
    "fetch": {
     "kind": "lookup",
     "note": "Not on archive.org. Look on HathiTrust (full view) or Google Books for the 1889-90 and 1904-07 phototypic editions"
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:open",
+    "priority:1",
+    "type:photo-facsimile",
+    "date:4th-century",
+    "lang:greek",
+    "corpus:septuagint",
+    "corpus:new-testament",
+    "witness:03",
+    "witness:B",
+    "topic:text-transmission",
+    "holder:Biblioteca Apostolica Vaticana"
+   ]
   },
   {
    "id": "vaticanus_digivatlib",
@@ -167,7 +277,21 @@
    "fetch": {
     "kind": "lookup",
     "manifest": "https://digi.vatlib.it/iiif/MSS_Vat.gr.1209/manifest.json"
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:permission_needed",
+    "priority:1",
+    "type:manuscript-photos",
+    "date:4th-century",
+    "lang:greek",
+    "corpus:septuagint",
+    "corpus:new-testament",
+    "witness:03",
+    "witness:B",
+    "topic:text-transmission",
+    "holder:Biblioteca Apostolica Vaticana"
+   ]
   },
   {
    "id": "p75_hanna_vatican",
@@ -184,7 +308,19 @@
    "fetch": {
     "kind": "lookup",
     "note": "DigiVatLib Pap.Hanna.1(Mater.Verbi)"
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:permission_needed",
+    "priority:1",
+    "type:manuscript-photos",
+    "date:3rd-century",
+    "lang:greek",
+    "corpus:new-testament",
+    "witness:P75",
+    "topic:text-transmission",
+    "holder:Biblioteca Apostolica Vaticana"
+   ]
   },
   {
    "id": "bezae_1899",
@@ -204,7 +340,21 @@
      "codexbezaecantab01univ",
      "codexbezaecantab02univ"
     ]
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:open",
+    "priority:1",
+    "type:photo-facsimile",
+    "date:5th-century",
+    "lang:greek",
+    "lang:latin",
+    "corpus:new-testament",
+    "witness:05",
+    "witness:D",
+    "topic:text-transmission",
+    "holder:Cambridge University Library"
+   ]
   },
   {
    "id": "bezae_cudl",
@@ -223,7 +373,21 @@
     "manifests": [
      "https://cudl.lib.cam.ac.uk/iiif/MS-NN-00002-00041"
     ]
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:personal_use",
+    "priority:2",
+    "type:manuscript-photos",
+    "date:5th-century",
+    "lang:greek",
+    "lang:latin",
+    "corpus:new-testament",
+    "witness:05",
+    "witness:D",
+    "topic:text-transmission",
+    "holder:Cambridge University Library"
+   ]
   },
   {
    "id": "washington_facsimiles",
@@ -246,7 +410,21 @@
      "facsimileofwashi0000unse",
      "PhotographsWash00Swai"
     ]
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:open",
+    "priority:1",
+    "type:photo-facsimile",
+    "date:5th-century",
+    "lang:greek",
+    "corpus:new-testament",
+    "corpus:septuagint",
+    "witness:032",
+    "witness:W",
+    "topic:text-transmission",
+    "holder:Freer Gallery"
+   ]
   },
   {
    "id": "washington_smithsonian",
@@ -263,7 +441,20 @@
    "fetch": {
     "kind": "lookup",
     "note": "si.edu object fsg_F1906.274; image service ids.si.edu, needs an image list"
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:personal_use",
+    "priority:2",
+    "type:manuscript-photos",
+    "date:5th-century",
+    "lang:greek",
+    "corpus:new-testament",
+    "witness:032",
+    "witness:W",
+    "topic:text-transmission",
+    "holder:National Museum of Asian Art"
+   ]
   },
   {
    "id": "bm_biblical_facsimiles_1900",
@@ -282,7 +473,15 @@
     "identifiers": [
      "FacsimilesOfBiblicalManuscripts"
     ]
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:open",
+    "priority:2",
+    "type:photo-facsimile",
+    "topic:text-transmission",
+    "holder:British Museum"
+   ]
   },
   {
    "id": "bnf_greek_facsimiles_omont",
@@ -301,7 +500,15 @@
     "identifiers": [
      "facsimilsdema00bibl"
     ]
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:open",
+    "priority:2",
+    "type:photo-facsimile",
+    "topic:text-transmission",
+    "holder:BnF"
+   ]
   },
   {
    "id": "chester_beatty_papyri_cbl",
@@ -343,7 +550,22 @@
      "https://viewer.cbl.ie/viewer/api/v1/records/BP_XII/manifest/",
      "https://viewer.cbl.ie/viewer/api/v1/records/BP_XIV/manifest/"
     ]
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:personal_use",
+    "priority:1",
+    "type:manuscript-photos",
+    "date:3rd-century",
+    "lang:greek",
+    "corpus:new-testament",
+    "corpus:septuagint",
+    "witness:P45",
+    "witness:P46",
+    "witness:P47",
+    "topic:text-transmission",
+    "holder:Chester Beatty"
+   ]
   },
   {
    "id": "chester_beatty_kenyon_1933",
@@ -362,7 +584,22 @@
     "query": "title:(\"chester beatty biblical papyri\") AND date:[1933 TO 1958]",
     "max_items": 20,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:personal_use",
+    "priority:2",
+    "type:manuscript-photos",
+    "date:3rd-century",
+    "lang:greek",
+    "corpus:new-testament",
+    "corpus:septuagint",
+    "witness:P45",
+    "witness:P46",
+    "witness:P47",
+    "topic:text-transmission",
+    "holder:Emery Walker / Chester Beatty"
+   ]
   },
   {
    "id": "michigan_p46",
@@ -379,7 +616,19 @@
    "fetch": {
     "kind": "lookup",
     "note": "University of Michigan Papyrology Collection / APIS inv. 6238"
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:personal_use",
+    "priority:1",
+    "type:manuscript-photos",
+    "date:3rd-century",
+    "lang:greek",
+    "corpus:new-testament",
+    "witness:P46",
+    "topic:text-transmission",
+    "holder:University of Michigan Library"
+   ]
   },
   {
    "id": "ephraemi_gallica",
@@ -397,7 +646,21 @@
     "kind": "lookup",
     "note": "Gallica answers 403 to the crawler from home too; do not work around it. Save the Gallica PDF by hand or find another route.",
     "manifest": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b8470433r/manifest.json"
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:personal_use",
+    "priority:1",
+    "type:manuscript-photos",
+    "date:5th-century",
+    "lang:greek",
+    "corpus:septuagint",
+    "corpus:new-testament",
+    "witness:04",
+    "witness:C",
+    "topic:text-transmission",
+    "holder:Bibliotheque nationale de France"
+   ]
   },
   {
    "id": "claromontanus_gallica",
@@ -414,7 +677,21 @@
    "fetch": {
     "kind": "lookup",
     "note": "find Gallica ark for Grec 107"
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:personal_use",
+    "priority:2",
+    "type:manuscript-photos",
+    "date:6th-century",
+    "lang:greek",
+    "lang:latin",
+    "corpus:new-testament",
+    "witness:06",
+    "witness:Dp",
+    "topic:text-transmission",
+    "holder:Bibliotheque nationale de France"
+   ]
   },
   {
    "id": "sangallensis_delta",
@@ -433,7 +710,21 @@
     "manifests": [
      "https://www.e-codices.unifr.ch/metadata/iiif/csg-0048/manifest.json"
     ]
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:personal_use",
+    "priority:3",
+    "type:manuscript-photos",
+    "date:9th-century",
+    "lang:greek",
+    "lang:latin",
+    "corpus:new-testament",
+    "witness:037",
+    "witness:Delta",
+    "topic:text-transmission",
+    "holder:Stiftsbibliothek St. Gallen"
+   ]
   },
   {
    "id": "bodmer_p66",
@@ -453,7 +744,19 @@
     "start": 1,
     "max": 600,
     "stop_after": 4
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:personal_use",
+    "priority:1",
+    "type:manuscript-photos",
+    "date:3rd-century",
+    "lang:greek",
+    "corpus:new-testament",
+    "witness:P66",
+    "topic:text-transmission",
+    "holder:Fondation Martin Bodmer"
+   ]
   },
   {
    "id": "bodmer_p72_jude",
@@ -473,7 +776,19 @@
     "start": 1,
     "max": 600,
     "stop_after": 4
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:personal_use",
+    "priority:1",
+    "type:manuscript-photos",
+    "date:4th-century",
+    "lang:greek",
+    "corpus:new-testament",
+    "witness:P72",
+    "topic:text-transmission",
+    "holder:Fondation Martin Bodmer"
+   ]
   },
   {
    "id": "bodmer_other",
@@ -490,7 +805,15 @@
    "fetch": {
     "kind": "lookup",
     "note": "Bodmer Lab barcodes for P.Bodmer XVII and others"
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:personal_use",
+    "priority:2",
+    "type:manuscript-photos",
+    "topic:text-transmission",
+    "holder:Fondation Martin Bodmer"
+   ]
   },
   {
    "id": "p52_rylands",
@@ -509,7 +832,19 @@
     "manifests": [
      "https://www.digitalcollections.manchester.ac.uk/iiif/MS-GREEK-P-00457"
     ]
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:personal_use",
+    "priority:2",
+    "type:manuscript-photos",
+    "date:2nd-century",
+    "lang:greek",
+    "corpus:new-testament",
+    "witness:P52",
+    "topic:text-transmission",
+    "holder:University of Manchester"
+   ]
   },
   {
    "id": "marchalianus_vatican",
@@ -526,7 +861,19 @@
    "fetch": {
     "kind": "lookup",
     "manifest": "https://digi.vatlib.it/iiif/MSS_Vat.gr.2125/manifest.json"
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:permission_needed",
+    "priority:3",
+    "type:manuscript-photos",
+    "date:6th-century",
+    "lang:greek",
+    "corpus:septuagint",
+    "witness:Rahlfs-Q",
+    "topic:text-transmission",
+    "holder:Biblioteca Apostolica Vaticana"
+   ]
   },
   {
    "id": "csntm_collection",
@@ -543,7 +890,15 @@
    "fetch": {
     "kind": "lookup",
     "note": "manuscripts.csntm.org"
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:permission_needed",
+    "priority:2",
+    "type:manuscript-photos",
+    "topic:text-transmission",
+    "holder:Center for the Study of New Testament Manuscripts"
+   ]
   },
   {
    "id": "ntvmr_munster",
@@ -560,7 +915,15 @@
    "fetch": {
     "kind": "lookup",
     "note": "ntvmr.uni-muenster.de"
-   }
+   },
+   "tags": [
+    "group:greek_bible",
+    "rights:permission_needed",
+    "priority:3",
+    "type:manuscript-photos",
+    "topic:text-transmission",
+    "holder:INTF Munster"
+   ]
   },
   {
    "id": "leningrad_codex",
@@ -577,7 +940,20 @@
    "fetch": {
     "kind": "lookup",
     "note": "no openly licensed full image set"
-   }
+   },
+   "tags": [
+    "group:hebrew_bible",
+    "rights:permission_needed",
+    "priority:1",
+    "type:manuscript-photos",
+    "date:11th-century",
+    "lang:hebrew",
+    "corpus:hebrew-bible",
+    "witness:B19a",
+    "witness:L",
+    "topic:text-transmission",
+    "holder:National Library of Russia"
+   ]
   },
   {
    "id": "leningrad_codex_wsrp",
@@ -596,7 +972,20 @@
     "identifiers": [
      "Leningrad_Codex_Color_Images"
     ]
-   }
+   },
+   "tags": [
+    "group:hebrew_bible",
+    "rights:personal_use",
+    "priority:1",
+    "type:manuscript-photos",
+    "date:11th-century",
+    "lang:hebrew",
+    "corpus:hebrew-bible",
+    "witness:B19a",
+    "witness:L",
+    "topic:text-transmission",
+    "holder:National Library of Russia"
+   ]
   },
   {
    "id": "aleppo_codex",
@@ -613,7 +1002,20 @@
    "fetch": {
     "kind": "lookup",
     "note": "aleppocodex.org"
-   }
+   },
+   "tags": [
+    "group:hebrew_bible",
+    "rights:permission_needed",
+    "priority:1",
+    "type:manuscript-photos",
+    "date:10th-century",
+    "lang:hebrew",
+    "corpus:hebrew-bible",
+    "witness:A",
+    "witness:Aleppo",
+    "topic:text-transmission",
+    "holder:Ben-Zvi Institute / Israel Museum"
+   ]
   },
   {
    "id": "london_codex_or4445",
@@ -631,7 +1033,19 @@
     "kind": "http_index",
     "index_url": "https://openn.library.upenn.edu/Data/0047/or_4445/data/master/",
     "pattern": "\\.(jpe?g|tiff?)$"
-   }
+   },
+   "tags": [
+    "group:hebrew_bible",
+    "rights:open",
+    "priority:1",
+    "type:manuscript-photos",
+    "date:10th-century",
+    "lang:hebrew",
+    "corpus:hebrew-bible",
+    "witness:Or4445",
+    "topic:text-transmission",
+    "holder:British Library"
+   ]
   },
   {
    "id": "openn_bl_hebrew",
@@ -664,7 +1078,18 @@
      "https://openn.library.upenn.edu/Data/0047/or_2626/data/master/"
     ],
     "pattern": "\\.(jpe?g|tiff?)$"
-   }
+   },
+   "tags": [
+    "group:hebrew_bible",
+    "rights:open",
+    "priority:2",
+    "type:manuscript-photos",
+    "date:10th-15th-century",
+    "lang:hebrew",
+    "corpus:hebrew-bible",
+    "topic:text-transmission",
+    "holder:British Library via OPenn"
+   ]
   },
   {
    "id": "cairo_codex_prophets",
@@ -681,7 +1106,20 @@
    "fetch": {
     "kind": "lookup",
     "note": "CSIC simurg.csic.es photo archive"
-   }
+   },
+   "tags": [
+    "group:hebrew_bible",
+    "rights:permission_needed",
+    "priority:2",
+    "type:manuscript-photos",
+    "date:10th-century",
+    "lang:hebrew",
+    "corpus:hebrew-bible",
+    "witness:C",
+    "witness:Cairensis",
+    "topic:text-transmission",
+    "holder:Karaite community"
+   ]
   },
   {
    "id": "dss_leon_levy",
@@ -698,7 +1136,21 @@
    "fetch": {
     "kind": "lookup",
     "note": "deadseascrolls.org.il"
-   }
+   },
+   "tags": [
+    "group:hebrew_bible",
+    "rights:permission_needed",
+    "priority:1",
+    "type:manuscript-photos",
+    "date:3rd-century-BC-1st-century",
+    "lang:hebrew",
+    "lang:aramaic",
+    "lang:greek",
+    "corpus:hebrew-bible",
+    "corpus:dead-sea-scrolls",
+    "topic:text-transmission",
+    "holder:Israel Antiquities Authority"
+   ]
   },
   {
    "id": "dss_israel_museum",
@@ -715,7 +1167,20 @@
    "fetch": {
     "kind": "lookup",
     "note": "dss.collections.imj.org.il"
-   }
+   },
+   "tags": [
+    "group:hebrew_bible",
+    "rights:permission_needed",
+    "priority:1",
+    "type:manuscript-photos",
+    "date:2nd-century-BC",
+    "lang:hebrew",
+    "corpus:hebrew-bible",
+    "corpus:dead-sea-scrolls",
+    "witness:1QIsa-a",
+    "topic:text-transmission",
+    "holder:The Israel Museum"
+   ]
   },
   {
    "id": "cairo_genizah_biblical",
@@ -732,7 +1197,18 @@
    "fetch": {
     "kind": "lookup",
     "note": "CUDL collection 'genizah' filtered to biblical fragments; build manifest list"
-   }
+   },
+   "tags": [
+    "group:hebrew_bible",
+    "rights:personal_use",
+    "priority:3",
+    "type:manuscript-photos",
+    "date:9th-12th-century",
+    "lang:hebrew",
+    "corpus:hebrew-bible",
+    "topic:text-transmission",
+    "holder:Cambridge University Library"
+   ]
   },
   {
    "id": "nash_papyrus_cudl",
@@ -751,7 +1227,19 @@
     "manifests": [
      "https://cudl.lib.cam.ac.uk/iiif/MS-OR-00233"
     ]
-   }
+   },
+   "tags": [
+    "group:hebrew_bible",
+    "rights:personal_use",
+    "priority:2",
+    "type:manuscript-photos",
+    "date:2nd-century-BC",
+    "lang:hebrew",
+    "corpus:hebrew-bible",
+    "witness:Nash",
+    "topic:text-transmission",
+    "holder:Cambridge University Library"
+   ]
   },
   {
    "id": "biblia_rabbinica_1524",
@@ -770,7 +1258,20 @@
     "query": "(title:(\"biblia rabbinica\") OR title:(\"mikraot gedolot\")) AND date:[1517 TO 1526]",
     "max_items": 10,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:hebrew_bible",
+    "rights:open",
+    "priority:2",
+    "type:manuscript-photos",
+    "date:16th-century",
+    "lang:hebrew",
+    "lang:aramaic",
+    "corpus:hebrew-bible",
+    "witness:Bomberg",
+    "topic:text-transmission",
+    "holder:Daniel Bomberg"
+   ]
   },
   {
    "id": "ginsburg_facsimiles_1898",
@@ -787,7 +1288,14 @@
    "fetch": {
     "kind": "lookup",
     "note": "Ginsburg 1897-98 facsimiles: not found on archive.org yet"
-   }
+   },
+   "tags": [
+    "group:hebrew_bible",
+    "rights:open",
+    "priority:3",
+    "type:photo-facsimile",
+    "topic:text-transmission"
+   ]
   },
   {
    "id": "peshitta_ambrosianus",
@@ -807,7 +1315,20 @@
      "translatiosyrape12unse",
      "codexsyrohexapla00unse"
     ]
-   }
+   },
+   "tags": [
+    "group:versions",
+    "rights:open",
+    "priority:2",
+    "type:photo-facsimile",
+    "date:6th-7th-century",
+    "lang:syriac",
+    "corpus:peshitta",
+    "corpus:old-testament",
+    "witness:7a1",
+    "topic:text-transmission",
+    "holder:Biblioteca Ambrosiana B.21 inf."
+   ]
   },
   {
    "id": "codex_argenteus_1927",
@@ -826,7 +1347,18 @@
     "query": "title:(\"codex argenteus\") AND date:[1920 TO 1929]",
     "max_items": 5,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:versions",
+    "rights:open",
+    "priority:2",
+    "type:photo-facsimile",
+    "date:6th-century",
+    "lang:gothic",
+    "corpus:new-testament",
+    "topic:text-transmission",
+    "holder:Uppsala University Library"
+   ]
   },
   {
    "id": "codex_argenteus_uppsala",
@@ -843,7 +1375,18 @@
    "fetch": {
     "kind": "lookup",
     "note": "Alvin portal record for Codex Argenteus"
-   }
+   },
+   "tags": [
+    "group:versions",
+    "rights:open",
+    "priority:3",
+    "type:manuscript-photos",
+    "date:6th-century",
+    "lang:gothic",
+    "corpus:new-testament",
+    "topic:text-transmission",
+    "holder:Uppsala University Library"
+   ]
   },
   {
    "id": "codex_amiatinus",
@@ -862,7 +1405,20 @@
     "identifiers": [
      "codex-amiatinua"
     ]
-   }
+   },
+   "tags": [
+    "group:versions",
+    "rights:open",
+    "priority:1",
+    "type:manuscript-photos",
+    "date:8th-century",
+    "lang:latin",
+    "corpus:vulgate",
+    "witness:A",
+    "witness:Amiatinus",
+    "topic:text-transmission",
+    "holder:Biblioteca Medicea Laurenziana"
+   ]
   },
   {
    "id": "codex_gigas",
@@ -881,7 +1437,19 @@
     "manifests": [
      "https://www.manuscripta.se/iiif/100500/manifest.json"
     ]
-   }
+   },
+   "tags": [
+    "group:versions",
+    "rights:open",
+    "priority:3",
+    "type:manuscript-photos",
+    "date:13th-century",
+    "lang:latin",
+    "corpus:vulgate",
+    "corpus:old-latin",
+    "topic:text-transmission",
+    "holder:National Library of Sweden"
+   ]
   },
   {
    "id": "book_of_kells",
@@ -898,7 +1466,19 @@
    "fetch": {
     "kind": "lookup",
     "note": "Trinity College Dublin Digital Collections MS 58"
-   }
+   },
+   "tags": [
+    "group:versions",
+    "rights:personal_use",
+    "priority:3",
+    "type:manuscript-photos",
+    "date:9th-century",
+    "lang:latin",
+    "corpus:vulgate",
+    "corpus:gospels",
+    "topic:text-transmission",
+    "holder:Trinity College Dublin"
+   ]
   },
   {
    "id": "coptic_versions_morgan",
@@ -915,7 +1495,15 @@
    "fetch": {
     "kind": "lookup",
     "note": "Morgan Library CORSAIR"
-   }
+   },
+   "tags": [
+    "group:versions",
+    "rights:personal_use",
+    "priority:4",
+    "type:manuscript-photos",
+    "topic:text-transmission",
+    "holder:Morgan Library"
+   ]
   },
   {
    "id": "gutenberg_bible",
@@ -935,7 +1523,18 @@
      "thegutembergbible",
      "LATGUT_DBS_HS"
     ]
-   }
+   },
+   "tags": [
+    "group:early_printed",
+    "rights:open",
+    "priority:1",
+    "type:early-print",
+    "date:15th-century",
+    "lang:latin",
+    "corpus:vulgate",
+    "topic:text-transmission",
+    "holder:Various copies"
+   ]
   },
   {
    "id": "complutensian_polyglot",
@@ -954,7 +1553,20 @@
     "identifiers": [
      "complutensianpolyglot"
     ]
-   }
+   },
+   "tags": [
+    "group:early_printed",
+    "rights:open",
+    "priority:1",
+    "type:early-print",
+    "date:16th-century",
+    "lang:hebrew",
+    "lang:greek",
+    "lang:latin",
+    "lang:aramaic",
+    "corpus:polyglot",
+    "topic:text-transmission"
+   ]
   },
   {
    "id": "erasmus_1516",
@@ -973,7 +1585,20 @@
     "identifiers": [
      "bub_gb_wd8jyWdVYRYC"
     ]
-   }
+   },
+   "tags": [
+    "group:early_printed",
+    "rights:open",
+    "priority:1",
+    "type:early-print",
+    "date:16th-century",
+    "lang:greek",
+    "lang:latin",
+    "corpus:new-testament",
+    "corpus:textus-receptus",
+    "topic:text-transmission",
+    "holder:Google Books scan"
+   ]
   },
   {
    "id": "erasmus_later_editions",
@@ -992,7 +1617,19 @@
     "query": "(title:(\"novum testamentum omne\") OR title:(\"novum instrumentum\")) AND date:[1517 TO 1536]",
     "max_items": 10,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:early_printed",
+    "rights:open",
+    "priority:2",
+    "type:early-print",
+    "date:16th-century",
+    "lang:greek",
+    "lang:latin",
+    "corpus:new-testament",
+    "corpus:textus-receptus",
+    "topic:text-transmission"
+   ]
   },
   {
    "id": "stephanus_1550",
@@ -1011,7 +1648,19 @@
     "manifests": [
      "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11058944/manifest"
     ]
-   }
+   },
+   "tags": [
+    "group:early_printed",
+    "rights:personal_use",
+    "priority:1",
+    "type:early-print",
+    "date:16th-century",
+    "lang:greek",
+    "corpus:new-testament",
+    "corpus:textus-receptus",
+    "topic:text-transmission",
+    "holder:Bayerische Staatsbibliothek"
+   ]
   },
   {
    "id": "beza_greek_nt",
@@ -1030,7 +1679,19 @@
     "query": "creator:(beza OR \"beze\") AND title:(novum testamentum OR \"iesu christi\") AND date:[1565 TO 1598]",
     "max_items": 10,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:early_printed",
+    "rights:open",
+    "priority:2",
+    "type:early-print",
+    "date:16th-century",
+    "lang:greek",
+    "lang:latin",
+    "corpus:new-testament",
+    "corpus:textus-receptus",
+    "topic:text-transmission"
+   ]
   },
   {
    "id": "elzevir_1633",
@@ -1049,7 +1710,18 @@
     "query": "date:[1624 TO 1641] AND title:(\"kaine diatheke\" OR \"novum testamentum\")",
     "max_items": 10,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:early_printed",
+    "rights:open",
+    "priority:2",
+    "type:early-print",
+    "date:17th-century",
+    "lang:greek",
+    "corpus:new-testament",
+    "corpus:textus-receptus",
+    "topic:text-transmission"
+   ]
   },
   {
    "id": "tyndale_nt",
@@ -1068,7 +1740,18 @@
     "query": "creator:(tyndale) AND title:(testament) AND date:[1526 TO 1871]",
     "max_items": 15,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:early_printed",
+    "rights:open",
+    "priority:1",
+    "type:photo-facsimile",
+    "date:16th-century",
+    "lang:english",
+    "corpus:new-testament",
+    "corpus:english-bible",
+    "topic:text-transmission"
+   ]
   },
   {
    "id": "luther_bible_1522_1545",
@@ -1087,7 +1770,17 @@
     "query": "(title:(\"das newe testament deutzsch\") OR title:(\"biblia das ist die gantze heilige schrifft\")) AND date:[1522 TO 1546]",
     "max_items": 15,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:early_printed",
+    "rights:open",
+    "priority:1",
+    "type:early-print",
+    "date:16th-century",
+    "lang:german",
+    "corpus:german-bible",
+    "topic:text-transmission"
+   ]
   },
   {
    "id": "geneva_bible_1560",
@@ -1106,7 +1799,17 @@
     "query": "title:(bible) AND (title:(geneva) OR title:(\"conteyned in the olde and newe testament\")) AND date:[1560 TO 1561]",
     "max_items": 8,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:early_printed",
+    "rights:open",
+    "priority:2",
+    "type:early-print",
+    "date:16th-century",
+    "lang:english",
+    "corpus:english-bible",
+    "topic:text-transmission"
+   ]
   },
   {
    "id": "kjv_1611",
@@ -1125,7 +1828,17 @@
     "identifiers": [
      "1611-king-james-bible"
     ]
-   }
+   },
+   "tags": [
+    "group:early_printed",
+    "rights:open",
+    "priority:1",
+    "type:early-print",
+    "date:17th-century",
+    "lang:english",
+    "corpus:english-bible",
+    "topic:text-transmission"
+   ]
   },
   {
    "id": "sixtine_clementine_vulgate",
@@ -1144,7 +1857,14 @@
     "query": "title:(\"biblia sacra vulgatae editionis\") AND date:[1590 TO 1600]",
     "max_items": 8,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:early_printed",
+    "rights:open",
+    "priority:3",
+    "type:early-print",
+    "topic:text-transmission"
+   ]
   },
   {
    "id": "polyglots_antwerp_paris_london",
@@ -1163,7 +1883,14 @@
     "query": "title:(\"biblia sacra polyglotta\") OR (title:(hebraice AND chaldaice) AND date:[1568 TO 1660])",
     "max_items": 25,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:early_printed",
+    "rights:open",
+    "priority:3",
+    "type:early-print",
+    "topic:text-transmission"
+   ]
   },
   {
    "id": "tischendorf_octava",
@@ -1182,7 +1909,14 @@
     "query": "creator:(tischendorf) AND title:(\"novum testamentum graece\") AND date:[1869 TO 1894]",
     "max_items": 8,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:early_printed",
+    "rights:open",
+    "priority:3",
+    "type:early-print",
+    "topic:text-transmission"
+   ]
   },
   {
    "id": "westcott_hort_1881",
@@ -1201,7 +1935,14 @@
     "query": "creator:(westcott) AND title:(\"new testament in the original greek\") AND date:[1881 TO 1896]",
     "max_items": 6,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:early_printed",
+    "rights:open",
+    "priority:3",
+    "type:early-print",
+    "topic:text-transmission"
+   ]
   },
   {
    "id": "migne_pg",
@@ -1220,7 +1961,19 @@
     "identifiers": [
      "PatrologiaGraeca"
     ]
-   }
+   },
+   "tags": [
+    "group:fathers",
+    "rights:open",
+    "priority:3",
+    "type:edition-scan",
+    "date:19th-century-edition",
+    "lang:greek",
+    "lang:latin",
+    "corpus:patristics",
+    "topic:doctrine-history",
+    "holder:J.-P. Migne"
+   ]
   },
   {
    "id": "migne_pl",
@@ -1254,7 +2007,18 @@
      "s",
      "c"
     ]
-   }
+   },
+   "tags": [
+    "group:fathers",
+    "rights:open",
+    "priority:3",
+    "type:edition-scan",
+    "date:19th-century-edition",
+    "lang:latin",
+    "corpus:patristics",
+    "topic:doctrine-history",
+    "holder:J.-P. Migne"
+   ]
   },
   {
    "id": "csel_series",
@@ -1279,7 +2043,16 @@
      "sanctiaureliaugu42augu",
      "corpusscriptorum60auguuoft"
     ]
-   }
+   },
+   "tags": [
+    "group:fathers",
+    "rights:open",
+    "priority:3",
+    "type:edition-scan",
+    "corpus:patristics",
+    "topic:doctrine-history",
+    "holder:Vienna Academy"
+   ]
   },
   {
    "id": "gcs_series",
@@ -1300,7 +2073,16 @@
     "exclude": [
      "origeneswerke05orig"
     ]
-   }
+   },
+   "tags": [
+    "group:fathers",
+    "rights:open",
+    "priority:3",
+    "type:edition-scan",
+    "corpus:patristics",
+    "topic:doctrine-history",
+    "holder:Berlin Academy"
+   ]
   },
   {
    "id": "maurist_augustine",
@@ -1319,7 +2101,16 @@
     "query": "title:(\"augustini\") AND title:(opera OR operum) AND date:[1679 TO 1700]",
     "max_items": 20,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:fathers",
+    "rights:open",
+    "priority:2",
+    "type:edition-scan",
+    "corpus:patristics",
+    "topic:doctrine-history",
+    "holder:Benedictines of St Maur"
+   ]
   },
   {
    "id": "erasmus_fathers_editions",
@@ -1338,7 +2129,16 @@
     "query": "title:(augustini) AND (title:operum OR title:tomus) AND date:[1528 TO 1530]",
     "max_items": 20,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:fathers",
+    "rights:open",
+    "priority:3",
+    "type:early-print",
+    "corpus:patristics",
+    "topic:doctrine-history",
+    "holder:Froben"
+   ]
   },
   {
    "id": "fathers_manuscripts",
@@ -1355,7 +2155,16 @@
    "fetch": {
     "kind": "lookup",
     "note": "Weekly research pass: find the oldest MSS of Augustine, Jerome and Gregory the Great on e-codices, Gallica, the British Library and MDZ (BSB) with open/NC terms, and add IIIF entries"
-   }
+   },
+   "tags": [
+    "group:fathers",
+    "rights:personal_use",
+    "priority:3",
+    "type:manuscript-photos",
+    "corpus:patristics",
+    "topic:doctrine-history",
+    "holder:Various"
+   ]
   },
   {
    "id": "creeds_councils_oldest_mss",
@@ -1372,7 +2181,20 @@
    "fetch": {
     "kind": "lookup",
     "note": "Find the oldest Greek and Latin conciliar collections holding the Nicene Creed and the Chalcedonian Definition on DigiVatLib (permission), Gallica and MDZ (BSB) and add IIIF entries per shelfmark"
-   }
+   },
+   "tags": [
+    "group:fathers",
+    "rights:personal_use",
+    "priority:2",
+    "type:manuscript-photos",
+    "lang:greek",
+    "lang:latin",
+    "corpus:creeds",
+    "corpus:councils",
+    "corpus:patristics",
+    "topic:doctrine-history",
+    "holder:Vatican Library"
+   ]
   },
   {
    "id": "reformation_confessions_first_prints",
@@ -1395,7 +2217,22 @@
      "ned-kbn-all-00001448-001",
      "ned-kbn-all-00001297-001"
     ]
-   }
+   },
+   "tags": [
+    "group:theologians",
+    "rights:open",
+    "priority:2",
+    "type:early-print",
+    "date:16th-17th-century",
+    "lang:german",
+    "lang:latin",
+    "lang:dutch",
+    "corpus:confessions",
+    "corpus:creeds",
+    "corpus:theology",
+    "topic:doctrine-history",
+    "holder:BSB"
+   ]
   },
   {
    "id": "aquinas_leonine",
@@ -1414,7 +2251,16 @@
     "query": "title:(\"iussu impensaque leonis xiii\") AND date:[1882 TO 1930]",
     "max_items": 30,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:theologians",
+    "rights:open",
+    "priority:3",
+    "type:edition-scan",
+    "corpus:theology",
+    "topic:doctrine-history",
+    "holder:Leonine Commission"
+   ]
   },
   {
    "id": "luther_weimar",
@@ -1433,7 +2279,16 @@
     "query": "title:(\"luthers werke\") AND title:(kritische OR gesamtausgabe) AND date:[1883 TO 1929]",
     "max_items": 150,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:theologians",
+    "rights:open",
+    "priority:3",
+    "type:edition-scan",
+    "corpus:theology",
+    "topic:doctrine-history",
+    "holder:Weimar"
+   ]
   },
   {
    "id": "luther_95_theses_prints",
@@ -1452,7 +2307,15 @@
     "query": "creator:(luther) AND date:[1517 TO 1521]",
     "max_items": 40,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:theologians",
+    "rights:open",
+    "priority:2",
+    "type:early-print",
+    "corpus:theology",
+    "topic:doctrine-history"
+   ]
   },
   {
    "id": "calvin_opera",
@@ -1471,7 +2334,16 @@
     "query": "title:(\"calvini opera quae supersunt omnia\")",
     "max_items": 70,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:theologians",
+    "rights:open",
+    "priority:3",
+    "type:edition-scan",
+    "corpus:theology",
+    "topic:doctrine-history",
+    "holder:Brunswick"
+   ]
   },
   {
    "id": "calvin_institutes_editions",
@@ -1490,7 +2362,15 @@
     "query": "creator:(calvin) AND title:(institutio) AND date:[1536 TO 1560]",
     "max_items": 15,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:theologians",
+    "rights:open",
+    "priority:2",
+    "type:early-print",
+    "corpus:theology",
+    "topic:doctrine-history"
+   ]
   },
   {
    "id": "anselm_bernard_bonaventure",
@@ -1509,7 +2389,15 @@
     "query": "title:(\"opera omnia\") AND (title:bonaventurae OR title:anselmi OR title:bernardi) AND date:[1675 TO 1929]",
     "max_items": 40,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:theologians",
+    "rights:open",
+    "priority:4",
+    "type:edition-scan",
+    "corpus:theology",
+    "topic:doctrine-history"
+   ]
   },
   {
    "id": "wesley_works_jackson",
@@ -1528,7 +2416,15 @@
     "query": "creator:(wesley) AND title:(\"works of the rev. john wesley\") AND date:[1829 TO 1872]",
     "max_items": 16,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:theologians",
+    "rights:open",
+    "priority:4",
+    "type:edition-scan",
+    "corpus:theology",
+    "topic:doctrine-history"
+   ]
   },
   {
    "id": "edwards_works_19c",
@@ -1547,7 +2443,15 @@
     "query": "creator:(edwards) AND title:(\"works of president edwards\" OR \"works of jonathan edwards\") AND date:[1808 TO 1850]",
     "max_items": 15,
     "exclude": []
-   }
+   },
+   "tags": [
+    "group:theologians",
+    "rights:open",
+    "priority:4",
+    "type:edition-scan",
+    "corpus:theology",
+    "topic:doctrine-history"
+   ]
   }
  ]
 }

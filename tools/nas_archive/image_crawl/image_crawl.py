@@ -117,11 +117,20 @@ def get_json(url):
             raise
 
 
-def download(url, out, budget, expected_size=None):
-    """Download url to out via a .part file. Returns (bytes, sha256)."""
+def file_hashes(path):
+    h, m = hashlib.sha256(), hashlib.md5()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+            m.update(chunk)
+    return h.hexdigest(), m.hexdigest()
+
+
+def download(url, out, budget, expected_size=None, expected_md5=None):
+    """Download url to out via a .part file. Returns (bytes, sha256, md5)."""
     out.parent.mkdir(parents=True, exist_ok=True)
     tmp = out.with_name(out.name + ".part")
-    h = hashlib.sha256()
+    h, m = hashlib.sha256(), hashlib.md5()
     n = 0
     for attempt in range(3):
         try:
@@ -132,12 +141,13 @@ def download(url, out, budget, expected_size=None):
                         break
                     f.write(chunk)
                     h.update(chunk)
+                    m.update(chunk)
                     n += len(chunk)
                     budget.throttle(len(chunk))
             break
         except urllib.error.HTTPError as e:
             if e.code in (429, 503) and attempt < 2:
-                h, n = hashlib.sha256(), 0
+                h, m, n = hashlib.sha256(), hashlib.md5(), 0
                 time.sleep(120 * (attempt + 1))
                 continue
             raise
@@ -147,8 +157,11 @@ def download(url, out, budget, expected_size=None):
     if expected_size and int(expected_size) != n:
         tmp.unlink(missing_ok=True)
         raise IOError(f"size mismatch for {url}: got {n}, expected {expected_size}")
+    if expected_md5 and m.hexdigest() != expected_md5:
+        tmp.unlink(missing_ok=True)
+        raise IOError(f"md5 mismatch for {url}: the file differs from what the source published")
     os.replace(tmp, out)
-    return n, h.hexdigest()
+    return n, h.hexdigest(), m.hexdigest()
 
 
 def safe_name(s, limit=120):
@@ -178,8 +191,11 @@ def plan_ia_identifier(ident):
             "url": f"https://archive.org/download/{urllib.parse.quote(ident)}/{urllib.parse.quote(name)}",
             "size": f.get("size"),
             "sha1": f.get("sha1"),
+            "md5": f.get("md5"),
         })
-    info = {k: meta.get("metadata", {}).get(k) for k in ("title", "date", "creator", "rights", "licenseurl", "possible-copyright-status", "contributor")}
+    info = {k: meta.get("metadata", {}).get(k) for k in ("title", "date", "creator", "publisher", "volume", "rights", "licenseurl",
+             "possible-copyright-status", "contributor", "sponsor", "scanningcenter", "scandate", "call_number")}
+    info["metadata_read_at"] = iso()
     return files, {ident: info}
 
 
@@ -368,6 +384,64 @@ def order_items(catalog, state):
     return [w[-1] for w in sorted(work, key=lambda w: w[:3])]
 
 
+HOSTS = {"archive.org": "Internet Archive (archive.org)", "cudl.lib.cam.ac.uk": "Cambridge Digital Library",
+         "bl.digirati.io": "British Library", "openn.library.upenn.edu": "OPenn, University of Pennsylvania Libraries",
+         "iiif.hedera.unige.ch": "Bodmer Lab, University of Geneva", "www.manuscripta.se": "manuscripta.se",
+         "www.e-codices.unifr.ch": "e-codices", "www.digitalcollections.manchester.ac.uk": "Manchester Digital Collections",
+         "api.digitale-sammlungen.de": "Munich Digitization Center (MDZ), Bayerische Staatsbibliothek"}
+
+
+def custody_block(item, extra, d, done, complete):
+    """SourceCopy record (custody pack): citation, where our copy came from, when, licence, checksums."""
+    fetch = item["fetch"]
+    first_url = (fetch.get("manifests") or fetch.get("index_urls") or [fetch.get("index_url") or fetch.get("template") or ""])[0]
+    if fetch["kind"] in ("ia", "ia_search"):
+        first_url = "https://archive.org/details/" + (next(iter(extra), "") if extra else "")
+    host = urllib.parse.urlparse(first_url).netloc
+    times = sorted(v["at"] for v in done.values()) if done else []
+    c = {
+        "class": "SourceCopy",
+        "citation": f"{item['title']}. Held by {item.get('holder') or 'see source'}. Digital copy from {HOSTS.get(host, host)}.",
+        "copy_status": "held" if complete else "planned",
+        "source_url": first_url,
+        "hosted_by": HOSTS.get(host, host),
+        "publisher": item.get("holder") or HOSTS.get(host, host),
+        "nas_path": str(d),
+        "rights_class": item["rights_class"],
+        "license": item.get("terms_note"),
+        "license_url": item.get("terms_url"),
+        "license_verified": False,
+        "attribution": item.get("holder"),
+        "commercial_use_allowed": False if item["rights_class"] == "personal_use" else None,
+        "use": "Personal, non-commercial study only.",
+        "downloaded_at": times[-1] if times else None,
+        "first_file_at": times[0] if times else None,
+        "fetched_by": "image_crawl.py (T816) on the owner's laptop",
+        "fetch_kind": fetch["kind"],
+        "catalogued_by": "Claude for the project owner",
+        "files": {k: {"bytes": v["bytes"], "sha256": v.get("sha256"), "md5": v.get("md5"),
+                      "md5_verified_against_source": v.get("md5_verified_against_source", False)} for k, v in sorted(done.items())},
+        "custody_events": ([{"custody_event_type": "downloaded", "at": times[-1]}] if times else [])
+                          + ([{"custody_event_type": "checksum_verified", "at": times[-1], "note": "md5 matched the source's published value for every archive.org file"}]
+                             if done and all(v.get("md5_verified_against_source") for v in done.values()) else []),
+    }
+    scans = []
+    for ident, m in (extra or {}).items():
+        def j(v):
+            return "; ".join(v) if isinstance(v, list) else v
+        scans.append({"archive_org_identifier": ident, "landing_url": f"https://archive.org/details/{ident}",
+                      "title_at_source": j(m.get("title")), "creator_at_source": j(m.get("creator")), "publisher": j(m.get("publisher")),
+                      "publication_date": j(m.get("date")), "volume": j(m.get("volume")),
+                      "physical_copy_held_by": j(m.get("contributor")), "digitised_by": j(m.get("sponsor")),
+                      "scanning_centre": j(m.get("scanningcenter")), "scan_date": j(m.get("scandate")),
+                      "library_call_number": j(m.get("call_number")),
+                      "rights_statement_at_source": j(m.get("possible-copyright-status")) or j(m.get("rights")) or j(m.get("licenseurl")),
+                      "metadata_snapshot_url": f"https://archive.org/metadata/{ident}", "metadata_read_at": m.get("metadata_read_at")})
+    if scans:
+        c["scans"] = scans
+    return c
+
+
 def process_item(item, st, dest, budget, log, dry):
     d = item_dir(dest, item)
     done_path = d / "_crawl_done.json"
@@ -395,10 +469,14 @@ def process_item(item, st, dest, budget, log, dry):
         out = d / f["rel"]
         try:
             if out.exists() and f.get("size") and out.stat().st_size == int(f["size"]):
-                n, sha = out.stat().st_size, None
+                n = out.stat().st_size
+                sha, md5 = file_hashes(out)
+                if f.get("md5") and md5 != f["md5"]:
+                    raise IOError("existing file's md5 differs from the source; left in place, not counted")
             else:
-                n, sha = download(f["url"], out, budget, f.get("size"))
-            done[f["rel"]] = {"bytes": n, "sha256": sha, "url": f["url"], "at": iso()}
+                n, sha, md5 = download(f["url"], out, budget, f.get("size"), f.get("md5"))
+            done[f["rel"]] = {"bytes": n, "sha256": sha, "md5": md5, "md5_verified_against_source": bool(f.get("md5")),
+                              "url": f["url"], "at": iso()}
             st["bytes"] = st.get("bytes", 0) + n
             log({"event": "file", "item": item["id"], "file": f["rel"], "bytes": n})
             if len(done) % 25 == 0:
@@ -411,6 +489,10 @@ def process_item(item, st, dest, budget, log, dry):
                 break
     save_json(done_path, done)
     st["files_done"] = sum(1 for f in files if f["rel"] in done)
+    complete = bool(files) and st["files_done"] == len(files) and not st.get("plan_errors")
+    src["custody"] = custody_block(item, extra, d, done, complete)
+    src["tags"] = item.get("tags", [])
+    save_json(d / "_source.json", src)
     plan_errors = st.get("plan_errors")
     if plan_errors:
         st["last_error"] = "could not list: " + "; ".join(f"{k}: {v}" for k, v in plan_errors.items())[:400]
@@ -426,6 +508,24 @@ def process_item(item, st, dest, budget, log, dry):
     else:
         st["status"] = "partial"
     print(f"   {st['status']}: {st['files_done']}/{len(files)} files")
+
+
+def refresh_records(catalog, state, dest):
+    """Rewrite custody and tags for finished items from local files only (no network)."""
+    for it in catalog["items"]:
+        st = state["items"].get(it["id"], {})
+        if it["rights_class"] not in DOWNLOAD_CLASSES or st.get("status") != "complete":
+            continue
+        d = item_dir(dest, it)
+        src = load_json(d / "_source.json", None)
+        if src is None:
+            continue
+        done = load_json(d / "_crawl_done.json", {})
+        src["custody"] = custody_block(it, src.get("archive_org_metadata") or {}, d, done, True)
+        src["tags"] = it.get("tags", [])
+        for k in ("title", "holder", "terms_url", "terms_note", "why", "group"):
+            src[k] = it.get(k)
+        save_json(d / "_source.json", src)
 
 
 # ---------------------------------------------------------------- report ------------
@@ -464,6 +564,7 @@ def write_status(catalog, state, dest, copy_to):
                 err = f" (last error: {r['last_error'][:120]})" if r["last_error"] and r["status"] != "complete" else ""
                 lines.append(f"- P{r['priority']} **{r['title']}** [{r['status']}]{prog}{err}")
     (out / "STATUS.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    write_index(catalog, state, dest, out)
     if copy_to:
         try:
             save_json(Path(copy_to) / "status.json", report)
@@ -471,6 +572,24 @@ def write_status(catalog, state, dest, copy_to):
         except OSError as e:
             print(f"could not copy status to {copy_to}: {e}")
     return counts
+
+
+def write_index(catalog, state, dest, out):
+    """Searchable index of every item: tags, folder, status, rights (CSV for Excel, JSON for tools)."""
+    import csv
+    rows = []
+    for it in catalog["items"]:
+        st = state["items"].get(it["id"], {})
+        folder = str(item_dir(dest, it)) if it["rights_class"] in DOWNLOAD_CLASSES else ""
+        rows.append({"id": it["id"], "title": it["title"], "group": it["group"], "priority": it.get("priority"),
+                     "tags": "; ".join(it.get("tags", [])), "holder": it.get("holder"), "rights_class": it["rights_class"],
+                     "status": st.get("status", "pending") if folder else it["rights_class"], "files": st.get("files_done"),
+                     "gb": round(st.get("bytes", 0) / 1e9, 2), "folder": folder, "why": it.get("why"), "terms_url": it.get("terms_url")})
+    save_json(out / "catalog_index.json", rows)
+    with open(out / "catalog_index.csv", "w", newline="", encoding="utf-8-sig") as f:
+        w = csv.DictWriter(f, fieldnames=list(rows[0]))
+        w.writeheader()
+        w.writerows(rows)
 
 
 # ---------------------------------------------------------------- main --------------
@@ -511,6 +630,8 @@ def main():
         logf.write(json.dumps(ev, ensure_ascii=False) + "\n")
         logf.flush()
 
+    if not a.dry_run:
+        refresh_records(catalog, state, dest)
     budget = Budget(a.max_hours, a.max_gb, a.rate_mbps, a.dry_run)
     only = set(a.only.split(",")) if a.only else None
     log({"event": "run_start", "args": vars(a)})
