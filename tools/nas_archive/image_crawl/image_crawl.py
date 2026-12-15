@@ -540,7 +540,10 @@ def refresh_records(catalog, state, dest):
         d = item_dir(dest, it)
         src = load_json(d / "_source.json", None)
         if src is None:
-            continue
+            if it["fetch"]["kind"] != "manual":
+                continue
+            src = {"id": it["id"], "rights_class": it["rights_class"], "fetch": it["fetch"],
+                   "use": "Personal, non-commercial study only. Do not redistribute."}
         done = load_json(d / "_crawl_done.json", {})
         src["custody"] = custody_block(it, src.get("archive_org_metadata") or {}, d, done, True)
         src["tags"] = it.get("tags", [])
