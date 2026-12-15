@@ -528,6 +528,12 @@ def process_item(item, st, dest, budget, log, dry):
 def refresh_records(catalog, state, dest):
     """Rewrite custody and tags for finished items from local files only (no network)."""
     for it in catalog["items"]:
+        if it["fetch"]["kind"] == "manual" and it["rights_class"] in DOWNLOAD_CLASSES:
+            done = load_json(item_dir(dest, it) / "_crawl_done.json", {})
+            if done:  # filed by hand: mark complete
+                state["items"][it["id"]] = {"status": "complete", "files_done": len(done), "files_total": len(done),
+                                            "bytes": sum(v.get("bytes", 0) for v in done.values()),
+                                            "last_attempt": max(v["at"] for v in done.values())}
         st = state["items"].get(it["id"], {})
         if it["rights_class"] not in DOWNLOAD_CLASSES or st.get("status") != "complete":
             continue
@@ -635,6 +641,7 @@ def main():
     state = load_json(state_path, {"items": {}})
     lock = mdir / "crawl.lock"
     if a.status_only:
+        refresh_records(catalog, state, dest)
         print(write_status(catalog, state, dest, a.status_copy))
         return
     if lock.exists() and time.time() - lock.stat().st_mtime < 12 * 3600:
