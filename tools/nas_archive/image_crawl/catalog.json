@@ -525,8 +525,8 @@
    "rights_class": "personal_use",
    "holder": "Chester Beatty, Dublin",
    "why": "The earliest Gospels-Acts (P45), Pauline letters (P46) and Revelation (P47) codices, c. 200-250.",
-   "terms_url": "https://chesterbeatty.ie/",
-   "terms_note": "Free non-commercial download of high-resolution images (CBL statement); some records marked 'Out of Copyright'. But viewer.cbl.ie's robots.txt disallows automated access, so this stays manual: save per-image downloads by hand, or ask CBL for a bulk copy.",
+   "terms_url": "https://chesterbeatty.ie/about/copyright-2/",
+   "terms_note": "CBL: images of out-of-copyright objects are CC BY 4.0, credit 'Chester Beatty'. viewer.cbl.ie's robots.txt disallows automated access, so the owner saved each record's 'Manuscript: PDF' by hand (292 PDFs, BP I-XII, 2026-12-14).",
    "nas_subdir": "manuscript_images/greek_bible",
    "fetch": {
     "kind": "manual",
@@ -613,21 +613,21 @@
    "title": "Papyrus 46, Michigan leaves (Pauline letters)",
    "group": "greek_bible",
    "priority": 1,
-   "rights_class": "personal_use",
+   "rights_class": "open",
    "holder": "University of Michigan Library",
    "why": "30 leaves of the oldest Pauline corpus.",
    "terms_url": "https://www.lib.umich.edu/collections/collecting-areas/special-collections-and-archives/papyrology-collection",
-   "terms_note": "Rights recorded by the papyrus thread; the site blocks automated download, so the owner saves images by hand (P. Mich. inv. 6238).",
+   "terms_note": "UMich: 'These materials are in the public domain' (Public Domain Mark). The site blocks automated download; the owner saved 60 largest JPEGs by hand (P. Mich. inv. 6238, 2026-12-14).",
    "nas_subdir": "manuscript_images/greek_bible",
    "fetch": {
     "kind": "manual",
-    "host": "University of Michigan Library",
-    "source_url": "https://www.lib.umich.edu/collections/collecting-areas/special-collections-and-archives/papyrology-collection",
+    "host": "University of Michigan Library (quod.lib.umich.edu/e/epistles)",
+    "source_url": "https://quod.lib.umich.edu/e/epistles",
     "note": "The owner downloads by hand with the site's own buttons into 20_restricted/manuscript_images/manual/<id>/; the crawler copies the files here and writes the custody record. The inbox is never changed."
    },
    "tags": [
     "group:greek_bible",
-    "rights:personal_use",
+    "rights:open",
     "priority:1",
     "type:manuscript-photos",
     "date:3rd-century",
@@ -1355,7 +1355,7 @@
    "nas_subdir": "manuscript_images/versions",
    "fetch": {
     "kind": "lookup",
-    "note": "The 1927 facsimile is not on archive.org; the old search matched an unrelated museum photo (arkivkopia.se-digmus-olm-OLM-1924.53.H-1), left on the NAS but no longer counted. Uppsala's own images (codex_argenteus_uppsala) cover the codex."
+    "note": "The 1927 facsimile is not on archive.org; the old search matched an unrelated museum photo (arkivkopia.se-digmus-olm-OLM-1924.53.H-1), left on the NAS but no longer counted. The owner saved the 1927 facsimile from Alvin by hand; it is filed under codex_argenteus_uppsala."
    },
    "tags": [
     "group:versions",
@@ -1377,9 +1377,9 @@
    "priority": 3,
    "rights_class": "open",
    "holder": "Uppsala University Library",
-   "why": "Modern multispectral images.",
-   "terms_url": "https://www.alvin-portal.org/",
-   "terms_note": "Uppsala publishes most Alvin images as public domain; confirm per record.",
+   "why": "Includes the complete 1927 phototype facsimile (Alvin record 173610, 958-page PDF).",
+   "terms_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "terms_note": "Alvin record 173610: 'Public Domain Mark (No Known Copyright)'. Saved by hand from the record's 'PDF: Fulltext' link, 2026-12-14.",
    "nas_subdir": "manuscript_images/versions",
    "fetch": {
     "kind": "manual",
@@ -1499,8 +1499,8 @@
    "priority": 4,
    "rights_class": "personal_use",
    "holder": "Morgan Library",
-   "why": "Sahidic Coptic Bible books.",
-   "terms_url": "https://themorgan.org/node/7",
+   "why": "Sahidic Coptic Bible books. Only the 20 pages the Morgan site shows (M.569-572), about 450x600 px.",
+   "terms_url": "https://www.themorgan.org/terms-and-conditions",
    "terms_note": "Morgan: images 'may be printed or downloaded for personal, educational, or noncommercial use', unaltered, with credit.",
    "nas_subdir": "manuscript_images/versions",
    "fetch": {
@@ -1516,6 +1516,64 @@
     "type:manuscript-photos",
     "topic:text-transmission",
     "holder:Morgan Library"
+   ]
+  },
+  {
+   "id": "augustine_heptateuch_bnf_lat1951",
+   "revision": 1,
+   "title": "Augustine, Quaestiones in Heptateuchum (BnF Latin 1951): Gallica",
+   "group": "fathers",
+   "priority": 3,
+   "rights_class": "personal_use",
+   "holder": "Bibliotheque nationale de France",
+   "why": "An early manuscript of Augustine's questions on the first seven books of the Bible. The owner's note says 'binding only': check the 430-page PDF.",
+   "terms_url": "https://gallica.bnf.fr/edit/und/conditions-dutilisation-des-contenus-de-gallica",
+   "terms_note": "Gallica record: 'Public domain'; non-commercial reuse free with credit 'Source gallica.bnf.fr / BnF'.",
+   "nas_subdir": "manuscript_images/fathers",
+   "fetch": {
+    "kind": "manual",
+    "host": "Gallica (Bibliotheque nationale de France)",
+    "source_url": "https://gallica.bnf.fr/ark:/12148/btv1b85397203",
+    "note": "The owner downloads by hand with the site's own buttons into 20_restricted/manuscript_images/manual/<id>/; the crawler copies the files here and writes the custody record. The inbox is never changed.",
+    "inbox": "img.fathers_manuscripts"
+   },
+   "tags": [
+    "group:fathers",
+    "rights:personal_use",
+    "priority:3",
+    "type:manuscript-photos",
+    "corpus:patristics",
+    "topic:doctrine-history",
+    "holder:Bibliotheque nationale de France"
+   ]
+  },
+  {
+   "id": "rylands_greek_p6",
+   "revision": 1,
+   "title": "Rylands Greek Papyrus 6 (Manchester), candidate for the creeds item",
+   "group": "fathers",
+   "priority": 4,
+   "rights_class": "personal_use",
+   "holder": "University of Manchester Library",
+   "why": "Saved by the owner while searching for the oldest creed witnesses; what it contains is still to be confirmed.",
+   "terms_url": "https://www.digitalcollections.manchester.ac.uk/",
+   "terms_note": "Manchester: download images CC BY-NC 4.0.",
+   "nas_subdir": "manuscript_images/fathers",
+   "fetch": {
+    "kind": "manual",
+    "host": "Manchester Digital Collections",
+    "source_url": "https://www.digitalcollections.manchester.ac.uk/view/MS-GREEK-P-00006/1",
+    "note": "The owner downloads by hand with the site's own buttons into 20_restricted/manuscript_images/manual/<id>/; the crawler copies the files here and writes the custody record. The inbox is never changed.",
+    "inbox": "img.creeds_councils_oldest_mss"
+   },
+   "tags": [
+    "group:fathers",
+    "rights:personal_use",
+    "priority:4",
+    "type:manuscript-photos",
+    "corpus:patristics",
+    "topic:doctrine-history",
+    "holder:University of Manchester Library"
    ]
   },
   {

@@ -65,14 +65,14 @@ add("chester_beatty_papyri_cbl","Chester Beatty biblical papyri (P45, P46, P47, 
      ["BP_I_f_27","BP_I_ff_3-4","BP_I_f_23","BP_I_f_7","BP_I_f_6","BP_II_f_15","BP_II_f_20","BP_II_f_30","BP_II_f_50","BP_II_f_80","BP_II_f_90",
       "BP_III","BP_IV","BP_V","BP_VI","BP_VII_ff_25_88","BP_VII_f_66","BP_VIII","BP_IX","BP_X","BP_XI_f_1","BP_XII","BP_XIV"]]),
     "Chester Beatty, Dublin","The earliest Gospels-Acts (P45), Pauline letters (P46) and Revelation (P47) codices, c. 200-250.",
-    "https://chesterbeatty.ie/","Free non-commercial download of high-resolution images (CBL statement); some records marked 'Out of Copyright'. But viewer.cbl.ie's robots.txt disallows automated access, so this stays manual: save per-image downloads by hand, or ask CBL for a bulk copy.")
+    "https://chesterbeatty.ie/about/copyright-2/","CBL: images of out-of-copyright objects are CC BY 4.0, credit 'Chester Beatty'. viewer.cbl.ie's robots.txt disallows automated access, so the owner saved each record's 'Manuscript: PDF' by hand (292 PDFs, BP I-XII, 2026-12-14).")
 add("chester_beatty_kenyon_1933","Kenyon, The Chester Beatty Biblical Papyri, plates volumes (1933-1958)","greek_bible",2,"personal_use",
     LK("Every archive.org copy (chesterbeattybib0000fred, chesterbeattybib0000unse_*) is lending-library only, so not downloadable. The CBL viewer images (chester_beatty_papyri_cbl) cover the same papyri."),"Emery Walker / Chester Beatty",
     "Photographic plates of the whole Chester Beatty collection.",IAT,"Published 1933-58; may still be in copyright. Personal study only.")
-add("michigan_p46","Papyrus 46, Michigan leaves (Pauline letters)","greek_bible",1,"personal_use",
-    MAN("University of Michigan Library","https://www.lib.umich.edu/collections/collecting-areas/special-collections-and-archives/papyrology-collection"),
+add("michigan_p46","Papyrus 46, Michigan leaves (Pauline letters)","greek_bible",1,"open",
+    MAN("University of Michigan Library (quod.lib.umich.edu/e/epistles)","https://quod.lib.umich.edu/e/epistles"),
     "University of Michigan Library","30 leaves of the oldest Pauline corpus.","https://www.lib.umich.edu/collections/collecting-areas/special-collections-and-archives/papyrology-collection",
-    "Rights recorded by the papyrus thread; the site blocks automated download, so the owner saves images by hand (P. Mich. inv. 6238).")
+    "UMich: 'These materials are in the public domain' (Public Domain Mark). The site blocks automated download; the owner saved 60 largest JPEGs by hand (P. Mich. inv. 6238, 2026-12-14).")
 add("ephraemi_gallica","Codex Ephraemi Rescriptus (BnF Grec 9): Gallica images","greek_bible",1,"personal_use",{"kind":"manual","host":"Gallica (Bibliotheque nationale de France)","source_url":"https://gallica.bnf.fr/ark:/12148/btv1b8470433r","note":"Gallica refuses automated clients; the owner downloads the PDF by hand into 20_restricted/manuscript_images/manual and it is filed here."},
     "Bibliotheque nationale de France","5th-c. palimpsest Greek Bible.","https://gallica.bnf.fr/edit/und/conditions-dutilisation-des-contenus-de-gallica",
     "Gallica: non-commercial reuse is free.")
@@ -139,10 +139,10 @@ add("ginsburg_facsimiles_1898","Ginsburg, facsimiles of manuscripts of the Hebre
 add("peshitta_ambrosianus","Codex Ambrosianus (Peshitta OT): Ceriani photolithographic facsimile (1876-83)","versions",2,"open",
     ia("translatiosyrape12unse","codexsyrohexapla00unse"),"Biblioteca Ambrosiana B.21 inf.","The key 6th-7th c. Syriac Old Testament, plus Ceriani's 1874 Syro-Hexapla facsimile.",IAT,PDF)
 add("codex_argenteus_1927","Codex Argenteus (Gothic Gospels): Uppsala phototypic facsimile (1927)","versions",2,"open",
-    LK("The 1927 facsimile is not on archive.org; the old search matched an unrelated museum photo (arkivkopia.se-digmus-olm-OLM-1924.53.H-1), left on the NAS but no longer counted. Uppsala's own images (codex_argenteus_uppsala) cover the codex."),
+    LK("The 1927 facsimile is not on archive.org; the old search matched an unrelated museum photo (arkivkopia.se-digmus-olm-OLM-1924.53.H-1), left on the NAS but no longer counted. The owner saved the 1927 facsimile from Alvin by hand; it is filed under codex_argenteus_uppsala."),
     "Uppsala University Library","Wulfila's 4th-c. Gothic Bible.",IAT,PDF,revision=2)
 add("codex_argenteus_uppsala","Codex Argenteus: Uppsala digital images","versions",3,"open",MAN("Alvin portal, Uppsala University Library","https://www.alvin-portal.org/"),
-    "Uppsala University Library","Modern multispectral images.","https://www.alvin-portal.org/","Uppsala publishes most Alvin images as public domain; confirm per record.")
+    "Uppsala University Library","Includes the complete 1927 phototype facsimile (Alvin record 173610, 958-page PDF).","https://creativecommons.org/publicdomain/mark/1.0/","Alvin record 173610: 'Public Domain Mark (No Known Copyright)'. Saved by hand from the record's 'PDF: Fulltext' link, 2026-12-14.")
 add("codex_amiatinus","Codex Amiatinus (oldest complete Latin Vulgate): Library of Congress / World Digital Library copy","versions",1,"open",
     ia("codex-amiatinua"),"Biblioteca Medicea Laurenziana, Amiatino 1",
     "c. 700, the best Vulgate witness.","https://www.loc.gov/item/2021668243/","LoC/WDL: 'unaware of any copyright or other restrictions ... free to use and reuse.' loc.gov blocks automated clients (Cloudflare), so this uses the archive.org copy (3.1 GB PDF, marked public domain).")
@@ -151,7 +151,15 @@ add("codex_gigas","Codex Gigas (Stockholm, KB A 148)","versions",3,"open",{"kind
 add("book_of_kells","Book of Kells","versions",3,"permission_needed",LK("Trinity College Dublin Digital Collections MS 58"),"Trinity College Dublin",
     "Insular Gospel book (c. 800).","https://www.tcd.ie/library/dris/copyright.php","TCD names MS 58 as an exception to its CC BY 4.0 licence: ask Digital.Collections@tcd.ie.")
 add("coptic_versions_morgan","Pierpont Morgan Coptic biblical codices (Hamuli)","versions",4,"personal_use",MAN("Morgan Library and Museum (themorgan.org)","https://www.themorgan.org/"),"Morgan Library",
-    "Sahidic Coptic Bible books.","https://themorgan.org/node/7","Morgan: images 'may be printed or downloaded for personal, educational, or noncommercial use', unaltered, with credit.")
+    "Sahidic Coptic Bible books. Only the 20 pages the Morgan site shows (M.569-572), about 450x600 px.","https://www.themorgan.org/terms-and-conditions","Morgan: images 'may be printed or downloaded for personal, educational, or noncommercial use', unaltered, with credit.")
+add("augustine_heptateuch_bnf_lat1951","Augustine, Quaestiones in Heptateuchum (BnF Latin 1951): Gallica","fathers",3,"personal_use",
+    MAN("Gallica (Bibliotheque nationale de France)","https://gallica.bnf.fr/ark:/12148/btv1b85397203",inbox="img.fathers_manuscripts"),
+    "Bibliotheque nationale de France","An early manuscript of Augustine's questions on the first seven books of the Bible. The owner's note says 'binding only': check the 430-page PDF.",
+    "https://gallica.bnf.fr/edit/und/conditions-dutilisation-des-contenus-de-gallica","Gallica record: 'Public domain'; non-commercial reuse free with credit 'Source gallica.bnf.fr / BnF'.")
+add("rylands_greek_p6","Rylands Greek Papyrus 6 (Manchester), candidate for the creeds item","fathers",4,"personal_use",
+    MAN("Manchester Digital Collections","https://www.digitalcollections.manchester.ac.uk/view/MS-GREEK-P-00006/1",inbox="img.creeds_councils_oldest_mss"),
+    "University of Manchester Library","Saved by the owner while searching for the oldest creed witnesses; what it contains is still to be confirmed.",
+    "https://www.digitalcollections.manchester.ac.uk/","Manchester: download images CC BY-NC 4.0.")
 # ---------- early printed Bibles ----------
 EP="early_printed_bibles"
 add("gutenberg_bible","Gutenberg Bible (Mainz, c. 1455)","early_printed",1,"open",ia("thegutembergbible","LATGUT_DBS_HS"),
@@ -296,6 +304,7 @@ def tags_for(i):
     t=[f"group:{i['group']}",f"rights:{i['rights_class']}",f"priority:{i['priority']}"]
     title=i['title'].lower()
     typ=TYPE[i['group']]
+    if i['fetch']['kind']=="manual" or i['nas_subdir'].startswith("manuscript_images/fathers"): typ="manuscript" if typ=="edition-scan" else typ
     if "facsimile" in title: typ="photo-facsimile"
     elif typ=="manuscript": typ="manuscript-photos"
     if i['group'] in ("fathers","theologians") and any(w in title for w in ("first print","original print","1536","1520","1528","manuscripts")): typ="early-print" if "manuscripts" not in title else "manuscript-photos"

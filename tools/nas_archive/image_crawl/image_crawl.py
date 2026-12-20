@@ -543,7 +543,8 @@ def import_manual_inbox(it, dest):
     Copies only; the inbox is never changed or emptied. New files added later are picked up on the next run.
     """
     inbox_root = dest / "20_restricted" / "manuscript_images" / "manual"
-    inbox = next((inbox_root / n for n in (it["id"], "img." + it["id"]) if (inbox_root / n).is_dir()), None)
+    names = [it["fetch"]["inbox"]] if it["fetch"].get("inbox") else [it["id"], "img." + it["id"]]
+    inbox = next((inbox_root / n for n in names if (inbox_root / n).is_dir()), None)
     if inbox is None:
         return
     d = item_dir(dest, it)
