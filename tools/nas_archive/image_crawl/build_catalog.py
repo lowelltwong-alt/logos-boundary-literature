@@ -7,6 +7,8 @@ def add(id,title,group,prio,rc,fetch,holder="",why="",terms_url="",terms_note=""
 ia=lambda *ids: {"kind":"ia","identifiers":list(ids)}
 def ias(q,n=50,exclude=()): return {"kind":"ia_search","query":q,"max_items":n,"exclude":list(exclude)}
 LK=lambda note: {"kind":"lookup","note":note}
+MAN_NOTE="The owner downloads by hand with the site's own buttons into 20_restricted/manuscript_images/manual/<id>/; the crawler copies the files here and writes the custody record. The inbox is never changed."
+MAN=lambda host,url,**kw: dict({"kind":"manual","host":host,"source_url":url,"note":MAN_NOTE},**kw)
 IAT="https://archive.org/about/terms.php"
 PDF="Published before 1930: public domain in the US. Library scan on archive.org."
 # ---------- P1 Greek Bible witnesses (photographic facsimiles = full codices) ----------
@@ -21,8 +23,9 @@ add("sinaiticus_bl_iiif","Codex Sinaiticus, British Library leaves (Add MS 43725
     "British Library","Modern colour photos of the 347 London leaves (most of the codex), back online after the 2023 cyber-attack.",
     "https://bl.digirati.io/iiif/ark:/81055/man_10000055.0x000001","BL manifest: 'Usage terms: Public Domain in most countries other than the UK.' Pages offer visible and raking light; the crawler takes visible light.",revision=2)
 add("sinaiticus_tischendorf_1862","Codex Sinaiticus Petropolitanus: Tischendorf facsimile edition (1862)","greek_bible",2,"open",
-    LK("archive.org india.history.resource.100453/100455 are metadata-only; find a scanned copy (HathiTrust, Google Books, BSB)"),"Tischendorf, St Petersburg",
-    "The first edition, made by the codex's discoverer.",IAT,PDF)
+    ia("india.history.resource.100453","india.history.resource.100454","india.history.resource.100455","india.history.resource.100458","india.history.resource.100476"),
+    "Tischendorf, St Petersburg (Digital Library of India scans on archive.org)",
+    "The first edition, made by the codex's discoverer.",IAT,PDF+" The five DLI scans now carry PDFs and JP2 zips (checked 2026-12-20).",revision=2)
 add("sinaiticus_online","Codex Sinaiticus Project: full colour images of all four holders","greek_bible",2,"permission_needed",LK("codexsinaiticus.org serves tiles only; ask the British Library for a personal copy"),
     "British Library, Leipzig University Library, St Catherine's Monastery, National Library of Russia",
     "Best modern colour images of every surviving leaf.","https://codexsinaiticus.org/en/copyright.aspx",
@@ -58,21 +61,23 @@ add("bm_biblical_facsimiles_1900","Kenyon, Facsimiles of Biblical Manuscripts in
 add("bnf_greek_facsimiles_omont","Omont, facsimiles of the oldest Greek manuscripts in the Bibliotheque nationale","greek_bible",2,"open",
     ia("facsimilsdema00bibl"),"BnF","Plates incl. Codex Ephraemi and Claromontanus.",IAT,PDF)
 add("chester_beatty_papyri_cbl","Chester Beatty biblical papyri (P45, P46, P47, Septuagint papyri): Chester Beatty viewer","greek_bible",1,"personal_use",
-    {"kind":"lookup","note":"robots.txt disallows crawling; candidate manifests:","manifests":[f"https://viewer.cbl.ie/viewer/api/v1/records/{r}/manifest/" for r in
+    MAN("Chester Beatty viewer (viewer.cbl.ie)","https://viewer.cbl.ie/",note="robots.txt disallows crawling, so the owner saves images by hand with the viewer's download button. "+MAN_NOTE,manifests=[f"https://viewer.cbl.ie/viewer/api/v1/records/{r}/manifest/" for r in
      ["BP_I_f_27","BP_I_ff_3-4","BP_I_f_23","BP_I_f_7","BP_I_f_6","BP_II_f_15","BP_II_f_20","BP_II_f_30","BP_II_f_50","BP_II_f_80","BP_II_f_90",
-      "BP_III","BP_IV","BP_V","BP_VI","BP_VII_ff_25_88","BP_VII_f_66","BP_VIII","BP_IX","BP_X","BP_XI_f_1","BP_XII","BP_XIV"]]},
+      "BP_III","BP_IV","BP_V","BP_VI","BP_VII_ff_25_88","BP_VII_f_66","BP_VIII","BP_IX","BP_X","BP_XI_f_1","BP_XII","BP_XIV"]]),
     "Chester Beatty, Dublin","The earliest Gospels-Acts (P45), Pauline letters (P46) and Revelation (P47) codices, c. 200-250.",
     "https://chesterbeatty.ie/","Free non-commercial download of high-resolution images (CBL statement); some records marked 'Out of Copyright'. But viewer.cbl.ie's robots.txt disallows automated access, so this stays manual: save per-image downloads by hand, or ask CBL for a bulk copy.")
 add("chester_beatty_kenyon_1933","Kenyon, The Chester Beatty Biblical Papyri, plates volumes (1933-1958)","greek_bible",2,"personal_use",
-    ias('title:("chester beatty biblical papyri") AND date:[1933 TO 1958]',20),"Emery Walker / Chester Beatty",
+    LK("Every archive.org copy (chesterbeattybib0000fred, chesterbeattybib0000unse_*) is lending-library only, so not downloadable. The CBL viewer images (chester_beatty_papyri_cbl) cover the same papyri."),"Emery Walker / Chester Beatty",
     "Photographic plates of the whole Chester Beatty collection.",IAT,"Published 1933-58; may still be in copyright. Personal study only.")
-add("michigan_p46","Papyrus 46, Michigan leaves (Pauline letters)","greek_bible",1,"personal_use",LK("University of Michigan Papyrology Collection / APIS inv. 6238"),
+add("michigan_p46","Papyrus 46, Michigan leaves (Pauline letters)","greek_bible",1,"personal_use",
+    MAN("University of Michigan Library","https://www.lib.umich.edu/collections/collecting-areas/special-collections-and-archives/papyrology-collection"),
     "University of Michigan Library","30 leaves of the oldest Pauline corpus.","https://www.lib.umich.edu/collections/collecting-areas/special-collections-and-archives/papyrology-collection",
-    "Rights recorded by the papyrus thread; site blocked automated download. Needs a manifest lookup.")
+    "Rights recorded by the papyrus thread; the site blocks automated download, so the owner saves images by hand (P. Mich. inv. 6238).")
 add("ephraemi_gallica","Codex Ephraemi Rescriptus (BnF Grec 9): Gallica images","greek_bible",1,"personal_use",{"kind":"manual","host":"Gallica (Bibliotheque nationale de France)","source_url":"https://gallica.bnf.fr/ark:/12148/btv1b8470433r","note":"Gallica refuses automated clients; the owner downloads the PDF by hand into 20_restricted/manuscript_images/manual and it is filed here."},
     "Bibliotheque nationale de France","5th-c. palimpsest Greek Bible.","https://gallica.bnf.fr/edit/und/conditions-dutilisation-des-contenus-de-gallica",
     "Gallica: non-commercial reuse is free.")
-add("claromontanus_gallica","Codex Claromontanus (BnF Grec 107): Gallica images","greek_bible",2,"personal_use",LK("find Gallica ark for Grec 107"),
+add("claromontanus_gallica","Codex Claromontanus (BnF Grec 107): Gallica images","greek_bible",2,"personal_use",
+    MAN("Gallica (Bibliotheque nationale de France)","https://gallica.bnf.fr/",note="Gallica refuses automated clients; the ark is recorded in the owner's SOURCE.txt. "+MAN_NOTE),
     "Bibliotheque nationale de France","6th-c. Greek-Latin Pauline letters.","https://gallica.bnf.fr/edit/und/conditions-dutilisation-des-contenus-de-gallica","Gallica: non-commercial reuse is free.")
 add("sangallensis_delta","Codex Sangallensis 48 (Delta 037): e-codices","greek_bible",3,"personal_use",
     {"kind":"iiif","manifests":["https://www.e-codices.unifr.ch/metadata/iiif/csg-0048/manifest.json"]},"Stiftsbibliothek St. Gallen",
@@ -134,8 +139,9 @@ add("ginsburg_facsimiles_1898","Ginsburg, facsimiles of manuscripts of the Hebre
 add("peshitta_ambrosianus","Codex Ambrosianus (Peshitta OT): Ceriani photolithographic facsimile (1876-83)","versions",2,"open",
     ia("translatiosyrape12unse","codexsyrohexapla00unse"),"Biblioteca Ambrosiana B.21 inf.","The key 6th-7th c. Syriac Old Testament, plus Ceriani's 1874 Syro-Hexapla facsimile.",IAT,PDF)
 add("codex_argenteus_1927","Codex Argenteus (Gothic Gospels): Uppsala phototypic facsimile (1927)","versions",2,"open",
-    ias('title:("codex argenteus") AND date:[1920 TO 1929]',5),"Uppsala University Library","Wulfila's 4th-c. Gothic Bible.",IAT,PDF)
-add("codex_argenteus_uppsala","Codex Argenteus: Uppsala digital images","versions",3,"open",LK("Alvin portal record for Codex Argenteus"),
+    LK("The 1927 facsimile is not on archive.org; the old search matched an unrelated museum photo (arkivkopia.se-digmus-olm-OLM-1924.53.H-1), left on the NAS but no longer counted. Uppsala's own images (codex_argenteus_uppsala) cover the codex."),
+    "Uppsala University Library","Wulfila's 4th-c. Gothic Bible.",IAT,PDF,revision=2)
+add("codex_argenteus_uppsala","Codex Argenteus: Uppsala digital images","versions",3,"open",MAN("Alvin portal, Uppsala University Library","https://www.alvin-portal.org/"),
     "Uppsala University Library","Modern multispectral images.","https://www.alvin-portal.org/","Uppsala publishes most Alvin images as public domain; confirm per record.")
 add("codex_amiatinus","Codex Amiatinus (oldest complete Latin Vulgate): Library of Congress / World Digital Library copy","versions",1,"open",
     ia("codex-amiatinua"),"Biblioteca Medicea Laurenziana, Amiatino 1",
@@ -144,7 +150,7 @@ add("codex_gigas","Codex Gigas (Stockholm, KB A 148)","versions",3,"open",{"kind
     "National Library of Sweden","Largest medieval Latin Bible, with Old Latin Acts and Revelation.","https://manuscripta.se/ms/100500","Images CC BY 4.0.")
 add("book_of_kells","Book of Kells","versions",3,"permission_needed",LK("Trinity College Dublin Digital Collections MS 58"),"Trinity College Dublin",
     "Insular Gospel book (c. 800).","https://www.tcd.ie/library/dris/copyright.php","TCD names MS 58 as an exception to its CC BY 4.0 licence: ask Digital.Collections@tcd.ie.")
-add("coptic_versions_morgan","Pierpont Morgan Coptic biblical codices (Hamuli)","versions",4,"personal_use",LK("Morgan Library CORSAIR; owner downloads by hand"),"Morgan Library",
+add("coptic_versions_morgan","Pierpont Morgan Coptic biblical codices (Hamuli)","versions",4,"personal_use",MAN("Morgan Library and Museum (themorgan.org)","https://www.themorgan.org/"),"Morgan Library",
     "Sahidic Coptic Bible books.","https://themorgan.org/node/7","Morgan: images 'may be printed or downloaded for personal, educational, or noncommercial use', unaltered, with credit.")
 # ---------- early printed Bibles ----------
 EP="early_printed_bibles"

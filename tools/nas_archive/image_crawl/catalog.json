@@ -104,19 +104,25 @@
   },
   {
    "id": "sinaiticus_tischendorf_1862",
-   "revision": 1,
+   "revision": 2,
    "title": "Codex Sinaiticus Petropolitanus: Tischendorf facsimile edition (1862)",
    "group": "greek_bible",
    "priority": 2,
    "rights_class": "open",
-   "holder": "Tischendorf, St Petersburg",
+   "holder": "Tischendorf, St Petersburg (Digital Library of India scans on archive.org)",
    "why": "The first edition, made by the codex's discoverer.",
    "terms_url": "https://archive.org/about/terms.php",
-   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
+   "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org. The five DLI scans now carry PDFs and JP2 zips (checked 2026-12-20).",
    "nas_subdir": "manuscript_images/greek_bible",
    "fetch": {
-    "kind": "lookup",
-    "note": "archive.org india.history.resource.100453/100455 are metadata-only; find a scanned copy (HathiTrust, Google Books, BSB)"
+    "kind": "ia",
+    "identifiers": [
+     "india.history.resource.100453",
+     "india.history.resource.100454",
+     "india.history.resource.100455",
+     "india.history.resource.100458",
+     "india.history.resource.100476"
+    ]
    },
    "tags": [
     "group:greek_bible",
@@ -523,8 +529,10 @@
    "terms_note": "Free non-commercial download of high-resolution images (CBL statement); some records marked 'Out of Copyright'. But viewer.cbl.ie's robots.txt disallows automated access, so this stays manual: save per-image downloads by hand, or ask CBL for a bulk copy.",
    "nas_subdir": "manuscript_images/greek_bible",
    "fetch": {
-    "kind": "lookup",
-    "note": "robots.txt disallows crawling; candidate manifests:",
+    "kind": "manual",
+    "host": "Chester Beatty viewer (viewer.cbl.ie)",
+    "source_url": "https://viewer.cbl.ie/",
+    "note": "robots.txt disallows crawling, so the owner saves images by hand with the viewer's download button. The owner downloads by hand with the site's own buttons into 20_restricted/manuscript_images/manual/<id>/; the crawler copies the files here and writes the custody record. The inbox is never changed.",
     "manifests": [
      "https://viewer.cbl.ie/viewer/api/v1/records/BP_I_f_27/manifest/",
      "https://viewer.cbl.ie/viewer/api/v1/records/BP_I_ff_3-4/manifest/",
@@ -580,10 +588,8 @@
    "terms_note": "Published 1933-58; may still be in copyright. Personal study only.",
    "nas_subdir": "manuscript_images/greek_bible",
    "fetch": {
-    "kind": "ia_search",
-    "query": "title:(\"chester beatty biblical papyri\") AND date:[1933 TO 1958]",
-    "max_items": 20,
-    "exclude": []
+    "kind": "lookup",
+    "note": "Every archive.org copy (chesterbeattybib0000fred, chesterbeattybib0000unse_*) is lending-library only, so not downloadable. The CBL viewer images (chester_beatty_papyri_cbl) cover the same papyri."
    },
    "tags": [
     "group:greek_bible",
@@ -611,11 +617,13 @@
    "holder": "University of Michigan Library",
    "why": "30 leaves of the oldest Pauline corpus.",
    "terms_url": "https://www.lib.umich.edu/collections/collecting-areas/special-collections-and-archives/papyrology-collection",
-   "terms_note": "Rights recorded by the papyrus thread; site blocked automated download. Needs a manifest lookup.",
+   "terms_note": "Rights recorded by the papyrus thread; the site blocks automated download, so the owner saves images by hand (P. Mich. inv. 6238).",
    "nas_subdir": "manuscript_images/greek_bible",
    "fetch": {
-    "kind": "lookup",
-    "note": "University of Michigan Papyrology Collection / APIS inv. 6238"
+    "kind": "manual",
+    "host": "University of Michigan Library",
+    "source_url": "https://www.lib.umich.edu/collections/collecting-areas/special-collections-and-archives/papyrology-collection",
+    "note": "The owner downloads by hand with the site's own buttons into 20_restricted/manuscript_images/manual/<id>/; the crawler copies the files here and writes the custody record. The inbox is never changed."
    },
    "tags": [
     "group:greek_bible",
@@ -676,8 +684,10 @@
    "terms_note": "Gallica: non-commercial reuse is free.",
    "nas_subdir": "manuscript_images/greek_bible",
    "fetch": {
-    "kind": "lookup",
-    "note": "find Gallica ark for Grec 107"
+    "kind": "manual",
+    "host": "Gallica (Bibliotheque nationale de France)",
+    "source_url": "https://gallica.bnf.fr/",
+    "note": "Gallica refuses automated clients; the ark is recorded in the owner's SOURCE.txt. The owner downloads by hand with the site's own buttons into 20_restricted/manuscript_images/manual/<id>/; the crawler copies the files here and writes the custody record. The inbox is never changed."
    },
    "tags": [
     "group:greek_bible",
@@ -1333,7 +1343,7 @@
   },
   {
    "id": "codex_argenteus_1927",
-   "revision": 1,
+   "revision": 2,
    "title": "Codex Argenteus (Gothic Gospels): Uppsala phototypic facsimile (1927)",
    "group": "versions",
    "priority": 2,
@@ -1344,10 +1354,8 @@
    "terms_note": "Published before 1930: public domain in the US. Library scan on archive.org.",
    "nas_subdir": "manuscript_images/versions",
    "fetch": {
-    "kind": "ia_search",
-    "query": "title:(\"codex argenteus\") AND date:[1920 TO 1929]",
-    "max_items": 5,
-    "exclude": []
+    "kind": "lookup",
+    "note": "The 1927 facsimile is not on archive.org; the old search matched an unrelated museum photo (arkivkopia.se-digmus-olm-OLM-1924.53.H-1), left on the NAS but no longer counted. Uppsala's own images (codex_argenteus_uppsala) cover the codex."
    },
    "tags": [
     "group:versions",
@@ -1374,8 +1382,10 @@
    "terms_note": "Uppsala publishes most Alvin images as public domain; confirm per record.",
    "nas_subdir": "manuscript_images/versions",
    "fetch": {
-    "kind": "lookup",
-    "note": "Alvin portal record for Codex Argenteus"
+    "kind": "manual",
+    "host": "Alvin portal, Uppsala University Library",
+    "source_url": "https://www.alvin-portal.org/",
+    "note": "The owner downloads by hand with the site's own buttons into 20_restricted/manuscript_images/manual/<id>/; the crawler copies the files here and writes the custody record. The inbox is never changed."
    },
    "tags": [
     "group:versions",
@@ -1494,8 +1504,10 @@
    "terms_note": "Morgan: images 'may be printed or downloaded for personal, educational, or noncommercial use', unaltered, with credit.",
    "nas_subdir": "manuscript_images/versions",
    "fetch": {
-    "kind": "lookup",
-    "note": "Morgan Library CORSAIR; owner downloads by hand"
+    "kind": "manual",
+    "host": "Morgan Library and Museum (themorgan.org)",
+    "source_url": "https://www.themorgan.org/",
+    "note": "The owner downloads by hand with the site's own buttons into 20_restricted/manuscript_images/manual/<id>/; the crawler copies the files here and writes the custody record. The inbox is never changed."
    },
    "tags": [
     "group:versions",

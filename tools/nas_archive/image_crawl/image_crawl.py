@@ -24,6 +24,7 @@ Needs Python 3.9+ only (standard library).
 """
 import argparse, datetime, hashlib, json, os, re, sys, time, urllib.parse, urllib.request
 import urllib.error
+import shutil
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -313,7 +314,8 @@ def build_plan(item, item_state, dest_dir):
         while n <= end and misses < int(fetch.get("stop_after", 3)):
             u = tpl.format(n=n)
             if known:
-                files.append({"rel": f"{n:04d}.jpg", "url": u})
+                if f"{n:04d}.jpg" not in item_state.get("missing_at_source", []):
+                    files.append({"rel": f"{n:04d}.jpg", "url": u})
             else:
                 try:
                     PACER.wait(u)
@@ -497,12 +499,19 @@ def process_item(item, st, dest, budget, log, dry):
             if len(done) % 25 == 0:
                 save_json(done_path, done)
         except Exception as e:
+            if item["fetch"]["kind"] == "url_template" and getattr(e, "code", None) == 404:
+                # a numbered image the source does not have: note it and leave it out of the plan
+                st.setdefault("missing_at_source", []).append(f["rel"])
+                log({"event": "missing_at_source", "item": item["id"], "file": f["rel"]})
+                continue
             errors += 1
             st["last_error"] = f"{f['url']}: {e}"[:400]
             log({"event": "file_error", "item": item["id"], "file": f["rel"], "error": str(e)[:300]})
             if errors >= 10:
                 break
     save_json(done_path, done)
+    files = [f for f in files if f["rel"] not in st.get("missing_at_source", [])]
+    st["files_total"] = len(files)
     st["files_done"] = sum(1 for f in files if f["rel"] in done)
     complete = bool(files) and st["files_done"] == len(files) and not st.get("plan_errors")
     src["custody"] = custody_block(item, extra, d, done, complete)
@@ -525,10 +534,56 @@ def process_item(item, st, dest, budget, log, dry):
     print(f"   {st['status']}: {st['files_done']}/{len(files)} files")
 
 
+NOTE_EXT = (".txt", ".md", ".json", ".url", ".html", ".htm")
+
+
+def import_manual_inbox(it, dest):
+    """Copy the owner's hand downloads from manual/<id>/ (or manual/img.<id>/) into the item's folder.
+
+    Copies only; the inbox is never changed or emptied. New files added later are picked up on the next run.
+    """
+    inbox_root = dest / "20_restricted" / "manuscript_images" / "manual"
+    inbox = next((inbox_root / n for n in (it["id"], "img." + it["id"]) if (inbox_root / n).is_dir()), None)
+    if inbox is None:
+        return
+    d = item_dir(dest, it)
+    done = load_json(d / "_crawl_done.json", {})
+    notes = {}
+    new = 0
+    for f in sorted(p for p in inbox.rglob("*") if p.is_file()):
+        rel = f.relative_to(inbox).as_posix()
+        if f.suffix.lower() in NOTE_EXT:
+            if f.stat().st_size < 20000:
+                notes[rel] = f.read_text(encoding="utf-8", errors="replace")
+            continue
+        if rel in done and done[rel].get("bytes") == f.stat().st_size:
+            continue
+        out = d / rel
+        out.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(f, out)
+        sha, md5 = file_hashes(out)
+        if file_hashes(f)[0] != sha:
+            out.unlink()
+            raise IOError(f"copy of {f} does not match the original")
+        done[rel] = {"bytes": out.stat().st_size, "sha256": sha, "md5": md5, "original_name": f.name,
+                     "copied_from": str(f), "at": iso(datetime.datetime.fromtimestamp(f.stat().st_mtime, datetime.timezone.utc))}
+        new += 1
+    if done:
+        save_json(d / "_crawl_done.json", done)
+    if notes:
+        save_json(d / "_owner_notes.json", notes)
+    if new:
+        print(f"   filed {new} hand-downloaded file(s) for {it['id']} from {inbox}")
+
+
 def refresh_records(catalog, state, dest):
     """Rewrite custody and tags for finished items from local files only (no network)."""
     for it in catalog["items"]:
         if it["fetch"]["kind"] == "manual" and it["rights_class"] in DOWNLOAD_CLASSES:
+            try:
+                import_manual_inbox(it, dest)
+            except Exception as e:
+                print(f"   could not file hand downloads for {it['id']}: {e}")
             done = load_json(item_dir(dest, it) / "_crawl_done.json", {})
             if done:  # filed by hand: mark complete
                 state["items"][it["id"]] = {"status": "complete", "files_done": len(done), "files_total": len(done),
@@ -549,6 +604,9 @@ def refresh_records(catalog, state, dest):
         src["tags"] = it.get("tags", [])
         for k in ("title", "holder", "terms_url", "terms_note", "why", "group"):
             src[k] = it.get(k)
+        notes = load_json(d / "_owner_notes.json", None)
+        if notes:
+            src["owner_source_notes"] = notes
         save_json(d / "_source.json", src)
 
 

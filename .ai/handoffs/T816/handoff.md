@@ -19,3 +19,12 @@
 - Laptop offline since 2026-12-10 01:58 UTC; the setup run never reported, so no crawl status exists yet.
 - Added 14 British Library Hebrew Bible codices on OPenn (Gaster Bibles, King's Bible, Lisbon Bible...) as one `http_index` item with several listings (crawler now accepts `index_urls`).
 - Stephanus 1550: BSB copy bsb11058944 (NoC-NC, personal_use), MDZ IIIF manifest unverified.
+
+## Weekly pass 2026-12-20
+- Status (laptop, 12:45 UTC): 28 complete, 2 partial, 1 failed, 24 pending; 3,088 files, 99.1 GB. Nightly task healthy (no log for Dec 18; the Dec 17 run stopped early).
+- Hand downloads: the owner (with Grok's help) filled `20_restricted/manuscript_images/manual/<id>/`. New `import_manual_inbox()` copies those files (never moves or deletes) into each `manual` item's folder with sha256/md5 and keeps SOURCE.txt notes as `owner_source_notes`. Folder names `<id>` or `img.<id>`. Note files alone don't mark an item complete. The `gap.*`, `nas.*` and `od.*` folders there belong to other jobs and are left alone.
+- Now `manual`: chester_beatty_papyri_cbl, michigan_p46, claromontanus_gallica, codex_argenteus_uppsala, coptic_versions_morgan (plus ephraemi_gallica).
+- url_template: a numbered image that returns 404 is recorded as `missing_at_source` and left out of the plan (fixes bodmer_p72_jude, stuck at 107/108 on _001).
+- sinaiticus_tischendorf_1862: five DLI scans on archive.org now have PDFs and JP2 zips; switched to `ia` (rev 2).
+- codex_argenteus_1927: ia_search had matched one unrelated museum photo; now lookup (rev 2). The stray file stays on the NAS.
+- chester_beatty_kenyon_1933: every archive.org copy is lending-only; now lookup.
