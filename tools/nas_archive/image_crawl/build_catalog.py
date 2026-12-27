@@ -79,6 +79,10 @@ add("ephraemi_gallica","Codex Ephraemi Rescriptus (BnF Grec 9): Gallica images",
 add("claromontanus_gallica","Codex Claromontanus (BnF Grec 107): Gallica images","greek_bible",2,"personal_use",
     MAN("Gallica (Bibliotheque nationale de France)","https://gallica.bnf.fr/",note="Gallica refuses automated clients; the ark is recorded in the owner's SOURCE.txt. "+MAN_NOTE),
     "Bibliotheque nationale de France","6th-c. Greek-Latin Pauline letters.","https://gallica.bnf.fr/edit/und/conditions-dutilisation-des-contenus-de-gallica","Gallica: non-commercial reuse is free.")
+add("sangallensis_1395_vulgate","Cod. Sang. 1395: the oldest Vulgate Gospels fragments (St. Gallen, 5th c.): e-codices","versions",2,"personal_use",
+    {"kind":"iiif","manifests":["https://www.e-codices.unifr.ch/metadata/iiif/csg-1395/manifest.json"]},"Stiftsbibliothek St. Gallen",
+    "Fragments of Jerome's Vulgate Gospels written in Italy within decades of the translation (c. 410-420), plus later fragments bound with them.",
+    "https://e-codices.ch/en/info/terms","e-codices: CC BY-NC (non-commercial use free).",sub="manuscript_images/versions")
 add("sangallensis_delta","Codex Sangallensis 48 (Delta 037): e-codices","greek_bible",3,"personal_use",
     {"kind":"iiif","manifests":["https://www.e-codices.unifr.ch/metadata/iiif/csg-0048/manifest.json"]},"Stiftsbibliothek St. Gallen",
     "9th-c. Greek-Latin Gospels.","https://e-codices.ch/en/info/terms","e-codices: CC BY-NC (non-commercial use free).")
@@ -138,7 +142,7 @@ add("ginsburg_facsimiles_1898","Ginsburg, facsimiles of manuscripts of the Hebre
 # ---------- versions ----------
 add("peshitta_ambrosianus","Codex Ambrosianus (Peshitta OT): Ceriani photolithographic facsimile (1876-83)","versions",2,"open",
     ia("translatiosyrape12unse","codexsyrohexapla00unse"),"Biblioteca Ambrosiana B.21 inf.","The key 6th-7th c. Syriac Old Testament, plus Ceriani's 1874 Syro-Hexapla facsimile.",IAT,PDF)
-add("codex_argenteus_1927","Codex Argenteus (Gothic Gospels): Uppsala phototypic facsimile (1927)","versions",2,"open",
+add("codex_argenteus_1927","Codex Argenteus (Gothic Gospels): Uppsala phototypic facsimile (1927)","versions",2,"link_only",
     LK("The 1927 facsimile is not on archive.org; the old search matched an unrelated museum photo (arkivkopia.se-digmus-olm-OLM-1924.53.H-1), left on the NAS but no longer counted. The owner saved the 1927 facsimile from Alvin by hand; it is filed under codex_argenteus_uppsala."),
     "Uppsala University Library","Wulfila's 4th-c. Gothic Bible.",IAT,PDF,revision=2)
 add("codex_argenteus_uppsala","Codex Argenteus: Uppsala digital images","versions",3,"open",MAN("Alvin portal, Uppsala University Library","https://www.alvin-portal.org/"),
@@ -278,6 +282,7 @@ T={ # id: (date, languages, corpus, witness sigla)
  "cairo_genizah_biblical":("9th-12th-century","hebrew","hebrew-bible",""),
  "biblia_rabbinica_1524":("16th-century","hebrew;aramaic","hebrew-bible","Bomberg"),
  "peshitta_ambrosianus":("6th-7th-century","syriac","peshitta;old-testament","7a1"),
+ "sangallensis_1395_vulgate":("5th-century","latin","vulgate;gospels",""),
  "codex_argenteus_1927":("6th-century","gothic","new-testament",""),
  "codex_argenteus_uppsala":("6th-century","gothic","new-testament",""),
  "codex_amiatinus":("8th-century","latin","vulgate","A;Amiatinus"),

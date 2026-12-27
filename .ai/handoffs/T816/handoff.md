@@ -29,3 +29,8 @@
 - codex_argenteus_1927: ia_search had matched one unrelated museum photo; now lookup (rev 2). The stray file stays on the NAS.
 - chester_beatty_kenyon_1933: every archive.org copy is lending-only; now lookup.
 - Inbox contents checked (laptop, read-only): CBL 292 PDFs (BP I-XII, CC BY 4.0); Michigan P46 60 JPEGs (public domain, now `open`); Morgan 20 small page JPEGs; Claromontanus 2 Gallica PDFs (Grec 107 whole, 107 A); Uppsala folder holds the complete 1927 Argenteus facsimile (958 pp., PDM). `manual` items may name their inbox folder (`fetch.inbox`); two new items file the owner's `img.fathers_manuscripts` (Augustine, BnF lat. 1951; note says "binding only", check) and `img.creeds_councils_oldest_mss` (Rylands Greek P 6; contents unconfirmed). Filing happens at the start of the next nightly run.
+
+## Weekly pass 2026-12-27
+- Added Cod. Sang. 1395 (oldest Vulgate Gospels fragments, e-codices IIIF, CC BY-NC, personal_use).
+- codex_argenteus_1927 -> link_only: the facsimile is held under codex_argenteus_uppsala (owner's Alvin PDF).
+- Ginsburg 1897-98 facsimiles and the Vaticanus phototypic editions are still not on archive.org (searched again); HathiTrust, Google Books and e-codices can't be reached from the cloud sandbox.

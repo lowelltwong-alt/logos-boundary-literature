@@ -705,6 +705,37 @@
    ]
   },
   {
+   "id": "sangallensis_1395_vulgate",
+   "revision": 1,
+   "title": "Cod. Sang. 1395: the oldest Vulgate Gospels fragments (St. Gallen, 5th c.): e-codices",
+   "group": "versions",
+   "priority": 2,
+   "rights_class": "personal_use",
+   "holder": "Stiftsbibliothek St. Gallen",
+   "why": "Fragments of Jerome's Vulgate Gospels written in Italy within decades of the translation (c. 410-420), plus later fragments bound with them.",
+   "terms_url": "https://e-codices.ch/en/info/terms",
+   "terms_note": "e-codices: CC BY-NC (non-commercial use free).",
+   "nas_subdir": "manuscript_images/versions",
+   "fetch": {
+    "kind": "iiif",
+    "manifests": [
+     "https://www.e-codices.unifr.ch/metadata/iiif/csg-1395/manifest.json"
+    ]
+   },
+   "tags": [
+    "group:versions",
+    "rights:personal_use",
+    "priority:2",
+    "type:manuscript-photos",
+    "date:5th-century",
+    "lang:latin",
+    "corpus:vulgate",
+    "corpus:gospels",
+    "topic:text-transmission",
+    "holder:Stiftsbibliothek St. Gallen"
+   ]
+  },
+  {
    "id": "sangallensis_delta",
    "revision": 1,
    "title": "Codex Sangallensis 48 (Delta 037): e-codices",
@@ -1347,7 +1378,7 @@
    "title": "Codex Argenteus (Gothic Gospels): Uppsala phototypic facsimile (1927)",
    "group": "versions",
    "priority": 2,
-   "rights_class": "open",
+   "rights_class": "link_only",
    "holder": "Uppsala University Library",
    "why": "Wulfila's 4th-c. Gothic Bible.",
    "terms_url": "https://archive.org/about/terms.php",
@@ -1359,7 +1390,7 @@
    },
    "tags": [
     "group:versions",
-    "rights:open",
+    "rights:link_only",
     "priority:2",
     "type:photo-facsimile",
     "date:6th-century",
